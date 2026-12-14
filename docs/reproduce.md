@@ -170,3 +170,31 @@ python3 scripts/training_diagnostics.py full01 guided01 noback01
 准备脚本核对 90 个测试依赖、官方过滤后分片、任务原始字段、Git 提交和归档 SHA256，再做初次与独立的三态检查。初次证据在 `data/qualification`，复检在 `data/scale/recheck`。重跑默认沿用已落盘的记录，独立复现实验请用新目录。原实验已经验证的 49 题直接沿用其初次证据，复检使用扩展依赖。首次筛选中的速度和漂移排除依据在 [候选清单](../results/scale-data/candidates.csv)。不同硬件可能改变耗时，不依据新测速度重新分配正式任务。
 
 `python3 scripts/scale_manifest.py` 针对原始完整档案重新检查 146 个候选和冻结的 101 题，包括旧资格与速度排除决策。若只准备最终实验数据，不需要运行此归档脚本。开发与正式实验的预定顺序及指标见 [扩展设计](scale-study.md)。
+
+## 8　扩展实验的训练与独立评估
+
+单卡复用同一模型和原来的 `mile/worker.py`。将 `scripts/scale_memory.py` 同步到服务器的 `scripts/`，控制器目录使用第 7 节的独立环境并设置第 3 节的授权与截止变量。显存压力测试使用程序生成的普通文本前缀，强制最大回复长度，检查完整 4B 模型的生成与反向，不执行优化器更新。两条旧队列已停止且相应 GPU 进程退出后，再执行这一组命令。
+
+```bash
+set -eo pipefail
+python3 scripts/gpu_checks.py memory 2>&1 | tee -a logs/scale-memory.log
+bash scripts/dev_scale.sh 2>&1 | tee -a logs/dev-queue.log
+python3 scripts/scale_plan.py freeze
+bash scripts/scale.sh first 2>&1 | tee -a logs/scale-first.log
+python3 scripts/scale_plan.py cost
+```
+
+上面列出的是初始计划的入口。正式启动若根据压力测试调整了参数，应以实际配置及 [扩展实验记录](scale-study.md) 为准。第一遍结束后可用 `bash scripts/scale.sh dev1` 做开发集健康检查。根据代价冻结共同重试组数，重试的内容仅使用训练侧历史。已有计划文件保留原实验指纹，单独复跑时在新目录生成各自的计划与证据，不能覆盖原始实验。若要复现完全相同的题序，可保留已有 `configs/scale-retries.json` 并记录新运行与原始动态历史的差异。严格的原结果复核会检查两臂第一遍指纹。
+
+```bash
+: "${MILE_RETRY_COUNT:?设置此次配对实验的二遍题数}"
+python3 scripts/scale_plan.py retries --count "$MILE_RETRY_COUNT"
+bash scripts/scale.sh retry 2>&1 | tee -a logs/scale-retry.log
+# 可在这里用 bash scripts/scale.sh dev2 检查训练后的开发表现
+bash scripts/scale.sh eval 2>&1 | tee -a logs/scale-eval.log
+bash scripts/scale.sh matched 2>&1 | tee -a logs/scale-matched.log
+python3 scripts/checkpoints.py scale-full scale-zero
+python3 scripts/gpu_checks.py adapter scale-full scale-zero
+```
+
+下载工具从最后一次更新开始核对，重新执行会跳过完整文件，继续传输未取回的中间版本。模型独立加载结果已存在时会检查其策略标识，避免再次占用显卡。第一次完整离线复核前，按第 6 节在带 Transformers 的本地 Python 里执行 `scripts/tokens.py`。接着在 WSL 运行 `bash scripts/verify_scale.sh`。复核会读取原始压缩轨迹、确认回放、重算优势及首轮损失、对照重试顺序和策略、检查权重与完整 Git 记录。已有档案如需先查完整性，可执行 `python3 scripts/provenance.py --output scale-evidence --check`。
