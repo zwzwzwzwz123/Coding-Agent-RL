@@ -1,13 +1,9 @@
 """Paired per-task evaluation. Summaries can be regenerated without GPU access."""
 from __future__ import annotations
 import argparse
-import collections
 import csv
-import hashlib
-import json
 import random
 import statistics
-from pathlib import Path
 from audit import ROOT, read, dump, trace
 
 
@@ -35,7 +31,8 @@ def score(rows):
 
 def paired(before, after):
     """Paired task bootstrap. The four attempts on each task stay together."""
-    assert len(before) == len(after)
+    assert len(before) == len(after) and before
+    assert [r["task"] for r in before] == [r["task"] for r in after]
     x = [statistics.fmean(b["passed"])-statistics.fmean(a["passed"]) for a,b in zip(before, after)]
     rng = random.Random(42)
     n = len(x)
@@ -53,7 +50,10 @@ def check_group(group, row, cfg, expected_policy):
     task = read(ROOT / "data/raw" / (row["task"] + ".json"))
     target = set(task["FAIL_TO_PASS"] + task["PASS_TO_PASS"])
     attempts = []
+    initial_prompt = group["trajectories"][0]["messages"][:2]
     for j, t in enumerate(group["trajectories"]):
+        assert t["task"] == row["task"] and t["messages"][:2] == initial_prompt
+        assert len(t["messages"]) == 2+len(t["steps"])*2
         grades = t["final"]["results"]
         assert set(grades) == target
         passed = all(v == "PASSED" for v in grades.values())
@@ -79,7 +79,7 @@ def check_group(group, row, cfg, expected_policy):
                        tokens=sum(len(s["output_ids"]) for s in t["steps"]), state=t["state"],
                        seed=group["seed"], policy=expected_policy)
         attempts.append(summary)
-    return attempts, group["trajectories"][0]["messages"][:2]
+    return attempts, initial_prompt
 
 
 def write_csv(dst, rows):
@@ -90,6 +90,8 @@ def write_csv(dst, rows):
 
 
 def compare(studies, output):
+    if len({s[0] for s in studies}) != len(studies):
+        raise ValueError("Each policy needs a unique label")
     dest = ROOT / "results" / output
     dest.mkdir(exist_ok=True, parents=True)
     all_rows, details, initial_prompts, problems, policies = {}, [], {}, [], {}
@@ -99,6 +101,7 @@ def compare(studies, output):
         src = ROOT / "runs" / run
         cfg, split = read(src / "config.json"), read(src / "split.json")
         eval_cfg = {k:cfg.get(k) for k in ("eval_k","turns","context","max_new","eval_temperature","eval_seed")}
+        eval_cfg["scaffold"] = cfg.get("scaffold", "original")
         eval_settings = eval_settings or eval_cfg
         if eval_settings != eval_cfg:
             raise RuntimeError("nonmatching evaluation budget")
@@ -137,6 +140,7 @@ def compare(studies, output):
             row[k+"_attempts"] = " ".join(str(x) for x in data[task]["passed"])
         by_task.append(row)
     assert len(set(policies.values())) == len(policies), "expected distinct checkpoints"
+    assert len(policies) == len(studies)
     dump(dest/"summary.json",dict(config=eval_settings,policies=policies,
         intended=len(order),common=len(common),environment_errors=problems,metrics=summaries,paired=deltas))
     write_csv(dest/"tasks.csv",by_task)

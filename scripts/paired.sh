@@ -21,7 +21,8 @@ root = Path('runs') / sys.argv[1]
 history = json.loads((root/'train.json').read_text())
 accepted = [x for x in history if 'checkpoint' in x]
 events = [json.loads(s) for s in (root/'events.jsonl').read_text().splitlines()]
-if not accepted or not any(e.get('event')=='completed' and e['mode'] in ('train', 'all') for e in events):
+required = "all" if sys.argv[1] == "full01" else "train"
+if not accepted or not any(e.get('event')=='completed' and e['mode']==required for e in events):
     raise SystemExit(f'{root} has no completed training run')
 print(accepted[-1]['checkpoint'])
 PY

@@ -1,0 +1,62 @@
+import json
+
+import pytest
+
+from mile.agent import Agent, load_task
+from mile.guided import GuidedAgent
+from mile.credit import process_credit
+from mile.sandbox import grade
+
+
+@pytest.fixture
+def guided():
+    agent = GuidedAgent(load_task("kayak__pypika-96"))
+    try:
+        yield agent
+    finally:
+        agent.close()
+
+
+def test_only_public_data_used(guided):
+    altered = dict(guided.task, patch="FAKE_GOLD", test_patch="FAKE_TEST",
+                   FAIL_TO_PASS=["FAKE_TARGET"], PASS_TO_PASS=["FAKE_ORIGINAL"])
+    other = GuidedAgent(altered, train=False)
+    try:
+        assert guided.messages == other.messages
+        assert guided.suggestions("JoinType") == other.suggestions("JoinType")
+        assert guided.find("pypika/query.py", "") == other.find("pypika/query.py", "")
+        assert "test_left_outer_join" not in other.suggestions("JoinType")
+        assert "FAKE_" not in json.dumps(other.messages)
+    finally:
+        other.close()
+
+
+def test_guided_public_test(guided):
+    def invoke(path):
+        return guided.act(json.dumps({"tool":"run_test", "path":path}))
+    path = "pypika/tests/test_joins.py"
+    test = invoke(path)
+    assert test["ok"] and test["tool"] == "execute_bash"
+    assert "36 passed" in test["observation"]
+    assert not test["changed"] and "probe" not in test
+    for p in ["../" + path, path + " | head", "pypika/enums.py", "/tmp/test.py", "--help"]:
+        assert not invoke(p)["ok"]
+
+
+def test_guided_search_and_reward(guided):
+    base = grade(guided.task, guided.repo)
+    steps = [
+        guided.act('{"tool":"read_file","path":"pypika/enum.py"}'),
+        guided.act('{"tool":"search","query":"pypika/enum.py"}'),
+        guided.act('{"tool":"read_file","path":"pypika/enums.py"}'),
+        guided.act(json.dumps(dict(tool="edit_file",path="pypika/enums.py",
+            old="outer = 'OUTER'",new="outer = 'OUTER'\n    left_outer = 'LEFT OUTER'"))),
+    ]
+    assert not steps[0]["ok"] and not steps[0]["exposures"]
+    assert steps[1]["ok"] and "pypika/enums.py" in steps[1]["observation"]
+    assert "Public test options" in steps[3]["observation"]
+    assert "test_left_outer_join" not in steps[3]["observation"]
+    assert steps[3]["probe"]["fixed"] == 1
+    rows = process_credit(guided.task, base, steps)
+    assert [r["nav"] for r in rows] == [0, 0.2, 1.0, 1.0]
+    assert rows[3]["veri"] == pytest.approx(1 / 3)

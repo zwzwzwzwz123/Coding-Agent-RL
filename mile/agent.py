@@ -218,6 +218,13 @@ class Agent:
 
 
 def roll_group(remote, task_id, k, train, config, seed, progress=None):
+    scaffold = config.get("scaffold", "original")
+    agent_class = Agent
+    if scaffold == "guided":
+        from .guided import GuidedAgent
+        agent_class = GuidedAgent
+    elif scaffold != "original":
+        raise ValueError(f"Unsupported scaffold: {scaffold}")
     task = load_task(task_id)
     audit = json.loads((ROOT / f"data/qualification/{task_id}.json").read_text())
     if not audit["eligible"] or task["base_commit"] != audit["commit"]:
@@ -225,7 +232,7 @@ def roll_group(remote, task_id, k, train, config, seed, progress=None):
     agents = []
     try:
         for _ in range(k):
-            agents.append(Agent(task, turns=config["turns"], train=train))
+            agents.append(agent_class(task, turns=config["turns"], train=train))
         base = grade(task, agents[0].repo)
         if base["results"] != audit["checks"][0]["results"]:
             raise EnvironmentError("base drift")
