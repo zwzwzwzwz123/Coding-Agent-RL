@@ -1,0 +1,33 @@
+{
+  "initial": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+  "last": "8f90b8aa0cda23f0d78cd02b7753e883bbf94715979c4e54dd4b37d1e3906ec3",
+  "verified": {
+    "turns": 1951,
+    "edits": 145,
+    "generated": 91345,
+    "solved": 25,
+    "n": 216,
+    "invalid": 141,
+    "tool_errors": 487,
+    "action_truncations": 27,
+    "groups": 36,
+    "sample_and_env_s": 2292.1200000000003,
+    "context_stops": 1,
+    "turn_stops": 129,
+    "submits": 86,
+    "filter_mixed": 10,
+    "partial_or_missing": 8,
+    "policy_changes": 10,
+    "edited_trajectories": 133,
+    "binary_mixed": 10,
+    "train_tokens": 28343,
+    "masked_prompt_tokens": 843830,
+    "optimizer_steps": 20,
+    "peak_gib": 36.982,
+    "update_s": 395.5145,
+    "adapters_checked": 10,
+    "filter_hard": 26,
+    "filtered": 26,
+    "unique_tasks": 18
+  }
+}

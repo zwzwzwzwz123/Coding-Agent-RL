@@ -1,0 +1,23 @@
+{
+  "turns": 496,
+  "tokens": 28343,
+  "affected_turns": 0,
+  "affected_tokens": 0,
+  "flipped_tokens": 0,
+  "mean_abs_backward": 0.0,
+  "mean_abs_advantage": 0.48059985088025137,
+  "updates": 10,
+  "optimizer_steps": 20,
+  "max_first_loss_error": 1.7536026797326798e-08,
+  "max_reload_error": 0.0,
+  "max_grad_norm": 0.23735547065734863,
+  "max_clipped_fraction": 0.0072182121043864525,
+  "contributing_tasks": 5,
+  "updates_by_task": {
+    "kayak__pypika-96": 2,
+    "more-itertools__more-itertools-412": 2,
+    "asottile__add-trailing-comma-178": 2,
+    "slackapi__python-slack-sdk-1137": 2,
+    "wtforms__wtforms-808": 2
+  }
+}

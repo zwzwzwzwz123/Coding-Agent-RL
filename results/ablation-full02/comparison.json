@@ -1,0 +1,68 @@
+{
+  "config_delta": {
+    "lam": [
+      0.2,
+      0
+    ]
+  },
+  "initial": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+  "seed": 161803,
+  "first_update": {
+    "task": "kayak__pypika-96",
+    "seed": 161803,
+    "input_matches": 50,
+    "output_matches": 50,
+    "steps": 50,
+    "nonzero_backward": 22,
+    "changed_sign": 1,
+    "observation_timing_differences": 0,
+    "mean_abs_backward": 0.012993312000000003,
+    "max_abs_backward": 0.03960000000000001,
+    "full_after": "3fa583db21260f68c772e4f956cce05cb8c8eab7f82c7da6e1f4ae83e1af0ad6",
+    "noback_after": "0a92548378500e79681d2067152f5c8f73afd2a67bbf3f66c51b5dad18b68bb4"
+  },
+  "full02": {
+    "groups": 36,
+    "updates": 7,
+    "optimization_tokens": 21290,
+    "sampled_attempts": 216,
+    "sampled_tokens": 97937,
+    "accepted": [
+      "train-00-000-kayak__pypika-96",
+      "train-00-001-more-itertools__more-itertools-412",
+      "train-00-012-python-attrs__attrs-1417",
+      "train-00-016-wtforms__wtforms-808",
+      "train-01-001-more-itertools__more-itertools-412",
+      "train-01-012-python-attrs__attrs-1417",
+      "train-01-015-slackapi__python-slack-sdk-1137"
+    ],
+    "last": "dda5be6af118794e61ecfda6376695b4675fd983144c9d92f5608b391ebb45cb"
+  },
+  "noback02": {
+    "groups": 36,
+    "updates": 10,
+    "optimization_tokens": 28343,
+    "sampled_attempts": 216,
+    "sampled_tokens": 91345,
+    "accepted": [
+      "train-00-000-kayak__pypika-96",
+      "train-00-001-more-itertools__more-itertools-412",
+      "train-00-011-asottile__add-trailing-comma-178",
+      "train-00-015-slackapi__python-slack-sdk-1137",
+      "train-00-016-wtforms__wtforms-808",
+      "train-01-000-kayak__pypika-96",
+      "train-01-001-more-itertools__more-itertools-412",
+      "train-01-011-asottile__add-trailing-comma-178",
+      "train-01-015-slackapi__python-slack-sdk-1137",
+      "train-01-016-wtforms__wtforms-808"
+    ],
+    "last": "8f90b8aa0cda23f0d78cd02b7753e883bbf94715979c4e54dd4b37d1e3906ec3"
+  },
+  "common_update_groups": [
+    "train-00-000-kayak__pypika-96",
+    "train-00-001-more-itertools__more-itertools-412",
+    "train-00-016-wtforms__wtforms-808",
+    "train-01-001-more-itertools__more-itertools-412",
+    "train-01-015-slackapi__python-slack-sdk-1137"
+  ]
+}
