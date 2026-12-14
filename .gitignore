@@ -1,0 +1,14 @@
+/SWE-MILE/
+/tmp/
+/data/
+/logs/
+/models/
+/runs/
+/.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/.env
+/artifacts/

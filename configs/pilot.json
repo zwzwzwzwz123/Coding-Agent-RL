@@ -1,0 +1,7 @@
+{
+  "split": "configs/split-v1.json", "seed": 314159,
+  "turns": 10, "context": 8192, "max_new": 384,
+  "temperature": 1.0, "eval_temperature": 0.6, "k": 4, "eval_k": 4,
+  "lr": 0.00004, "kl": 0.001, "epochs": 2, "lam": 0.2,
+  "max_updates": 1, "passes": 1, "max_train_tasks": 3, "dynamic": true
+}

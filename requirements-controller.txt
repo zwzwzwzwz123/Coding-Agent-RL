@@ -1,0 +1,8 @@
+# Ubuntu 22.04, Python 3.10+
+numpy==1.26.4
+pyarrow==18.1.0
+pytest==8.4.1
+pydantic==2.11.7
+rich==13.9.4
+tomli==2.5.0
+requests==2.32.5

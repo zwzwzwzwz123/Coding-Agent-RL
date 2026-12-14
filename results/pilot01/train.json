@@ -1,0 +1,90 @@
+[
+  {
+    "epoch": 0,
+    "name": "train-00-000-kayak__pypika-96",
+    "task": "kayak__pypika-96",
+    "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "seed": 314159,
+    "mode": "train",
+    "resolution": "mixed",
+    "summary": {
+      "solved": 2,
+      "n": 4,
+      "reward": [
+        0.0,
+        0.0,
+        0.9,
+        0.5
+      ],
+      "turns": 40,
+      "edits": 4,
+      "tools": {
+        "search": 6,
+        "read_file": 22,
+        "invalid": 2,
+        "edit_file": 4,
+        "execute_bash": 6
+      },
+      "invalid": 2,
+      "tool_errors": 8,
+      "action_truncations": 0,
+      "stops": {
+        "turns": 4
+      },
+      "max_prompt": 6885,
+      "generated": 1662,
+      "final_fixed": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "regressions": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "finished_at": "2026-12-14T19:20:49+08:00",
+    "seconds": 140.469,
+    "checkpoint": "runs/pilot01/step-001",
+    "audit": {
+      "policy": "40c6fe5180fa5d5447771342efb979da4f778e8795429aec25f0b3e1adfb66bf",
+      "step": 1,
+      "base": "models/Qwen3.5-4B",
+      "trainable": 4915200,
+      "gpu": "NVIDIA RTX 6000D",
+      "torch": "2.8.0+cu128",
+      "peak_gib": 45.982,
+      "policy_before": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+      "weight_delta_l2": 0.13394822215754912,
+      "probe_logp_delta": 0.00387256545946002,
+      "masked_prompt_tokens": 108255,
+      "trained_tokens": 1662,
+      "turns": 40,
+      "epochs": [
+        {
+          "epoch": 1,
+          "grad_norm": 0.2894688844680786,
+          "loss": 0.01599986659347222,
+          "kl": 0.0,
+          "clipped_fraction": 0.0,
+          "mean_abs_logp_delta": 0.0,
+          "ratio_mean": 1.0
+        },
+        {
+          "epoch": 2,
+          "grad_norm": 0.1799902468919754,
+          "loss": 0.015177717994983733,
+          "kl": 0.00024098222436457335,
+          "clipped_fraction": 0.0006016847172081829,
+          "mean_abs_logp_delta": 0.005586850511528794,
+          "ratio_mean": 0.999402271711439
+        }
+      ],
+      "seconds": 91.8339,
+      "max_reload_logp_error": 0.0
+    }
+  }
+]
