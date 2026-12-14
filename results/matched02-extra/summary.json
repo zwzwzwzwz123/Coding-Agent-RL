@@ -1,0 +1,124 @@
+{
+  "config": {
+    "eval_k": 4,
+    "turns": 10,
+    "context": 8192,
+    "max_new": 384,
+    "eval_temperature": 0.6,
+    "eval_seed": 908321,
+    "scaffold": "original"
+  },
+  "policies": {
+    "base": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "full": "dda5be6af118794e61ecfda6376695b4675fd983144c9d92f5608b391ebb45cb",
+    "noback": "dfae61eb67ab99316ad7b7c03b8ee5e04215c514a5e371a3269d86bbe5ddc38b"
+  },
+  "intended": 10,
+  "common": 10,
+  "environment_errors": [],
+  "metrics": {
+    "base": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 2,
+      "first_rate": 0.2,
+      "solved_attempts": 6,
+      "avg_rate": 0.15,
+      "solved_any": 3,
+      "any_rate": 0.3,
+      "seconds": 531.686,
+      "generated": 16225,
+      "turns": 347,
+      "edits": 25,
+      "invalid": 18,
+      "tool_errors": 78,
+      "context_stops": 6,
+      "submits": 11
+    },
+    "full": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 1,
+      "first_rate": 0.1,
+      "solved_attempts": 6,
+      "avg_rate": 0.15,
+      "solved_any": 4,
+      "any_rate": 0.4,
+      "seconds": 445.9359999999999,
+      "generated": 17414,
+      "turns": 334,
+      "edits": 23,
+      "invalid": 58,
+      "tool_errors": 100,
+      "context_stops": 2,
+      "submits": 18
+    },
+    "noback": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 1,
+      "first_rate": 0.1,
+      "solved_attempts": 5,
+      "avg_rate": 0.125,
+      "solved_any": 3,
+      "any_rate": 0.3,
+      "seconds": 458.12,
+      "generated": 18156,
+      "turns": 347,
+      "edits": 34,
+      "invalid": 17,
+      "tool_errors": 82,
+      "context_stops": 0,
+      "submits": 16
+    }
+  },
+  "paired": {
+    "full_minus_base": {
+      "delta_avg": 0.0,
+      "paired_interval": [
+        -0.075,
+        0.075
+      ],
+      "more": 1,
+      "less": 1,
+      "tied": 8,
+      "gain_any": [
+        "pallets__click-1915"
+      ],
+      "lost_any": []
+    },
+    "noback_minus_base": {
+      "delta_avg": -0.025,
+      "paired_interval": [
+        -0.175,
+        0.125
+      ],
+      "more": 1,
+      "less": 2,
+      "tied": 7,
+      "gain_any": [
+        "pallets__click-1915"
+      ],
+      "lost_any": [
+        "keon__algorithms-402"
+      ]
+    },
+    "noback_minus_full": {
+      "delta_avg": -0.025,
+      "paired_interval": [
+        -0.1,
+        0.05
+      ],
+      "more": 1,
+      "less": 2,
+      "tied": 7,
+      "gain_any": [],
+      "lost_any": [
+        "keon__algorithms-402"
+      ]
+    }
+  }
+}

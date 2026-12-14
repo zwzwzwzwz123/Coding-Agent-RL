@@ -9,6 +9,6 @@
   "negative_tokens": 274,
   "max_lag": 9,
   "net_token_mass_abs": 214.25321116920003,
-  "sum_absolute_lag_mass": 217.37003344752003,
-  "lag5_absolute_mass_fraction": 0.14660961744395218
+  "sum_absolute_lag_mass": 217.37003344752006,
+  "lag5_absolute_mass_fraction": 0.14660961744395215
 }

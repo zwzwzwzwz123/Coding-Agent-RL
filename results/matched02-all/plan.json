@@ -1,0 +1,18 @@
+{
+  "seed": "02",
+  "updates": 7,
+  "arms": {
+    "full": {
+      "updates": 7,
+      "checkpoint": "runs/full02/step-007",
+      "policy": "dda5be6af118794e61ecfda6376695b4675fd983144c9d92f5608b391ebb45cb",
+      "trained_tokens": 21290
+    },
+    "noback": {
+      "updates": 10,
+      "checkpoint": "runs/noback02/step-007",
+      "policy": "dfae61eb67ab99316ad7b7c03b8ee5e04215c514a5e371a3269d86bbe5ddc38b",
+      "trained_tokens": 17454
+    }
+  }
+}

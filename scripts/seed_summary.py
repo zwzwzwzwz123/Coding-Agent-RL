@@ -6,10 +6,12 @@ import statistics
 from audit import ROOT, read, dump
 from compare import write_csv
 from aggregate import read_csv, compare_rows
+from scale_eval import cluster
 
 
-def summarize():
-    studies = [ROOT/"results"/name for name in ("paired-all", "replicated-all")]
+def summarize(aligned=False):
+    names = ("matched01-all", "matched02-all") if aligned else ("paired-all", "replicated-all")
+    studies = [ROOT/"results"/name for name in names]
     meta = [read(p/"summary.json") for p in studies]
     assert meta[0]["policies"]["base"] == meta[1]["policies"]["base"]
     assert meta[0]["config"] == meta[1]["config"]
@@ -34,10 +36,11 @@ def summarize():
               "base_reused":True, "mean_rates":{m:statistics.fmean(r[m] for r in rows) for m in groups}}
     for a,b in (("full","base"),("noback","base"),("full","noback")):
         result[a+"_minus_"+b] = compare_rows(groups[b],groups[a])
+        result[a+"_minus_"+b]["repo_cluster_interval"] = cluster(groups[b],groups[a])
     for name in ("full_minus_base","noback_minus_base","full_minus_noback"):
         result[name].pop("gain_any")
         result[name].pop("lost_any")
-    dest = ROOT/"results"/"two-seeds"
+    dest = ROOT/"results"/("two-seeds-matched" if aligned else "two-seeds")
     dest.mkdir(exist_ok=True,parents=True)
     dump(dest/"summary.json",result)
     write_csv(dest/"tasks.csv",rows)
@@ -46,3 +49,5 @@ def summarize():
 
 if __name__=="__main__":
     summarize()
+    if (ROOT/"results/matched02-all/summary.json").is_file():
+        summarize(aligned=True)

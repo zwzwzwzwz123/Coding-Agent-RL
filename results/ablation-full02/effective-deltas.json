@@ -4,22 +4,22 @@
     "task_full": "kayak__pypika-96",
     "task_noback": "kayak__pypika-96",
     "modules": 80,
-    "norm_full": 0.27593801732787626,
-    "norm_noback": 0.2766188775431256,
-    "cosine": 0.9762425651223827,
-    "distance": 0.06022671868644904,
-    "relative_to_full": 0.21826176497777103
+    "norm_full": 0.27593801732787604,
+    "norm_noback": 0.2766188775431253,
+    "cosine": 0.9762425651223845,
+    "distance": 0.06022671868644674,
+    "relative_to_full": 0.21826176497776287
   },
   "last_aligned": {
     "step": 7,
     "task_full": "slackapi__python-slack-sdk-1137",
     "task_noback": "more-itertools__more-itertools-412",
     "modules": 80,
-    "norm_full": 0.8836142363183761,
-    "norm_noback": 0.8548670841471143,
-    "cosine": 0.4754689454525529,
-    "distance": 0.8906510559958567,
-    "relative_to_full": 1.0079636784789705
+    "norm_full": 0.8836142363183755,
+    "norm_noback": 0.8548670841471139,
+    "cosine": 0.4754689454525534,
+    "distance": 0.8906510559958558,
+    "relative_to_full": 1.00796367847897
   },
   "identical_first_inputs": true
 }

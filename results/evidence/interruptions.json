@@ -7,5 +7,14 @@
     "environment_error": true,
     "task": "mpmath__mpmath-713",
     "reason": "mile.sandbox.EnvironmentError: verification changed for identical final snapshot"
+  },
+  {
+    "run": "full02",
+    "start": "2026-12-14T23:21:16+08:00",
+    "next_start": "2026-12-14T23:35:08+08:00",
+    "mode": "train",
+    "environment_error": false,
+    "task": "kayak__pypika-80",
+    "reason": "SSH worker transport exited with code 255 during the controller request"
   }
 ]

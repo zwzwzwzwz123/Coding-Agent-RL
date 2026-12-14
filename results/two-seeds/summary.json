@@ -32,7 +32,11 @@
       "iterative__shtab": 0.02976190476190476,
       "keon__algorithms": 0.02976190476190476,
       "pylons__waitress": 0.03571428571428571
-    }
+    },
+    "repo_cluster_interval": [
+      -0.03125,
+      0.05592105263157895
+    ]
   },
   "noback_minus_base": {
     "delta_avg": 0.03409090909090909,
@@ -55,7 +59,11 @@
       "iterative__shtab": 0.03571428571428571,
       "keon__algorithms": 0.02976190476190476,
       "pylons__waitress": 0.041666666666666664
-    }
+    },
+    "repo_cluster_interval": [
+      -0.046875,
+      0.06907894736842106
+    ]
   },
   "full_minus_noback": {
     "delta_avg": -0.005681818181818182,
@@ -78,6 +86,10 @@
       "iterative__shtab": -0.005952380952380952,
       "keon__algorithms": 0.0,
       "pylons__waitress": -0.005952380952380952
-    }
+    },
+    "repo_cluster_interval": [
+      -0.03125,
+      0.0234375
+    ]
   }
 }
