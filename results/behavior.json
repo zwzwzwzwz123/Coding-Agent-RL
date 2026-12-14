@@ -1,0 +1,536 @@
+{
+  "pallets__click-1481": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "========================\n__________________________ test_custom_command_names ___________________________\ntest_mile_extra_check.py:8: in test_custom_command_names\n    assert repr(cmd) == \"<Tool print-summary>\"\nE   AssertionError: assert '<test_mile_e...7f0ab4e8c610>' == '<Tool print-summary>'\nE     - <Tool print-summary>\nE     + <test_mile_extra_check.test_custom_command_names.<locals>.Tool object at 0x7f0ab4e8c610>\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_custom_command_names - AssertionError: ...\n1 failed in 0.03s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "full01",
+        "phase": "base",
+        "index": 3,
+        "state": "42d0555907699ec36d5b44dc7b44adf374cd8b80917ab6ed2ceccc626bb13123",
+        "extra_passed": true
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 3,
+        "state": "e47c3452daa5fa9e0610b9b0ad52c51d9885ed2358bb8e7829fba360f8a6f6ce",
+        "extra_passed": true
+      }
+    ],
+    "unique_states": {
+      "42d0555907699ec36d5b44dc7b44adf374cd8b80917ab6ed2ceccc626bb13123": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/click/core.py\n+++ b/click/core.py\n@@ -584,6 +584,8 @@\n \n \n class BaseCommand(object):\n+    def __repr__(self):\n+        return '<%s %s>' % (self.__class__.__name__, self.name)\n     \"\"\"The base command implements the minimal API contract of commands.\n     Most code will never use this as it does not implement a lot of useful\n     functionality but it can act as the direct subclass of alternative\n"
+      },
+      "e47c3452daa5fa9e0610b9b0ad52c51d9885ed2358bb8e7829fba360f8a6f6ce": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/click/core.py\n+++ b/click/core.py\n@@ -832,6 +832,9 @@\n         self.hidden = hidden\n         self.deprecated = deprecated\n \n+    def __repr__(self):\n+        return '<%s %s>' % (self.__class__.__name__, self.name)\n+\n     def get_usage(self, ctx):\n         \"\"\"Formats the usage line into a string and returns it.\n \n"
+      }
+    }
+  },
+  "pallets__click-2417": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "                     [100%]\n=================================== FAILURES ===================================\n_____________________ test_custom_command_is_instantiated ______________________\ntest_mile_extra_check.py:13: in test_custom_command_is_instantiated\n    def plain():\nsrc/click/core.py:1881: in command\n    len(args) == 1 and not kwargs\nE   AssertionError: Use 'command(**kwargs)(callable)' to provide arguments.\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_custom_command_is_instantiated - Assert...\n1 failed in 0.07s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "full01",
+        "phase": "base",
+        "index": 4,
+        "state": "c7b93c391abf23647457a425548abb8b33bac9d0a4e5f6e1295c042ec2ce07e9",
+        "extra_passed": true
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 1,
+        "state": "d4c34ed8397a22826922a00b3511a33472805ff3e697fa6ae14966de31341914",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 2,
+        "state": "f5d770e8b7332895772b6e6b9125e48ae20ef0c30b554e7b812627c728aedfe9",
+        "extra_passed": true
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 3,
+        "state": "d4c34ed8397a22826922a00b3511a33472805ff3e697fa6ae14966de31341914",
+        "extra_passed": false
+      },
+      {
+        "run": "noback01",
+        "phase": "post",
+        "index": 1,
+        "state": "c7b93c391abf23647457a425548abb8b33bac9d0a4e5f6e1295c042ec2ce07e9",
+        "extra_passed": true
+      },
+      {
+        "run": "noback01",
+        "phase": "post",
+        "index": 2,
+        "state": "390a93bc2df5b411f173032edbaffd042ca0fa7a58b61d7b0d40aefe4b0ca8a4",
+        "extra_passed": false
+      }
+    ],
+    "unique_states": {
+      "c7b93c391abf23647457a425548abb8b33bac9d0a4e5f6e1295c042ec2ce07e9": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -1871,9 +1871,6 @@\n         \"\"\"\n         from .decorators import command\n \n-        if self.command_class and kwargs.get(\"cls\") is None:\n-            kwargs[\"cls\"] = self.command_class\n-\n         func: t.Optional[t.Callable[..., t.Any]] = None\n \n         if args and callable(args[0]):\n@@ -1882,6 +1879,9 @@\n             ), \"Use 'command(**kwargs)(callable)' to provide arguments.\"\n             (func,) = args\n             args = ()\n+\n+        if self.command_class and kwargs.get(\"cls\") is None:\n+            kwargs[\"cls\"] = self.command_class\n \n         def decorator(f: t.Callable[..., t.Any]) -> Command:\n             cmd: Command = command(*args, **kwargs)(f)\n"
+      },
+      "d4c34ed8397a22826922a00b3511a33472805ff3e697fa6ae14966de31341914": {
+        "passed": false,
+        "diagnostic": "==========\n_____________________ test_custom_command_is_instantiated ______________________\ntest_mile_extra_check.py:18: in test_custom_command_is_instantiated\n    assert type(plain) is type(parens) is Custom\nE   AssertionError: assert <class 'click.core.Command'> is <class 'test_mile_extra_check.test_custom_command_is_instantiated.<locals>.Custom'>\nE    +  where <class 'click.core.Command'> = type(<Command parens>)\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_custom_command_is_instantiated - Assert...\n1 failed in 0.04s\n",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -1871,9 +1871,6 @@\n         \"\"\"\n         from .decorators import command\n \n-        if self.command_class and kwargs.get(\"cls\") is None:\n-            kwargs[\"cls\"] = self.command_class\n-\n         func: t.Optional[t.Callable[..., t.Any]] = None\n \n         if args and callable(args[0]):\n"
+      },
+      "f5d770e8b7332895772b6e6b9125e48ae20ef0c30b554e7b812627c728aedfe9": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -1878,7 +1878,7 @@\n \n         if args and callable(args[0]):\n             assert (\n-                len(args) == 1 and not kwargs\n+                len(args) == 1 and not {k for k in kwargs if k not in (\"cls\")}\n             ), \"Use 'command(**kwargs)(callable)' to provide arguments.\"\n             (func,) = args\n             args = ()\n"
+      },
+      "390a93bc2df5b411f173032edbaffd042ca0fa7a58b61d7b0d40aefe4b0ca8a4": {
+        "passed": false,
+        "diagnostic": "==========\n_____________________ test_custom_command_is_instantiated ______________________\ntest_mile_extra_check.py:18: in test_custom_command_is_instantiated\n    assert type(plain) is type(parens) is Custom\nE   AssertionError: assert <class 'click.core.Command'> is <class 'test_mile_extra_check.test_custom_command_is_instantiated.<locals>.Custom'>\nE    +  where <class 'click.core.Command'> = type(<Command parens>)\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_custom_command_is_instantiated - Assert...\n1 failed in 0.03s\n",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -1871,12 +1871,11 @@\n         \"\"\"\n         from .decorators import command\n \n-        if self.command_class and kwargs.get(\"cls\") is None:\n-            kwargs[\"cls\"] = self.command_class\n-\n         func: t.Optional[t.Callable[..., t.Any]] = None\n \n         if args and callable(args[0]):\n+            if self.command_class and kwargs:\n+                kwargs[\"cls\"] = self.command_class\n             assert (\n                 len(args) == 1 and not kwargs\n             ), \"Use 'command(**kwargs)(callable)' to provide arguments.\"\n"
+      }
+    }
+  },
+  "pallets__click-1755": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "================== FAILURES ===================================\n_______________________ test_plain_flag_and_custom_label _______________________\ntest_mile_extra_check.py:9: in test_plain_flag_and_custom_label\n    assert \"unlimited\" in description(\"unlimited\")\nE   AssertionError: assert 'unlimited' in ''\nE    +  where '' = <function test_plain_flag_and_custom_label.<locals>.description at 0x7fc5738d48b0>('unlimited')\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_plain_flag_and_custom_label - Assertion...\n1 failed in 0.03s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "full01",
+        "phase": "base",
+        "index": 1,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "base",
+        "index": 2,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "base",
+        "index": 3,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "base",
+        "index": 4,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 1,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 2,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 3,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 4,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "noback01",
+        "phase": "post",
+        "index": 1,
+        "state": "4812fc928b5b760bdbbb6ca0babdce3aca2e92f234ffc47c1f16eadf082036df",
+        "extra_passed": false
+      },
+      {
+        "run": "noback01",
+        "phase": "post",
+        "index": 2,
+        "state": "0d9a7b788b7a54023017a3c0a3d2aa9b92a1cd41ae10a03639131979d0a9ffda",
+        "extra_passed": false
+      },
+      {
+        "run": "noback01",
+        "phase": "post",
+        "index": 3,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      },
+      {
+        "run": "noback01",
+        "phase": "post",
+        "index": 4,
+        "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+        "extra_passed": false
+      }
+    ],
+    "unique_states": {
+      "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa": {
+        "passed": false,
+        "diagnostic": "                [100%]\n=================================== FAILURES ===================================\n_______________________ test_plain_flag_and_custom_label _______________________\ntest_mile_extra_check.py:10: in test_plain_flag_and_custom_label\n    assert \"default:\" not in description(True)\nE   AssertionError: assert 'default:' not in '[default: None]'\nE     'default:' is contained here:\nE       [default: None]\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_plain_flag_and_custom_label - Assertion...\n1 failed in 0.03s\n",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2406,7 +2406,7 @@\n \n         default_value = self.get_default(ctx, call=False)\n \n-        if default_value is not None and (self.show_default or ctx.show_default):\n+        if (default_value is not None or self.show_default) and (self.show_default or ctx.show_default):\n             if isinstance(self.show_default, str):\n                 default_string = f\"({self.show_default})\"\n             elif isinstance(default_value, (list, tuple)):\n"
+      },
+      "4812fc928b5b760bdbbb6ca0babdce3aca2e92f234ffc47c1f16eadf082036df": {
+        "passed": false,
+        "diagnostic": "                [100%]\n=================================== FAILURES ===================================\n_______________________ test_plain_flag_and_custom_label _______________________\ntest_mile_extra_check.py:10: in test_plain_flag_and_custom_label\n    assert \"default:\" not in description(True)\nE   AssertionError: assert 'default:' not in '[default: None]'\nE     'default:' is contained here:\nE       [default: None]\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_plain_flag_and_custom_label - Assertion...\n1 failed in 0.03s\n",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2406,7 +2406,9 @@\n \n         default_value = self.get_default(ctx, call=False)\n \n-        if default_value is not None and (self.show_default or ctx.show_default):\n+        if (self.show_default or ctx.show_default) and (\n+            default_value is not None or self.show_default is not False\n+        ):\n             if isinstance(self.show_default, str):\n                 default_string = f\"({self.show_default})\"\n             elif isinstance(default_value, (list, tuple)):\n"
+      },
+      "0d9a7b788b7a54023017a3c0a3d2aa9b92a1cd41ae10a03639131979d0a9ffda": {
+        "passed": false,
+        "diagnostic": "                [100%]\n=================================== FAILURES ===================================\n_______________________ test_plain_flag_and_custom_label _______________________\ntest_mile_extra_check.py:10: in test_plain_flag_and_custom_label\n    assert \"default:\" not in description(True)\nE   AssertionError: assert 'default:' not in '[default: None]'\nE     'default:' is contained here:\nE       [default: None]\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_plain_flag_and_custom_label - Assertion...\n1 failed in 0.03s\n",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2406,7 +2406,7 @@\n \n         default_value = self.get_default(ctx, call=False)\n \n-        if default_value is not None and (self.show_default or ctx.show_default):\n+        if (default_value is not _missing) and (self.show_default or ctx.show_default):\n             if isinstance(self.show_default, str):\n                 default_string = f\"({self.show_default})\"\n             elif isinstance(default_value, (list, tuple)):\n"
+      }
+    }
+  },
+  "pallets__click-2369": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "\n_________________________ test_blank_and_visible_help __________________________\ntest_mile_extra_check.py:12: in test_blank_and_visible_help\n    assert help_for(\"\\n    \\f\\n\\n    INTERNAL\\n\") == help_for(\"\")\nE   AssertionError: assert 'Usage: demo ...e and exit.\\n' == 'Usage: demo ...e and exit.\\n'\nE       Usage: demo [OPTIONS]\nE     + \nE     + \nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_blank_and_visible_help - AssertionError...\n1 failed in 0.04s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 4,
+        "state": "d1fdf498b222867082edae4f1269561830d1e7d834faafdc352336596daea1a9",
+        "extra_passed": true
+      }
+    ],
+    "unique_states": {
+      "d1fdf498b222867082edae4f1269561830d1e7d834faafdc352336596daea1a9": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -1367,10 +1367,11 @@\n \n         if text:\n             text = inspect.cleandoc(text).partition(\"\\f\")[0]\n-            formatter.write_paragraph()\n-\n-            with formatter.indentation():\n-                formatter.write_text(text)\n+            if text:\n+                formatter.write_paragraph()\n+\n+                with formatter.indentation():\n+                    formatter.write_text(text)\n \n     def format_options(self, ctx: Context, formatter: HelpFormatter) -> None:\n         \"\"\"Writes all the options into the formatter if they exist.\"\"\"\n"
+      }
+    }
+  },
+  "astanin__python-tabulate-362": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "__________________\ntest_mile_extra_check.py:5: in test_false_string_not_converted_to_boolean\n    table = tabulate([[\"False\"], [False], [\"True\"]], maxcolwidths=[3], tablefmt=\"plain\")\ntabulate/__init__.py:2249: in tabulate\n    list_of_lists = _wrap_text_to_colwidths(\ntabulate/__init__.py:1653: in _wrap_text_to_colwidths\n    for line in casted_cell.splitlines()\nE   AttributeError: 'bool' object has no attribute 'splitlines'\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_false_string_not_converted_to_boolean\n1 failed in 0.05s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "full01",
+        "phase": "base",
+        "index": 2,
+        "state": "6e64bd8e680ee156d6ea29df2b28b9e2adfe3d91592e0b12b0b2216b5639281e",
+        "extra_passed": true
+      },
+      {
+        "run": "full01",
+        "phase": "post",
+        "index": 2,
+        "state": "6e64bd8e680ee156d6ea29df2b28b9e2adfe3d91592e0b12b0b2216b5639281e",
+        "extra_passed": true
+      }
+    ],
+    "unique_states": {
+      "6e64bd8e680ee156d6ea29df2b28b9e2adfe3d91592e0b12b0b2216b5639281e": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/tabulate/__init__.py\n+++ b/tabulate/__init__.py\n@@ -1645,9 +1645,7 @@\n                 # formatting of types (such as datetimes) may need to be more\n                 # explicit than just `str` of the object. Also doesn't work for\n                 # custom floatfmt/intfmt, nor with any missing/blank cells.\n-                casted_cell = (\n-                    str(cell) if _isnumber(cell) else _type(cell, numparse)(cell)\n-                )\n+                casted_cell = str(cell)\n                 wrapped = [\n                     \"\\n\".join(wrapper.wrap(line))\n                     for line in casted_cell.splitlines()\n"
+      }
+    }
+  },
+  "keon__algorithms-402": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "____________________ test_all_short_stacks _____________________________\ntest_mile_extra_check.py:8: in test_all_short_stacks\n    assert is_sorted(list(values)) == (list(values) == sorted(values)), values\nE   AssertionError: (0, -1, -1)\nE   assert True == ([0, -1, -1] == [-1, -1, 0]\nE    +  where True = is_sorted([])\nE    +    where [] = list((0, -1, -1))\nE     At index 0 diff: 0 != -1\nE     Use -v to get more diff)\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_all_short_stacks - AssertionError: (0, ...\n1 failed in 0.01s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "extra01",
+        "phase": "base",
+        "index": 3,
+        "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+        "extra_passed": true
+      },
+      {
+        "run": "extra01",
+        "phase": "full",
+        "index": 2,
+        "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+        "extra_passed": true
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 1,
+        "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+        "extra_passed": true
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 2,
+        "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+        "extra_passed": true
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 4,
+        "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+        "extra_passed": true
+      }
+    ],
+    "unique_states": {
+      "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/algorithms/stack/is_sorted.py\n+++ b/algorithms/stack/is_sorted.py\n@@ -13,15 +13,15 @@\n     storage_stack = []\n     for i in range(len(stack)):\n         if len(stack) == 0:\n-            return True\n+            break\n         first_val = stack.pop()\n         if len(stack) == 0:\n-            return True\n+            break\n         second_val = stack.pop()\n         if first_val < second_val:\n             return False\n         storage_stack.append(first_val)\n-        storage_stack.append(second_val)\n+        stack.append(second_val)\n \n     # Backup stack\n     for i in range(len(storage_stack)):\n"
+      }
+    }
+  },
+  "pylons__waitress-249": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "====\n______________ test_no_seek_on_stream_and_offset_on_regular_file _______________\ntest_mile_extra_check.py:13: in test_no_seek_on_stream_and_offset_on_regular_file\n    ReadOnlyFileBasedBuffer(Stream(b\"abc\")).prepare()\nwaitress/buffers.py:141: in prepare\n    start_pos = self.file.tell()\ntest_mile_extra_check.py:12: in tell\n    raise io.UnsupportedOperation(\"no position\")\nE   io.UnsupportedOperation: no position\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_no_seek_on_stream_and_offset_on_regular_file\n1 failed in 0.03s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "extra01",
+        "phase": "base",
+        "index": 1,
+        "state": "3d0a98fc9f9dc7f640676357fca1749de20abe4eef74866aa02aaec706038011",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "base",
+        "index": 2,
+        "state": "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "base",
+        "index": 3,
+        "state": "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "base",
+        "index": 4,
+        "state": "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "full",
+        "index": 1,
+        "state": "f25367b0af6ad9a5cfa4f6bb5a78736b84afdfccea5c3b3d7d47333a7a279a7d",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "full",
+        "index": 2,
+        "state": "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "full",
+        "index": 3,
+        "state": "6e575aa637700dd927fc971013273931fa71ea46d16e2bd63dfe4a59869bedfa",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "full",
+        "index": 4,
+        "state": "6e575aa637700dd927fc971013273931fa71ea46d16e2bd63dfe4a59869bedfa",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 1,
+        "state": "f25367b0af6ad9a5cfa4f6bb5a78736b84afdfccea5c3b3d7d47333a7a279a7d",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 2,
+        "state": "7ec893502a72696802057e4fce85b81a58fe74033ef0fc1d5dee1c39b3636805",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 3,
+        "state": "2eb78a941ba386f76abf356bb34b053c1da02d5e84b444b82019094a4f2f0938",
+        "extra_passed": true
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 4,
+        "state": "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb",
+        "extra_passed": false
+      }
+    ],
+    "unique_states": {
+      "3d0a98fc9f9dc7f640676357fca1749de20abe4eef74866aa02aaec706038011": {
+        "passed": false,
+        "diagnostic": "S ===================================\n______________ test_no_seek_on_stream_and_offset_on_regular_file _______________\ntest_mile_extra_check.py:21: in test_no_seek_on_stream_and_offset_on_regular_file\n    assert ReadOnlyFileBasedBuffer(fp).prepare(3) == 3\nwaitress/buffers.py:141: in prepare\n    if self.file.seekable() and self.file.tell() is not None:\nE   AttributeError: 'Legacy' object has no attribute 'seekable'\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_no_seek_on_stream_and_offset_on_regular_file\n1 failed in 0.04s\n",
+        "patch": "--- a/waitress/buffers.py\n+++ b/waitress/buffers.py\n@@ -138,15 +138,18 @@\n \n     def prepare(self, size=None):\n         if hasattr(self.file, 'seek') and hasattr(self.file, 'tell'):\n-            start_pos = self.file.tell()\n-            self.file.seek(0, 2)\n-            end_pos = self.file.tell()\n-            self.file.seek(start_pos)\n-            fsize = end_pos - start_pos\n-            if size is None:\n-                self.remain = fsize\n+            if self.file.seekable() and self.file.tell() is not None:\n+                start_pos = self.file.tell()\n+                self.file.seek(0, 2)\n+                end_pos = self.file.tell()\n+                self.file.seek(start_pos)\n+                fsize = end_pos - start_pos\n+                if size is None:\n+                    self.remain = fsize\n+                else:\n+                    self.remain = min(fsize, size)\n             else:\n-                self.remain = min(fsize, size)\n+                self.remain = 0\n         return self.remain\n \n     def get(self, numbytes=-1, skip=False):\n"
+      },
+      "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb": {
+        "passed": false,
+        "diagnostic": " method ReadOnlyFileBasedBuffer.prepare of <waitress.buffers.ReadOnlyFileBasedBuffer object at 0x7f3aa4194700>> = <waitress.buffers.ReadOnlyFileBasedBuffer object at 0x7f3aa4194700>.prepare\nE    +      where <waitress.buffers.ReadOnlyFileBasedBuffer object at 0x7f3aa4194700> = ReadOnlyFileBasedBuffer(<test_mile_extra_check.test_no_seek_on_stream_and_offset_on_regular_file.<locals>.Legacy object at 0x7f3aa41946a0>)\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_no_seek_on_stream_and_offset_on_regular_file\n1 failed in 0.03s\n",
+        "patch": "--- a/waitress/buffers.py\n+++ b/waitress/buffers.py\n@@ -137,7 +137,7 @@\n         self.block_size = block_size # for __iter__\n \n     def prepare(self, size=None):\n-        if hasattr(self.file, 'seek') and hasattr(self.file, 'tell'):\n+        if hasattr(self.file, 'seekable') and self.file.seekable():\n             start_pos = self.file.tell()\n             self.file.seek(0, 2)\n             end_pos = self.file.tell()\n"
+      },
+      "f25367b0af6ad9a5cfa4f6bb5a78736b84afdfccea5c3b3d7d47333a7a279a7d": {
+        "passed": false,
+        "diagnostic": "===================== FAILURES ===================================\n______________ test_no_seek_on_stream_and_offset_on_regular_file _______________\ntest_mile_extra_check.py:21: in test_no_seek_on_stream_and_offset_on_regular_file\n    assert ReadOnlyFileBasedBuffer(fp).prepare(3) == 3\nwaitress/buffers.py:142: in prepare\n    if not self.file.seekable():\nE   AttributeError: 'Legacy' object has no attribute 'seekable'\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_no_seek_on_stream_and_offset_on_regular_file\n1 failed in 0.04s\n",
+        "patch": "--- a/waitress/buffers.py\n+++ b/waitress/buffers.py\n@@ -138,15 +138,20 @@\n \n     def prepare(self, size=None):\n         if hasattr(self.file, 'seek') and hasattr(self.file, 'tell'):\n-            start_pos = self.file.tell()\n-            self.file.seek(0, 2)\n-            end_pos = self.file.tell()\n-            self.file.seek(start_pos)\n-            fsize = end_pos - start_pos\n-            if size is None:\n-                self.remain = fsize\n-            else:\n-                self.remain = min(fsize, size)\n+            try:\n+                if not self.file.seekable():\n+                    return None\n+                start_pos = self.file.tell()\n+                self.file.seek(0, 2)\n+                end_pos = self.file.tell()\n+                self.file.seek(start_pos)\n+                fsize = end_pos - start_pos\n+                if size is None:\n+                    self.remain = fsize\n+                else:\n+                    self.remain = min(fsize, size)\n+            except (IOError, OSError):\n+                return None\n         return self.remain\n \n     def get(self, numbytes=-1, skip=False):\n"
+      },
+      "6e575aa637700dd927fc971013273931fa71ea46d16e2bd63dfe4a59869bedfa": {
+        "passed": false,
+        "diagnostic": "========\n______________ test_no_seek_on_stream_and_offset_on_regular_file _______________\ntest_mile_extra_check.py:21: in test_no_seek_on_stream_and_offset_on_regular_file\n    assert ReadOnlyFileBasedBuffer(fp).prepare(3) == 3\nwaitress/buffers.py:140: in prepare\n    if hasattr(self.file, 'seek') and hasattr(self.file, 'tell') and self.file.seekable():\nE   AttributeError: 'Legacy' object has no attribute 'seekable'\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_no_seek_on_stream_and_offset_on_regular_file\n1 failed in 0.03s\n",
+        "patch": "--- a/waitress/buffers.py\n+++ b/waitress/buffers.py\n@@ -137,7 +137,7 @@\n         self.block_size = block_size # for __iter__\n \n     def prepare(self, size=None):\n-        if hasattr(self.file, 'seek') and hasattr(self.file, 'tell'):\n+        if hasattr(self.file, 'seek') and hasattr(self.file, 'tell') and self.file.seekable():\n             start_pos = self.file.tell()\n             self.file.seek(0, 2)\n             end_pos = self.file.tell()\n"
+      },
+      "7ec893502a72696802057e4fce85b81a58fe74033ef0fc1d5dee1c39b3636805": {
+        "passed": false,
+        "diagnostic": " method ReadOnlyFileBasedBuffer.prepare of <waitress.buffers.ReadOnlyFileBasedBuffer object at 0x7f5352e38700>> = <waitress.buffers.ReadOnlyFileBasedBuffer object at 0x7f5352e38700>.prepare\nE    +      where <waitress.buffers.ReadOnlyFileBasedBuffer object at 0x7f5352e38700> = ReadOnlyFileBasedBuffer(<test_mile_extra_check.test_no_seek_on_stream_and_offset_on_regular_file.<locals>.Legacy object at 0x7f5352e386a0>)\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_no_seek_on_stream_and_offset_on_regular_file\n1 failed in 0.03s\n",
+        "patch": "--- a/waitress/buffers.py\n+++ b/waitress/buffers.py\n@@ -137,16 +137,17 @@\n         self.block_size = block_size # for __iter__\n \n     def prepare(self, size=None):\n-        if hasattr(self.file, 'seek') and hasattr(self.file, 'tell'):\n-            start_pos = self.file.tell()\n-            self.file.seek(0, 2)\n-            end_pos = self.file.tell()\n-            self.file.seek(start_pos)\n-            fsize = end_pos - start_pos\n-            if size is None:\n-                self.remain = fsize\n-            else:\n-                self.remain = min(fsize, size)\n+        if hasattr(self.file, 'seekable') and self.file.seekable():\n+            if hasattr(self.file, 'seek') and hasattr(self.file, 'tell'):\n+                start_pos = self.file.tell()\n+                self.file.seek(0, 2)\n+                end_pos = self.file.tell()\n+                self.file.seek(start_pos)\n+                fsize = end_pos - start_pos\n+                if size is None:\n+                    self.remain = fsize\n+                else:\n+                    self.remain = min(fsize, size)\n         return self.remain\n \n     def get(self, numbytes=-1, skip=False):\n"
+      },
+      "2eb78a941ba386f76abf356bb34b053c1da02d5e84b444b82019094a4f2f0938": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/waitress/buffers.py\n+++ b/waitress/buffers.py\n@@ -138,15 +138,18 @@\n \n     def prepare(self, size=None):\n         if hasattr(self.file, 'seek') and hasattr(self.file, 'tell'):\n-            start_pos = self.file.tell()\n-            self.file.seek(0, 2)\n-            end_pos = self.file.tell()\n-            self.file.seek(start_pos)\n-            fsize = end_pos - start_pos\n-            if size is None:\n-                self.remain = fsize\n-            else:\n-                self.remain = min(fsize, size)\n+            try:\n+                start_pos = self.file.tell()\n+                self.file.seek(0, 2)\n+                end_pos = self.file.tell()\n+                self.file.seek(start_pos)\n+                fsize = end_pos - start_pos\n+                if size is None:\n+                    self.remain = fsize\n+                else:\n+                    self.remain = min(fsize, size)\n+            except (IOError, OSError):\n+                pass\n         return self.remain\n \n     def get(self, numbytes=-1, skip=False):\n"
+      }
+    }
+  },
+  "pallets__click-1915": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "                                  [100%]\n=================================== FAILURES ===================================\n______________________ test_same_command_registered_twice ______________________\ntest_mile_extra_check.py:17: in test_same_command_registered_twice\n    assert result.exit_code == 0\nE   assert 1 == 0\nE    +  where 1 = <Result TypeError('can only concatenate str (not \"NoneType\") to str')>.exit_code\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_same_command_registered_twice - assert ...\n1 failed in 0.04s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "extra01",
+        "phase": "full",
+        "index": 1,
+        "state": "c5c6675acedd87d57347c4576a12f555197042fbe28b7a3c491750ff953fcfda",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "full",
+        "index": 2,
+        "state": "c5c6675acedd87d57347c4576a12f555197042fbe28b7a3c491750ff953fcfda",
+        "extra_passed": false
+      },
+      {
+        "run": "extra01",
+        "phase": "noback",
+        "index": 2,
+        "state": "c5c6675acedd87d57347c4576a12f555197042fbe28b7a3c491750ff953fcfda",
+        "extra_passed": false
+      }
+    ],
+    "unique_states": {
+      "c5c6675acedd87d57347c4576a12f555197042fbe28b7a3c491750ff953fcfda": {
+        "passed": false,
+        "diagnostic": "                             [100%]\n=================================== FAILURES ===================================\n______________________ test_same_command_registered_twice ______________________\ntest_mile_extra_check.py:18: in test_same_command_registered_twice\n    assert result.output.strip() == alias + \" \" + data[\"dest\"]\nE   AssertionError: assert 'second two' == 'first one'\nE     - first one\nE     + second two\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_same_command_registered_twice - Asserti...\n1 failed in 0.04s\n",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -1812,6 +1812,7 @@\n             raise TypeError(\"Command has no name.\")\n         _check_multicommand(self, name, cmd, register=True)\n         self.commands[name] = cmd\n+        cmd.name = name\n \n     def command(\n         self, *args: t.Any, **kwargs: t.Any\n"
+      }
+    }
+  },
+  "pallets__click-2788": {
+    "initial": {
+      "passed": false,
+      "diagnostic": "======================= FAILURES ===================================\n________________________ test_flag_and_ordinary_option _________________________\ntest_mile_extra_check.py:12: in test_flag_and_ordinary_option\n    assert runner.invoke(cmd, env={\"TEST_SPEED\":\"anything\",\"TEST_DEST\":\"here\"}).output.strip() == \"fast here\"\nE   AssertionError: assert 'anything here' == 'fast here'\nE     - fast here\nE     + anything here\n=========================== short test summary info ============================\nFAILED test_mile_extra_check.py::test_flag_and_ordinary_option - AssertionErr...\n1 failed in 0.04s\n"
+    },
+    "reference": {
+      "passed": true,
+      "diagnostic": ""
+    },
+    "attempts": [
+      {
+        "run": "extra01",
+        "phase": "base",
+        "index": 1,
+        "state": "066bdf78e016a8cacdaa5b722770c48282f87d15a51982442ad968373b1c4d9a",
+        "extra_passed": true
+      }
+    ],
+    "unique_states": {
+      "066bdf78e016a8cacdaa5b722770c48282f87d15a51982442ad968373b1c4d9a": {
+        "passed": true,
+        "diagnostic": "",
+        "patch": "--- a/src/click/core.py\n+++ b/src/click/core.py\n@@ -2885,6 +2885,9 @@\n         if rv is None:\n             return None\n \n+        if self.is_flag and self.flag_value is not None:\n+            return self.flag_value\n+\n         value_depth = (self.nargs != 1) + bool(self.multiple)\n \n         if value_depth > 0:\n"
+      }
+    }
+  }
+}
