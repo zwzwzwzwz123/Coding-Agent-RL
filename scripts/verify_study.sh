@@ -26,6 +26,13 @@ verify_run guidedextra01 base post full
 verify_run full02 train post
 verify_run noback02 train post
 verify_run extra02 full noback
+matched=()
+for name in matched01 matchedextra01 matched02 matchedextra02; do
+    if [[ -f "runs/$name/aligned.json" ]]; then
+        verify_run "$name" aligned
+        matched+=("$name")
+    fi
+done
 python3 -m mile.behavior
 python3 scripts/compare.py --study base full01 base --study full full01 post --study noback noback01 post --output paired
 python3 scripts/compare.py --study base extra01 base --study full extra01 full --study noback extra01 noback --output paired-extra
@@ -36,5 +43,6 @@ python3 scripts/compare.py --study base extra01 base --study full extra02 full -
 python3 scripts/aggregate.py both
 python3 scripts/aggregate.py replicated
 python3 scripts/seed_summary.py
-python3 scripts/evidence.py pilot01 full01 noback01 extra01 guided01 guidedextra01 full02 noback02 extra02
+python3 scripts/matched.py --offline 01 02
+python3 scripts/evidence.py pilot01 full01 noback01 extra01 guided01 guidedextra01 full02 noback02 extra02 "${matched[@]}"
 python3 scripts/report.py

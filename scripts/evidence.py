@@ -113,6 +113,9 @@ def audit_all(runs):
                 checkpoint=trained(phase+("02" if name=="extra02" else "01"))
             elif phase=="post" and name=="guidedextra01":
                 checkpoint=trained("guided01")
+            elif phase=="aligned":
+                plan=read(ROOT/"results"/("matched"+name[-2:]+"-all")/"plan.json")
+                checkpoint, = [r["policy"] for r in plan["arms"].values() if r["updates"]>plan["updates"]]
             else:
                 checkpoint=trained(name)
             results.append(verify_phase(src,phase,checkpoint,cfg,split))
