@@ -1,0 +1,17 @@
+{
+  "public_fields": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "problem_statement"
+  ],
+  "groups": 12,
+  "totals": {
+    "turns": 398,
+    "edits": 26,
+    "public_runs": 0,
+    "exact": 398,
+    "attempts": 48
+  },
+  "differences": []
+}
