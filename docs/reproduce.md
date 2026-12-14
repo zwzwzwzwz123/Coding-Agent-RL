@@ -154,3 +154,19 @@ python3 scripts/export_adapter.py pilot01 full01 noback01 guided01 full02 noback
 首条命令按照本次实验随附的摘要检查原始轨迹，仅适用于原始实验档案。复跑数据请单独存放。完整脚本会重新生成当前工作区的清单。每次启动记录的 `mile/*.py` 摘要与本地 Git 历史逐文件比对，找到内容完全相同的提交并写到 `results/evidence/launches.csv`。这一列标识源码内容，运行时 HEAD 还可能包含其他说明文档或脚本变更。
 
 算力统计以 `results/evidence/timing.csv` 的启动和结束时间为准，包含程序加载、网络通信、测试和中断恢复。单机计时器分别记录控制器采样用时和模型更新用时。在 WSL 实测中，这两者的和有时略大于墙钟时间，不能拿它们相加推算账单或纯 GPU 计算时间。真实费用需以租卡平台记录为准。
+
+## 7　扩展实验数据
+
+原研究与扩展研究的可见工具、测试和校验使用各自的独立依赖目录。新机器准备扩展 101 题时运行以下命令。若还要复核新三批候选，在第一条命令末尾添加 `--all-candidates`。已保存原始分片与资格记录时可用 `bash scripts/bootstrap_scale.sh --offline --all-candidates`，不会访问下载源。
+
+```bash
+bash scripts/bootstrap_scale.sh
+export MILE_CACHE="${MILE_SCALE_CACHE:-$HOME/.local/share/swe-mile-scale}"
+export PYTHONPATH="$MILE_CACHE/tools-deps:$PWD/SWE-MILE"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 scripts/training_diagnostics.py full01 guided01 noback01
+```
+
+准备脚本核对 90 个测试依赖、官方过滤后分片、任务原始字段、Git 提交和归档 SHA256，再做初次与独立的三态检查。初次证据在 `data/qualification`，复检在 `data/scale/recheck`。重跑默认沿用已落盘的记录，独立复现实验请用新目录。原实验已经验证的 49 题直接沿用其初次证据，复检使用扩展依赖。首次筛选中的速度和漂移排除依据在 [候选清单](../results/scale-data/candidates.csv)。不同硬件可能改变耗时，不依据新测速度重新分配正式任务。
+
+`python3 scripts/scale_manifest.py` 针对原始完整档案重新检查 146 个候选和冻结的 101 题，包括旧资格与速度排除决策。若只准备最终实验数据，不需要运行此归档脚本。开发与正式实验的预定顺序及指标见 [扩展设计](scale-study.md)。
