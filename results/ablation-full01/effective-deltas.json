@@ -1,0 +1,25 @@
+{
+  "first": {
+    "step": 1,
+    "task_full": "kayak__pypika-96",
+    "task_noback": "kayak__pypika-96",
+    "modules": 80,
+    "norm_full": 0.2834644696551607,
+    "norm_noback": 0.2794552573429193,
+    "cosine": 0.9603662520909643,
+    "distance": 0.07934291968218897,
+    "relative_to_full": 0.2799042849310567
+  },
+  "last_aligned": {
+    "step": 10,
+    "task_full": "asottile__add-trailing-comma-178",
+    "task_noback": "wtforms__wtforms-808",
+    "modules": 80,
+    "norm_full": 1.0774026553537763,
+    "norm_noback": 1.0461656576867622,
+    "cosine": 0.603977930685769,
+    "distance": 0.9453685489136815,
+    "relative_to_full": 0.8774514748186321
+  },
+  "identical_first_inputs": false
+}
