@@ -40,6 +40,9 @@ def interruptions(src, events):
                     if line.startswith("mile.sandbox.EnvironmentError:"):
                         row.update(environment_error=True,reason=line)
                         break
+                    if line.startswith("RuntimeError: Worker exit 255"):
+                        row.update(reason="SSH worker transport exited with code 255 during the controller request")
+                        break
         result.append(row)
     return result
 
