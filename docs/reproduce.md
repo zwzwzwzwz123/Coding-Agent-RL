@@ -210,3 +210,11 @@ mkdir -p data/reserve
 python3 -m mile.prepare --candidates configs/candidates-reserve.json --output data/reserve/eligible.json --workers 2
 python3 scripts/reserve_manifest.py
 ```
+
+## 10　只使用训练集和开发集的监控
+
+在扩展环境中，`python3 scripts/scale_health.py` 只读两条训练历史，核验任务种子和策略交接，输出累计及最近十组的实际更新题数、耗时、KL、截断和异常格式。首遍两臂均完成后、开始重试之前用 `python3 scripts/scale_health.py --save first` 记录诊断快照。正式训练完成后可改为 `--save final`。
+
+在开发队列 `bash scripts/scale.sh dev1` 或 `dev2` 结束后，分别用 `python3 scripts/scale_dev_compare.py dev1` 或 `dev2` 核对同一开发集的基线、完整训练和关闭回传版本，检查相同问题、策略、预算与提示。开发集已参与选配置，开发结果只用于检查训练行为。对应文件夹内的 decision-input.json 记录了实际使用的检查点和配对差值。
+
+对已经收集的轨迹，`python3 scripts/public_replay.py scale-full train` 可从公开字段重建完整对话。其他阶段将最后一项改为 `base` 或 `post`，以实际存在的阶段为准。重建结果见各运行对应的 *-visible.json 与 *-visible.csv。此步骤会实际运行公开测试，仅在有扩展沙箱的 WSL 环境执行。

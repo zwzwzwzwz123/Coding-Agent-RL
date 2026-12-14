@@ -9,6 +9,12 @@ bash scripts/bootstrap_scale.sh --offline
 python3 scripts/dev_scale.py
 python3 scripts/scale_plan.py verify
 trained=(scale-full scale-zero)
+for phase in dev1 dev2; do
+    if [[ -f "runs/scale-full-$phase/post.json" && -f "runs/scale-zero-$phase/post.json" ]]; then
+        python3 scripts/scale_dev_compare.py "$phase"
+    fi
+done
+python3 scripts/scale_health.py --save final
 python3 scripts/checkpoints.py --offline "${trained[@]}"
 python3 scripts/audit.py "${trained[@]}"
 python3 scripts/optimization.py "${trained[@]}"

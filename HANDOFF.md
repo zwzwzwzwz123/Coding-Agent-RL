@@ -45,3 +45,4 @@ git log -3 --oneline
 | [原研究设计](docs/study.md) 与 [扩展设计](docs/scale-study.md) | 数据隔离、评估口径、同预算和更新数对齐 |
 | [案例](docs/cases.md) | 指定测试与实际行为的差距，真实修复及退步 |
 | [复现操作](docs/reproduce.md) | 环境、启动、恢复、导出和独立重测 |
+| [面试备忘](docs/interview.md) | 从真实更新、信用翻转和故障恢复讲到消融结论的边界 |
