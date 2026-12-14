@@ -1,0 +1,124 @@
+{
+  "config": {
+    "eval_k": 4,
+    "turns": 10,
+    "context": 8192,
+    "max_new": 384,
+    "eval_temperature": 0.6,
+    "eval_seed": 908321,
+    "scaffold": "original"
+  },
+  "policies": {
+    "base": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "full": "d8807e472d0b8e59af08dd053b2f4bbddfe172d52acad81c1f898e1a5df7e249",
+    "noback": "bb270efa08281572785a7f4939f8188b7c97df5c927ccf1cc352847b61f6dc23"
+  },
+  "intended": 10,
+  "common": 10,
+  "environment_errors": [],
+  "metrics": {
+    "base": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 2,
+      "first_rate": 0.2,
+      "solved_attempts": 6,
+      "avg_rate": 0.15,
+      "solved_any": 3,
+      "any_rate": 0.3,
+      "seconds": 531.686,
+      "generated": 16225,
+      "turns": 347,
+      "edits": 25,
+      "invalid": 18,
+      "tool_errors": 78,
+      "context_stops": 6,
+      "submits": 11
+    },
+    "full": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 2,
+      "first_rate": 0.2,
+      "solved_attempts": 7,
+      "avg_rate": 0.175,
+      "solved_any": 3,
+      "any_rate": 0.3,
+      "seconds": 478.061,
+      "generated": 17150,
+      "turns": 295,
+      "edits": 43,
+      "invalid": 3,
+      "tool_errors": 89,
+      "context_stops": 0,
+      "submits": 29
+    },
+    "noback": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 2,
+      "first_rate": 0.2,
+      "solved_attempts": 8,
+      "avg_rate": 0.2,
+      "solved_any": 3,
+      "any_rate": 0.3,
+      "seconds": 478.96500000000003,
+      "generated": 18329,
+      "turns": 363,
+      "edits": 25,
+      "invalid": 8,
+      "tool_errors": 84,
+      "context_stops": 0,
+      "submits": 15
+    }
+  },
+  "paired": {
+    "full_minus_base": {
+      "delta_avg": 0.025,
+      "paired_interval": [
+        -0.075,
+        0.15
+      ],
+      "more": 1,
+      "less": 1,
+      "tied": 8,
+      "gain_any": [
+        "pallets__click-1915"
+      ],
+      "lost_any": [
+        "pallets__click-2788"
+      ]
+    },
+    "noback_minus_base": {
+      "delta_avg": 0.05,
+      "paired_interval": [
+        -0.05,
+        0.175
+      ],
+      "more": 2,
+      "less": 1,
+      "tied": 7,
+      "gain_any": [
+        "pallets__click-1915"
+      ],
+      "lost_any": [
+        "pallets__click-2788"
+      ]
+    },
+    "noback_minus_full": {
+      "delta_avg": 0.025,
+      "paired_interval": [
+        -0.075,
+        0.15
+      ],
+      "more": 1,
+      "less": 1,
+      "tied": 8,
+      "gain_any": [],
+      "lost_any": []
+    }
+  }
+}

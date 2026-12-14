@@ -25,8 +25,8 @@
     "optimizer_steps": 20,
     "peak_gib": 49.327,
     "update_s": 372.51410000000004,
+    "adapters_checked": 10,
     "filter_hard": 26,
-    "adapters_checked": 1,
     "filtered": 26,
     "unique_tasks": 18
   }

@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from aggregate import compare_rows, reduce_panel, sign_test
 from compare import score, paired
+from optimization import inspect_update
 
 
 def make_row(task, passed):
@@ -51,3 +52,20 @@ def test_frozen_comparisons():
     parts = [a["train"], a["eval"], b["train"], b["eval"]]
     assert len(set(sum(parts,[]))) == sum(map(len,parts))
     assert not {k.rsplit("-",1)[0] for k in a["train"]+b["train"]} & {k.rsplit("-",1)[0] for k in a["eval"]+b["eval"]}
+
+
+def test_recompute_token_weighted_ppo_loss():
+    group = {"task":"t", "trajectories":[{"steps":[
+        {"output_ids":[1,2,3], "advantage":1., "credit":{"backward":.03}},
+        {"output_ids":[4], "advantage":-1., "credit":{"backward":0.}}]}]}
+    first = dict(epoch=1, grad_norm=.1, ratio_mean=1., mean_abs_logp_delta=0.,
+                 clipped_fraction=0., kl=.1, loss=-.4999)
+    audit = dict(epochs=[first], trained_tokens=4, turns=2)
+    cfg = dict(epochs=1, lam=.2, kl=.001)
+    r = inspect_update(group, audit, cfg)
+    assert r["abs_error"] < 1e-10 and r["affected_tokens"] == 3
+    with pytest.raises(AssertionError):
+        inspect_update(group, audit, dict(cfg, lam=0))
+    first["loss"] = .0001  # Incorrect: equal weight for each action.
+    with pytest.raises(AssertionError):
+        inspect_update(group, audit, cfg)

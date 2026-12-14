@@ -1,0 +1,19 @@
+{
+  "turns": 40,
+  "tokens": 1662,
+  "affected_turns": 22,
+  "affected_tokens": 599,
+  "flipped_tokens": 0,
+  "mean_abs_backward": 0.008052605242429003,
+  "mean_abs_advantage": 0.5312833567719044,
+  "updates": 1,
+  "optimizer_steps": 2,
+  "max_first_loss_error": 8.442210777670489e-09,
+  "max_reload_error": 0.0,
+  "max_grad_norm": 0.2894688844680786,
+  "max_clipped_fraction": 0.0006016847172081829,
+  "contributing_tasks": 1,
+  "updates_by_task": {
+    "kayak__pypika-96": 1
+  }
+}

@@ -6,6 +6,7 @@ export PYTHONPATH="${MILE_CACHE:-$HOME/.local/share/swe-mile-lab}/tools-deps:$PW
 python3 -m pytest tests -q
 python3 scripts/manifest.py
 python3 scripts/audit.py pilot01 full01 noback01 guided01 full02 noback02
+python3 scripts/optimization.py pilot01 full01 noback01 guided01 full02 noback02
 python3 scripts/ablation.py full01 noback01
 python3 scripts/ablation.py full02 noback02
 python3 scripts/checkpoints.py --offline --final pilot01 full01 noback01 guided01 full02 noback02

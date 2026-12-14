@@ -1,0 +1,11 @@
+[
+  {
+    "run": "full01",
+    "start": "2026-12-14T19:23:55+08:00",
+    "next_start": "2026-12-14T19:32:13+08:00",
+    "mode": "all",
+    "environment_error": true,
+    "task": "mpmath__mpmath-713",
+    "reason": "mile.sandbox.EnvironmentError: verification changed for identical final snapshot"
+  }
+]

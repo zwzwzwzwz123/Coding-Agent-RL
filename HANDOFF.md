@@ -1,19 +1,16 @@
 # SWE-MILE 小模型复现交接
 
-**更新时间 2026-12-14 21:39（北京时间）｜主集三模型已完成，extra01 运行中，服务器计费中。**
+**更新时间 2026-12-14 22:04（北京时间）｜首组 22 题已复核，guided01 在训，第二组种子已排队。服务器计费中。**
 
 用户已授权本次 SSH 与 10 小时使用期，到 2026-12-15 04:51（北京时间）。控制器在 04:44 前预留退出时间，远端模型进程由 timeout 最晚 04:45 终止。用户自行关机。GPU 预计长时间闲置时立即通知用户，禁止代关机或未经确认追加费用。实例单价未知。无新增模型 API。这里不记凭据。
 
 ## 最新进度
 
-- 2026-12-14 21:39 第一批 12 题基线、full01、noback01 通过 7/48、10/48、6/48，任一次解决 4/12、5/12、2/12。144 次评估均已独立重测。noback01 检查点 SHA256、PEFT 独立加载、输入输出逐步分词、216 个训练终局及 148 次探测已核验。导出 artifacts/exports/noback01-step-010.zip。脚本 scripts/matched.py 将比较相同 10 次策略更新下的结果。当前只有 WSL 会话 90788 的模型队列。
+- 2026-12-14 22:04 工具复测已完成首组采样，主研究所有留出题的判分、逐步分词、原始采样策略均可追溯。
 
-- 2026-12-14 21:27 21:26 左右关闭回传对照结束训练，36 组、216 条、28 条训练过测，26 组全败，10 次更新、20 个优化步，训练 26,215 个 token。已独立验证 216 个终局和 148 个中间状态。初始和第一批回复证据在 results/ablation-full01/。原队列 90788 继续。下载对照最终检查点 step-010（bb270efa0828）会话 96541。在全部三模型研究和第二种子结束后用 python3 scripts/matched.py 01 02 复测实际更新数对齐的权重。
-
-- 正在运行的是本地 WSL 控制器会话 90788，按顺序执行 `bash scripts/paired.sh ablation` 和 `bash scripts/guided.sh`。当前 noback01 已完成 34 组及 9 次参数更新。日志 `logs/paired-queue.log`、`logs/guided-queue.log`。不要并发或改写正在执行的 shell 脚本。
-- 原始训练 full01 及第一批评估均完成。主权重 `artifacts/full01/step-012`，另有 `artifacts/exports/full01-step-012.zip`。全部十二个检查点已校验 4 个文件的 SHA256。最终 adapter 的参数摘要前缀为 d8807e472d0b，独立 PEFT 进程加载后平均绝对 logits 改变量 0.137267。重载后抽查的对数概率最大差为 0。
-- 下一步在 noback01 训练完成后先下载最终权重并校验，原队列会继续 post 评估、extra01 三模型扩展评估和新接口 guided01、guidedextra01 复测。第一组完成后生成 `python3 scripts/aggregate.py paired`，新接口复测完成后生成 `python3 scripts/aggregate.py both`。其后按授权余量执行第二训练种子和对齐更新数的评估。完整设计见 [docs/study.md](docs/study.md)。
-- 复核需执行 `scripts/tokens.py`、`scripts/checkpoints.py --final`、`scripts/load_adapter.py`、`scripts/export_adapter.py`，所有研究完成后再执行 `bash scripts/verify_study.sh`。项目总结、最终 README、离线报告及交接待最终数据。详见 [复现步骤](docs/reproduce.md)。
+- 22:03 以代码 03b36bb 开始 guided01，WSL 会话 90788 先执行三模型工具复测，再做 guidedextra01。日志 `logs/guided-queue.log`。独立会话 30752 等待 `runs/.guided.lock` 释放和 guided-extra 结果，随后合并两种接口、依次启动第二组种子和对齐更新次数的评估。日志 `logs/replica-queue.log` 与 `logs/matched-queue.log`。禁止同时启动第二个训练队列，勿编辑正在执行的 shell 文件。
+- 全部 full01、noback01 和 pilot01 共 23 个检查点已验证，导出 `artifacts/exports/full01-step-012.zip` 与 `artifacts/exports/noback01-step-010.zip`。两者均通过独立 PEFT 加载。中间检查点也有完整优化器状态。
+- 各新实验结束后同步最终权重，在模型机用 scripts/load_adapter.py 独立加载并取回结果。执行分词复核、导出与 WSL 回放，最后运行 `bash scripts/verify_study.sh`。完成 README、项目总结、离线报告与交接。详见 [复现说明](docs/reproduce.md) 和 [实验设计](docs/study.md)。
 
 ## 接手先查
 
@@ -30,6 +27,9 @@ git -C SWE-MILE rev-parse HEAD
 确认所有活动控制器已退出后，原始研究从 `bash scripts/paired.sh ablation` 续跑，仅扩展时可用 `bash scripts/paired.sh extra`。复测从 `bash scripts/guided.sh` 继续。第二种子使用 `bash scripts/replicate.sh`，步数配对用 `python3 scripts/matched.py 01 02`。均在已有权重和记录之上恢复。禁止覆盖同名检查点。
 
 ## 已核实的结果
+
+- 22:03 第一组 22 道留出题三模型全部完成。原始模型、full01、noback01 分别通过 13/88、17/88、14/88，任一次解决 7/22、8/22、5/22。所有 264 次评估终局的独立重测和逐步分词均已通过，无环境剔除。相对基线改善 3 题、退步 1 题，去掉 Click 后净差为零。见 [合并摘要](results/paired-all/summary.json)。
+- noback01 于 21:26 左右完成训练，36 组、216 条，26 组全败，10 次更新、20 个优化步、26,215 个生成 token。所有终局和 148 个探测已回放。两分支第一组生成完全相同，仅 1 条后续输入因公开测试耗时不同，第二训练种子同步移除这项噪声。两分支最大首轮损失复核误差低于 3e−8。full01 有 6,337 个训练 token 受到非零回传。
 
 - pilot01 在 PyPika #96 上实跑 4 条轨迹，2 条通过。1 次更新，1,662 个生成 token 参与梯度，屏蔽 108,255 个输入 token。LoRA 参数 L2 变化 0.133948。第 2 条轨迹第 9 步过测、第 10 步引入一项 P2P 回归，第 9 步得到 −0.00410 的回传。原始动作和信用明细见 [回归案例](results/pilot01/regression.json)。
 - full01 完成 34 组、204 条轨迹、12 次更新、24 个优化步、27,695 个生成 token。22 组全败被过滤，11 组二元结果混合，1 组全部成功但限轮奖励不同。峰值 49.941 GiB。204 个训练终局、148 个中间状态和 96 个主集评估终局均回放一致。原分词器重建 2,634 轮输入和输出，与存档完全匹配。

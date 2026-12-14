@@ -6,9 +6,42 @@ from collections import Counter
 import datetime as dt
 import json
 import math
+import re
 
 from audit import ROOT, read, dump, trace
 from compare import write_csv
+
+
+def interruptions(src, events):
+    """Locate aborted launches, including logs from before error events were added."""
+    starts = [i for i,e in enumerate(events) if e.get("event") == "start"]
+    result = []
+    for i, j in zip(starts, starts[1:]):
+        current = events[i]
+        if any(e.get("event") == "completed" for e in events[i:j]):
+            continue
+        recorded = [e for e in events[i:j] if e.get("event") == "environment_error"]
+        row = dict(run=src.name, start=current["time"], next_start=events[j]["time"],
+                   mode=current["mode"], environment_error=bool(recorded),
+                   task=recorded[-1]["task"] if recorded else None,
+                   reason=recorded[-1]["reason"] if recorded else None)
+        if not recorded:
+            log = ROOT/"logs"/f"{src.name}-{current['mode']}.log"
+            if log.is_file():
+                lines = log.read_text(encoding="utf8",errors="replace").splitlines()
+                in_window = False
+                for line in lines:
+                    if re.match(r"^\d{4}-\d\d-\d\dT",line):
+                        in_window = current["time"] <= line.split()[0] < events[j]["time"]
+                    if not in_window:
+                        continue
+                    if " begin train-" in line:
+                        row["task"] = line.split()[3]
+                    if line.startswith("mile.sandbox.EnvironmentError:"):
+                        row.update(environment_error=True,reason=line)
+                        break
+        result.append(row)
+    return result
 
 
 def verify_phase(src, phase, expected, cfg, split):
@@ -90,7 +123,7 @@ def verify_phase(src, phase, expected, cfg, split):
 
 
 def audit_all(runs):
-    results, timing = [],[]
+    results, timing, incidents = [],[],[]
     def trained(name):
         return read(ROOT/"results"/name/"train-audit.json")["last"]
     base = read(ROOT/"results/full01/train-audit.json")["initial"]
@@ -103,6 +136,11 @@ def audit_all(runs):
         finish = dt.datetime.fromisoformat(events[-1]["time"])
         attempts = [r for r in events if r.get("event")=="start"]
         failures = [r for r in events if r.get("event")=="environment_error"]
+        aborted = interruptions(src, events)
+        incidents.extend(aborted)
+        # A launch can fail before any error event is persisted. Count that case once.
+        unrecorded = sum(1 for a in aborted if a["environment_error"] and a["mode"] in ("train","all")
+                         and not any(a["start"] <= r["time"] < a["next_start"] for r in failures))
         phases=[p.stem for p in sorted(src.glob("*.json")) if p.stem not in ("config","split")]
         if "train" in phases:
             assert read(ROOT/"results"/name/"train-audit.json")["initial"] == base
@@ -123,17 +161,19 @@ def audit_all(runs):
         seconds=round(sum(r["sample_env_s"]+r["update_s"] for r in selected),3)
         timing.append(dict(run=name,start=start.isoformat(),finish=finish.isoformat(),
             wall_seconds=int((finish-start).total_seconds()),recorded_seconds=seconds,
-            worker_starts=len(attempts),train_environment_errors=len(failures),
+            worker_starts=len(attempts),interrupted_launches=len(aborted),train_environment_errors=len(failures)+unrecorded,
             evaluation_environment_errors=sum(r["env_errors"] for r in selected),actual_gpu_count=1))
     dest=ROOT/"results"/"evidence"
     dest.mkdir(parents=True,exist_ok=True)
     write_csv(dest/"phases.csv",results)
     write_csv(dest/"timing.csv",timing)
+    dump(dest/"interruptions.json",incidents)
     summary = {k:sum(r[k] for r in results) for k in ("attempts","turns","generated","probes","updates",
         "optimizer_steps","trained_tokens","masked_tokens","sample_env_s","update_s","env_errors","missing_attempts")}
     summary["train_attempts"]=sum(r["attempts"] for r in results if r["phase"]=="train")
     summary["eval_attempts"]=summary["attempts"]-summary["train_attempts"]
     summary["train_environment_errors"]=sum(r["train_environment_errors"] for r in timing)
+    summary["interrupted_launches"]=len(incidents)
     summary["run_elapsed_s"]=sum(r["wall_seconds"] for r in timing)
     summary["runs"]=runs
     dump(dest/"summary.json",summary)
