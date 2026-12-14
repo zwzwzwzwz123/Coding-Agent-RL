@@ -198,3 +198,13 @@ python3 scripts/gpu_checks.py adapter scale-full scale-zero
 ```
 
 下载工具从最后一次更新开始核对，重新执行会跳过完整文件，继续传输未取回的中间版本。模型独立加载结果已存在时会检查其策略标识，避免再次占用显卡。第一次完整离线复核前，按第 6 节在带 Transformers 的本地 Python 里执行 `scripts/tokens.py`。接着在 WSL 运行 `bash scripts/verify_scale.sh`。复核会读取原始压缩轨迹、确认回放、重算优势及首轮损失、对照重试顺序和策略、检查权重与完整 Git 记录。已有档案如需先查完整性，可执行 `python3 scripts/provenance.py --output scale-evidence --check`。
+
+## 9　补充留出复核
+
+以下两条只需在使用补充集时执行，使用扩展依赖环境。初次筛选和另起副本的独立三态复查分别由两个脚本完成。9 题不参与训练和开发。
+
+```bash
+mkdir -p data/reserve
+python3 -m mile.prepare --candidates configs/candidates-reserve.json --output data/reserve/eligible.json --workers 2
+python3 scripts/reserve_manifest.py
+```

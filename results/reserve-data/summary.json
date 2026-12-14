@@ -1,0 +1,11 @@
+{
+  "candidates": 39,
+  "accepted": 9,
+  "new_repos": 7,
+  "excluded": {
+    "base-execution": 23,
+    "base-p2p": 3,
+    "gold-return-code": 1,
+    "base-missing": 3
+  }
+}
