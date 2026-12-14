@@ -1,0 +1,83 @@
+{
+  "config_delta": {
+    "lam": [
+      0.2,
+      0
+    ]
+  },
+  "initial": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+  "seed": 314159,
+  "first_update": {
+    "task": "kayak__pypika-96",
+    "seed": 314159,
+    "input_matches": 66,
+    "output_matches": 66,
+    "steps": 66,
+    "nonzero_backward": 37,
+    "changed_sign": 0,
+    "observation_timing_differences": 0,
+    "mean_abs_backward": 0.014537110695818185,
+    "max_abs_backward": 0.03960000000000001,
+    "full_after": "3d42ce5ac5db0ace9de858b04491026626c24890a99253edd94106ed954a3b0e",
+    "noback_after": "9f087036d11ef6d37f938a86119093287ab27bc2b598b146edd70c08a0aab7b2"
+  },
+  "scale-full": {
+    "groups": 60,
+    "updates": 14,
+    "optimization_tokens": 56237,
+    "sampled_attempts": 360,
+    "sampled_tokens": 224227,
+    "accepted": [
+      "train-00-000-kayak__pypika-96",
+      "train-00-001-more-itertools__more-itertools-412",
+      "train-00-009-slackapi__python-slack-sdk-1137",
+      "train-00-018-sdv-dev__rdt-776",
+      "train-00-020-alteryx__woodwork-1557",
+      "train-00-028-mpmath__mpmath-854",
+      "train-00-033-pyomo__pyomo-2504",
+      "train-00-034-amaranth-lang__amaranth-806",
+      "train-00-038-sdv-dev__rdt-963",
+      "train-00-040-asottile__add-trailing-comma-178",
+      "train-00-044-sdv-dev__rdt-640",
+      "train-00-046-amaranth-lang__amaranth-1434",
+      "train-00-053-wtforms__wtforms-808",
+      "train-00-059-laspy__laspy-289"
+    ],
+    "last": "c27ad0500e018fd08f8ce7bd76e06a85f292e10f96565396e1612e91d7518f99"
+  },
+  "scale-zero": {
+    "groups": 60,
+    "updates": 13,
+    "optimization_tokens": 48158,
+    "sampled_attempts": 360,
+    "sampled_tokens": 225499,
+    "accepted": [
+      "train-00-000-kayak__pypika-96",
+      "train-00-001-more-itertools__more-itertools-412",
+      "train-00-009-slackapi__python-slack-sdk-1137",
+      "train-00-018-sdv-dev__rdt-776",
+      "train-00-019-amaranth-lang__amaranth-1135",
+      "train-00-020-alteryx__woodwork-1557",
+      "train-00-038-sdv-dev__rdt-963",
+      "train-00-041-kayak__pypika-112",
+      "train-00-043-mpmath__mpmath-713",
+      "train-00-044-sdv-dev__rdt-640",
+      "train-00-046-amaranth-lang__amaranth-1434",
+      "train-00-053-wtforms__wtforms-808",
+      "train-00-059-laspy__laspy-289"
+    ],
+    "last": "c606aaf174fa1f60fb1b56dc4f097ae7c5ee59282b7d06755afe0d96356f3cbe"
+  },
+  "common_update_groups": [
+    "train-00-000-kayak__pypika-96",
+    "train-00-001-more-itertools__more-itertools-412",
+    "train-00-009-slackapi__python-slack-sdk-1137",
+    "train-00-018-sdv-dev__rdt-776",
+    "train-00-020-alteryx__woodwork-1557",
+    "train-00-038-sdv-dev__rdt-963",
+    "train-00-044-sdv-dev__rdt-640",
+    "train-00-046-amaranth-lang__amaranth-1434",
+    "train-00-053-wtforms__wtforms-808",
+    "train-00-059-laspy__laspy-289"
+  ]
+}
