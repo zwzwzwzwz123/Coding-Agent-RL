@@ -1,0 +1,113 @@
+{
+  "base": {
+    "checkpoint": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "original": {
+      "tasks": 22,
+      "attempts": 88,
+      "k": 4,
+      "solved_first": 3,
+      "first_rate": 0.13636363636363635,
+      "solved_attempts": 13,
+      "avg_rate": 0.14772727272727273,
+      "solved_any": 7,
+      "any_rate": 0.3181818181818182
+    },
+    "guided": {
+      "tasks": 22,
+      "attempts": 88,
+      "k": 4,
+      "solved_first": 1,
+      "first_rate": 0.045454545454545456,
+      "solved_attempts": 6,
+      "avg_rate": 0.06818181818181818,
+      "solved_any": 3,
+      "any_rate": 0.13636363636363635
+    },
+    "guided_minus_original": {
+      "delta_avg": -0.07954545454545454,
+      "paired_interval": [
+        -0.14772727272727273,
+        -0.022727272727272728
+      ],
+      "more": 0,
+      "less": 6,
+      "tied": 16,
+      "gain_any": [],
+      "lost_any": [
+        "pallets__click-1481",
+        "pallets__click-2417",
+        "keon__algorithms-402",
+        "pallets__click-2788"
+      ],
+      "sign_test_two_sided": 0.03125,
+      "num_repos": 8,
+      "repo_macro_delta": -0.10511363636363637,
+      "leave_one_repo_out": {
+        "pallets__click": -0.06818181818181818,
+        "pallets__jinja": -0.10294117647058823,
+        "astanin__python-tabulate": -0.08333333333333333,
+        "jsonpickle__jsonpickle": -0.08333333333333333,
+        "codezonediitj__pydatastructs": -0.08333333333333333,
+        "iterative__shtab": -0.08333333333333333,
+        "keon__algorithms": -0.07142857142857142,
+        "pylons__waitress": -0.05952380952380952
+      }
+    }
+  },
+  "full": {
+    "checkpoint": "d8807e472d0b8e59af08dd053b2f4bbddfe172d52acad81c1f898e1a5df7e249",
+    "original": {
+      "tasks": 22,
+      "attempts": 88,
+      "k": 4,
+      "solved_first": 4,
+      "first_rate": 0.18181818181818182,
+      "solved_attempts": 17,
+      "avg_rate": 0.19318181818181818,
+      "solved_any": 8,
+      "any_rate": 0.36363636363636365
+    },
+    "guided": {
+      "tasks": 22,
+      "attempts": 88,
+      "k": 4,
+      "solved_first": 1,
+      "first_rate": 0.045454545454545456,
+      "solved_attempts": 13,
+      "avg_rate": 0.14772727272727273,
+      "solved_any": 8,
+      "any_rate": 0.36363636363636365
+    },
+    "guided_minus_original": {
+      "delta_avg": -0.045454545454545456,
+      "paired_interval": [
+        -0.14772727272727273,
+        0.045454545454545456
+      ],
+      "more": 2,
+      "less": 5,
+      "tied": 15,
+      "gain_any": [
+        "pallets__jinja-1665",
+        "pallets__click-2788"
+      ],
+      "lost_any": [
+        "pallets__click-1481",
+        "keon__algorithms-402"
+      ],
+      "sign_test_two_sided": 0.453125,
+      "num_repos": 8,
+      "repo_macro_delta": -0.1215909090909091,
+      "leave_one_repo_out": {
+        "pallets__click": -0.06818181818181818,
+        "pallets__jinja": -0.07352941176470588,
+        "astanin__python-tabulate": -0.047619047619047616,
+        "jsonpickle__jsonpickle": -0.047619047619047616,
+        "codezonediitj__pydatastructs": -0.047619047619047616,
+        "iterative__shtab": -0.047619047619047616,
+        "keon__algorithms": -0.03571428571428571,
+        "pylons__waitress": -0.011904761904761904
+      }
+    }
+  }
+}

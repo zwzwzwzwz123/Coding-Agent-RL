@@ -1,0 +1,13 @@
+group,attempts,turns,edits,public_runs,exact,footer_only,other_public_variation
+base-000-pallets__click-1615,4,40,0,0,40,0,0
+base-001-pallets__click-1930,4,36,3,3,33,3,0
+base-002-pallets__click-1481,4,40,0,0,40,0,0
+base-003-pallets__click-2217,4,37,5,4,34,3,0
+base-004-pallets__click-2417,4,24,3,3,23,1,0
+base-005-pallets__click-1755,4,20,4,4,16,4,0
+base-006-pallets__click-2369,4,37,2,2,36,1,0
+base-007-pallets__jinja-1449,4,37,4,2,35,2,0
+base-008-pallets__jinja-1702,4,32,4,4,28,4,0
+base-009-pallets__jinja-1782,4,28,7,5,26,2,0
+base-010-astanin__python-tabulate-362,4,38,2,1,37,1,0
+base-011-jsonpickle__jsonpickle-469,4,39,1,1,38,1,0

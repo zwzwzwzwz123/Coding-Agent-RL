@@ -1,0 +1,128 @@
+{
+  "config": {
+    "eval_k": 4,
+    "turns": 10,
+    "context": 8192,
+    "max_new": 384,
+    "eval_temperature": 0.6,
+    "eval_seed": 908321,
+    "scaffold": "guided"
+  },
+  "policies": {
+    "base": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "full": "d8807e472d0b8e59af08dd053b2f4bbddfe172d52acad81c1f898e1a5df7e249",
+    "guided": "5c9b6016e9ac93470d2e7b9e05bbd4bb275b3086624a417744a2c7e20cab63a3"
+  },
+  "intended": 10,
+  "common": 10,
+  "environment_errors": [],
+  "metrics": {
+    "base": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 0,
+      "first_rate": 0.0,
+      "solved_attempts": 2,
+      "avg_rate": 0.05,
+      "solved_any": 1,
+      "any_rate": 0.1,
+      "seconds": 470.526,
+      "generated": 16073,
+      "turns": 376,
+      "edits": 23,
+      "invalid": 32,
+      "tool_errors": 71,
+      "context_stops": 1,
+      "submits": 13
+    },
+    "full": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 0,
+      "first_rate": 0.0,
+      "solved_attempts": 5,
+      "avg_rate": 0.125,
+      "solved_any": 4,
+      "any_rate": 0.4,
+      "seconds": 340.676,
+      "generated": 12600,
+      "turns": 332,
+      "edits": 42,
+      "invalid": 6,
+      "tool_errors": 57,
+      "context_stops": 0,
+      "submits": 25
+    },
+    "guided": {
+      "tasks": 10,
+      "attempts": 40,
+      "k": 4,
+      "solved_first": 1,
+      "first_rate": 0.1,
+      "solved_attempts": 6,
+      "avg_rate": 0.15,
+      "solved_any": 3,
+      "any_rate": 0.3,
+      "seconds": 401.174,
+      "generated": 12599,
+      "turns": 353,
+      "edits": 35,
+      "invalid": 8,
+      "tool_errors": 36,
+      "context_stops": 0,
+      "submits": 18
+    }
+  },
+  "paired": {
+    "full_minus_base": {
+      "delta_avg": 0.075,
+      "paired_interval": [
+        -0.05,
+        0.2
+      ],
+      "more": 3,
+      "less": 1,
+      "tied": 6,
+      "gain_any": [
+        "pallets__jinja-1665",
+        "pallets__click-1915",
+        "pallets__click-2788"
+      ],
+      "lost_any": []
+    },
+    "guided_minus_base": {
+      "delta_avg": 0.1,
+      "paired_interval": [
+        0.0,
+        0.225
+      ],
+      "more": 3,
+      "less": 0,
+      "tied": 7,
+      "gain_any": [
+        "keon__algorithms-402",
+        "pallets__click-2788"
+      ],
+      "lost_any": []
+    },
+    "guided_minus_full": {
+      "delta_avg": 0.025,
+      "paired_interval": [
+        -0.125,
+        0.225
+      ],
+      "more": 2,
+      "less": 3,
+      "tied": 5,
+      "gain_any": [
+        "keon__algorithms-402"
+      ],
+      "lost_any": [
+        "pallets__jinja-1665",
+        "pallets__click-1915"
+      ]
+    }
+  }
+}

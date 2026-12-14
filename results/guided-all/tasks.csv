@@ -1,0 +1,23 @@
+task,base,base_attempts,full,full_attempts,guided,guided_attempts,partition
+pallets__click-1615,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,main
+pallets__click-1930,0,0 0 0 0,0,0 0 0 0,1,1 0 0 0,main
+pallets__click-1481,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,main
+pallets__click-2217,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,main
+pallets__click-2417,0,0 0 0 0,3,1 1 1 0,3,0 1 1 1,main
+pallets__click-1755,3,0 1 1 1,3,0 1 1 1,3,1 0 1 1,main
+pallets__click-2369,0,0 0 0 0,1,0 1 0 0,0,0 0 0 0,main
+pallets__jinja-1449,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,main
+pallets__jinja-1702,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,main
+pallets__jinja-1782,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,main
+astanin__python-tabulate-362,1,1 0 0 0,1,0 0 1 0,0,0 0 0 0,main
+jsonpickle__jsonpickle-469,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,main
+codezonediitj__pydatastructs-211,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,extra
+iterative__shtab-182,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,extra
+keon__algorithms-402,0,0 0 0 0,0,0 0 0 0,1,0 0 0 1,extra
+pylons__waitress-249,2,0 1 0 1,1,0 1 0 0,4,1 1 1 1,extra
+pallets__jinja-1852,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,extra
+pallets__jinja-1665,0,0 0 0 0,1,0 0 1 0,0,0 0 0 0,extra
+pallets__click-1617,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,extra
+pallets__click-1915,0,0 0 0 0,1,0 1 0 0,0,0 0 0 0,extra
+pallets__click-2696,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0,extra
+pallets__click-2788,0,0 0 0 0,2,0 1 1 0,1,0 0 0 1,extra
