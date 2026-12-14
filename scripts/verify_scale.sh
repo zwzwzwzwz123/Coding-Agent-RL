@@ -20,6 +20,7 @@ python3 scripts/audit.py "${trained[@]}"
 python3 scripts/optimization.py "${trained[@]}"
 python3 scripts/horizon.py "${trained[@]}"
 python3 scripts/training_diagnostics.py "${trained[@]}"
+python3 scripts/scale_coverage.py "${trained[@]}"
 python3 scripts/ablation.py scale-full scale-zero
 python3 scripts/effective_delta.py scale-full scale-zero
 python3 scripts/scale_eval.py summarize

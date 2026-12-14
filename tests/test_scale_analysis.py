@@ -110,3 +110,18 @@ def test_elapsed_time_excludes_interleaved_work():
             for name,second in [("start",0),("start",5),("completed",20),("start",40),("completed",55)]]
     rows.insert(2,dict(task="training row"))
     assert completed_seconds(rows)==30
+
+
+def test_progress_is_disjoint_and_repeat_tasks_are_not_double_counted():
+    from scale_coverage import aggregate, path_status
+    trajectory = dict(solved=False,steps=[])
+    assert path_status(trajectory) == "never_changed"
+    for fixed,solved,result in [(0,False,"no_f2p_progress"),(1,False,"partial_or_regressed"),(1,True,"lost_repair")]:
+        trajectory["steps"].append(dict(probe=dict(fixed=fixed,solved=solved)))
+        assert path_status(trajectory) == result
+    assert path_status(dict(trajectory,solved=True)) == "solved"
+    row = dict(task="a__repo-1",updated=1,trained=2,epoch=0,result="mixed")
+    stats = aggregate([row, dict(row,epoch=1), dict(row,task="b__other-2",trained=4)])
+    assert (stats["updated"], stats["independent_updated"], stats["trained"]) == (3,2,8)
+    assert stats["inverse_token_concentration"] == pytest.approx(2)
+    assert aggregate([])["largest_task_token_fraction"] is None
