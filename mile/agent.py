@@ -184,7 +184,8 @@ class Agent:
             return
         start = time.monotonic()
         s = self.act(generated["text"])
-        if (getattr(self, "stable_train_timings", False) and self.train
+        if ((getattr(self, "stable_test_timings", False)
+             or (getattr(self, "stable_train_timings", False) and self.train))
                 and s["tool"] == "execute_bash" and s["ok"]):
             s["observation"] = strip_test_timing(s["observation"])
         s.update(generated)
@@ -221,7 +222,7 @@ class Agent:
 
 
 def strip_test_timing(text):
-    """Remove pytest's footer duration only in the prespecified replication arms."""
+    """Remove the pytest footer duration for arms with timing normalization enabled."""
     return re.sub(r"(?m)(?<=\S) in \d+(?:\.\d+)?s(?=\s*(?:=+)?$)", "", text)
 
 
@@ -231,10 +232,18 @@ def roll_group(remote, task_id, k, train, config, seed, progress=None):
     if scaffold == "guided":
         from .guided import GuidedAgent
         agent_class = GuidedAgent
+    elif scaffold == "focused":
+        from .focused import FocusedAgent
+        agent_class = FocusedAgent
     elif scaffold != "original":
         raise ValueError(f"Unsupported scaffold: {scaffold}")
     task = load_task(task_id)
     audit = json.loads((ROOT / f"data/qualification/{task_id}.json").read_text())
+    if config.get("scale_recheck"):
+        recheck = json.loads((ROOT / f"data/scale/recheck/{task_id}.json").read_text())
+        if recheck["sha256"] != audit["sha256"] or recheck["checks"][0]["results"] != audit["checks"][0]["results"]:
+            raise EnvironmentError("independent recheck disagrees with qualification")
+        audit = recheck
     if not audit["eligible"] or task["base_commit"] != audit["commit"]:
         raise EnvironmentError(f"unqualified task {task_id}")
     agents = []
@@ -242,6 +251,7 @@ def roll_group(remote, task_id, k, train, config, seed, progress=None):
         for _ in range(k):
             agents.append(agent_class(task, turns=config["turns"], train=train))
             agents[-1].stable_train_timings = config.get("stable_train_timings", False)
+            agents[-1].stable_test_timings = config.get("stable_test_timings", False)
         base = grade(task, agents[0].repo)
         if base["results"] != audit["checks"][0]["results"]:
             raise EnvironmentError("base drift")

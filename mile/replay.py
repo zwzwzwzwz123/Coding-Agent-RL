@@ -12,11 +12,19 @@ from .prepare import save
 
 
 def replay_one(t):
-    actor = Agent(load_task(t["task"]), train=False)
+    line_edits = any(s.get("edit_mode") == "lines" for s in t["steps"])
+    if line_edits:
+        from .focused import FocusedAgent
+        actor = FocusedAgent(load_task(t["task"]), train=False)
+    else:
+        actor = Agent(load_task(t["task"]), train=False)
     observations = []
     try:
         for i, s in enumerate(t["steps"], 1):
             assert s["before"] == actor.state
+            if line_edits and s["tool"] == "read_file" and s["ok"]:
+                read = actor.act(s["text"])
+                assert read["ok"] and read["observation"] == s["observation"]
             if s["changed"]:
                 applied = actor.act(s["text"])
                 assert applied["ok"] and applied["changed"] == s["changed"]
