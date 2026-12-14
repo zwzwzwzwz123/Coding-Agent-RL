@@ -1,0 +1,83 @@
+{
+  "tasks": 22,
+  "seeds": [
+    271828,
+    161803
+  ],
+  "attempts_per_model_per_task": 4,
+  "base_reused": true,
+  "mean_rates": {
+    "base": 0.14772727272727273,
+    "full": 0.17613636363636365,
+    "noback": 0.18181818181818182
+  },
+  "full_minus_base": {
+    "delta_avg": 0.028409090909090908,
+    "paired_interval": [
+      -0.022727272727272728,
+      0.08522727272727272
+    ],
+    "more": 3,
+    "less": 3,
+    "tied": 16,
+    "sign_test_two_sided": 1.0,
+    "num_repos": 8,
+    "repo_macro_delta": -0.007102272727272728,
+    "leave_one_repo_out": {
+      "pallets__click": -0.011363636363636364,
+      "pallets__jinja": 0.03676470588235294,
+      "astanin__python-tabulate": 0.02976190476190476,
+      "jsonpickle__jsonpickle": 0.02976190476190476,
+      "codezonediitj__pydatastructs": 0.02976190476190476,
+      "iterative__shtab": 0.02976190476190476,
+      "keon__algorithms": 0.02976190476190476,
+      "pylons__waitress": 0.03571428571428571
+    }
+  },
+  "noback_minus_base": {
+    "delta_avg": 0.03409090909090909,
+    "paired_interval": [
+      -0.03409090909090909,
+      0.11363636363636363
+    ],
+    "more": 4,
+    "less": 4,
+    "tied": 14,
+    "sign_test_two_sided": 1.0,
+    "num_repos": 8,
+    "repo_macro_delta": -0.005681818181818182,
+    "leave_one_repo_out": {
+      "pallets__click": -0.011363636363636364,
+      "pallets__jinja": 0.04411764705882353,
+      "astanin__python-tabulate": 0.041666666666666664,
+      "jsonpickle__jsonpickle": 0.03571428571428571,
+      "codezonediitj__pydatastructs": 0.03571428571428571,
+      "iterative__shtab": 0.03571428571428571,
+      "keon__algorithms": 0.02976190476190476,
+      "pylons__waitress": 0.041666666666666664
+    }
+  },
+  "full_minus_noback": {
+    "delta_avg": -0.005681818181818182,
+    "paired_interval": [
+      -0.03977272727272727,
+      0.028409090909090908
+    ],
+    "more": 2,
+    "less": 4,
+    "tied": 16,
+    "sign_test_two_sided": 0.6875,
+    "num_repos": 8,
+    "repo_macro_delta": -0.0014204545454545455,
+    "leave_one_repo_out": {
+      "pallets__click": 0.0,
+      "pallets__jinja": -0.007352941176470588,
+      "astanin__python-tabulate": -0.011904761904761904,
+      "jsonpickle__jsonpickle": -0.005952380952380952,
+      "codezonediitj__pydatastructs": -0.005952380952380952,
+      "iterative__shtab": -0.005952380952380952,
+      "keon__algorithms": 0.0,
+      "pylons__waitress": -0.005952380952380952
+    }
+  }
+}
