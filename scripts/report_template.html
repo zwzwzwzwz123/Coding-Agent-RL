@@ -26,6 +26,10 @@ tbody tr:last-child td{border:0}tbody tr:hover,tbody .focus{background:var(--tin
 .details{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 .summary{padding:14px 0 3px;font-size:16px;font-weight:600;white-space:normal}
 .summary strong{color:var(--pass)}
+#design{margin:8px 0 12px}#comparisons{margin:8px 0}
+#comparisons table{white-space:normal}#comparisons tr>*:last-child{font-variant-numeric:tabular-nums}
+.delta{display:block;font-size:14px;font-weight:600}
+#horizon{margin-top:10px}.controls label{min-width:0}
 .dots{display:inline-flex;gap:4px;align-items:center}.dot{font:600 12px/19px ui-monospace,monospace;text-align:center;width:19px;border-radius:50%;color:var(--muted);background:var(--bg)}
 .yes{background:var(--pass);color:var(--paper)}.increase{color:var(--pass)}.decrease{color:var(--mark)}
 .matrix td{padding:6px 12px}.row-button{font-size:14px;background:none;border:none;text-align:left;padding:1px 0;min-height:32px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule)}
@@ -41,10 +45,13 @@ footer{margin-top:40px;padding-top:15px;border-top:2px solid var(--fg);color:var
  #summary td,#summary th{padding:9px 5px}
  #matrix table{table-layout:fixed;white-space:normal}
  #matrix td,#matrix th{padding:6px 2px;font-size:12px;text-align:center}
- #matrix tr>*:first-child{text-align:left;width:30%}
+ #matrix tr>*:first-child{text-align:left;width:29%}
  #matrix .row-button{font-size:12px;overflow-wrap:anywhere}
- #matrix .dots{gap:2px}
- #matrix .dot{width:clamp(13px,3.75vw,17px);line-height:16px;font-size:11px}
+ #matrix .dots{gap:1px}
+ #matrix .dot{width:clamp(11px,3.5vw,17px);line-height:16px;font-size:11px}
+ #matrix .many .dot{width:clamp(10px,3.15vw,15px)}
+ #matrix .many tr>*:first-child{width:25%}
+ #comparisons td,#comparisons th{font-size:12px;padding:6px 4px}
  #question td,#question th{padding:6px 5px;font-size:12px}
  #question tr>*:nth-child(5),#question tr>*:nth-child(7){display:none}
 }
@@ -58,14 +65,18 @@ footer{margin-top:40px;padding-top:15px;border-top:2px solid var(--fg);color:var
 <p>在训练仓库之外，每道题独立尝试四次。只有待修测试全部通过、既有测试无回归，才记为成功。</p></header>
 <section><span class="number">01　/　留出评估</span><h2>同一组问题，逐题配对</h2>
 <div class="controls"><label>比较条件<select id="study"></select></label><label>题目范围<select id="scope"></select></label><label>统计口径<select id="metric"><option value="avg">四次平均</option><option value="first">第一次尝试</option><option value="any">四次至少一次</option></select></label></div>
-<div id="summary" aria-live="polite"></div><p class="note" id="uncertainty"></p>
+<p id="design" class="note"></p>
+<div id="summary" aria-live="polite"></div><div id="comparisons"></div><p class="note" id="uncertainty"></p>
 <details open><summary>逐题结果</summary><div class="details"><span class="note">每格从左至右为第 1 至 4 次尝试，✓ 通过，× 未通过。选择题号可查看测试计数。</span></div>
 <div id="matrix" class="matrix"></div><div class="question" id="question" aria-live="polite"></div></details>
 <details><summary>怎么理解这些数字</summary><p>四次平均给每道题相同的权重。四次至少一次需要测试判分器判断哪次成功，单次提交无法保证达到这一水平。区间按题配对重采样 20,000 次，同仓库相关性和训练种子波动仍可能影响结果。</p>
-<p>额外行为检查发现 Click #2417 中，删除自定义命令类设置的补丁也能通过指定测试。主实验训练后通过该题的三次尝试里有两次没有保留自定义类。补充检查不改变表内分数。</p></details>
+<p>额外行为检查发现 Click #2417 中，删除自定义命令类设置的补丁也能通过指定测试。首轮 full01 在该题过测的三次尝试里有两次没有保留自定义类。补充检查不改变表内分数。</p></details>
 </section>
 <section><span class="number">02　/　训练记录</span><h2>哪些采样组实际更新了策略？</h2>
-<div id="train" class="scroll"></div><p class="note">只用同题终奖有差异的组做更新。限轮成功会折扣奖励，所以全部过测的组也可能被保留。每次策略更新含两个优化步。</p></section>
+<div id="train" class="scroll"></div><p class="note">独立更新题只统计实际贡献梯度的题目，每题只计一次。同题终奖有差异时才更新。限轮成功会折扣奖励，所以全部过测的组也可能被保留。</p>
+<details><summary>回传影响了多远的动作？</summary>
+<div class="controls"><label>训练实验<select id="run"></select></label></div>
+<p id="horizon" aria-live="polite"></p><div id="lags" class="scroll"></div><p class="note">距离为当前动作与后续事件相隔的轮次。每行统计该距离上势差非零且回传权重非零的回复 token。同一动作可受到不同距离的影响，各行不能直接相加。</p></details></section>
 <section><span class="number">03　/　真实轨迹</span><h2>第十步引入的回归怎样影响第九步？</h2>
 <p>PyPika #96 第 2 条轨迹在第九步修好全部测试，随后一次编辑让 1 条旧测试失败。调整 λ 可重算同一轨迹的逐步优势，模型权重和修复率保持不变。</p>
 <div class="controls"><label>未来势差回传权重 λ　<output id="value" for="lambda">0.20</output><input type="range" id="lambda" min="0" max="0.4" step="0.01" value="0.20"></label><button id="zero">关闭回传</button><button id="paper">论文设定</button></div>
@@ -78,7 +89,7 @@ footer{margin-top:40px;padding-top:15px;border-top:2px solid var(--fg);color:var
 "use strict";
 const $ = id => document.getElementById(id);
 const data = JSON.parse($("payload").textContent);
-const names = {base:"原始模型",full:"完整训练",noback:"关闭回传",guided:"新接口训练"};
+const names = {base:"原始模型",full:"完整训练",noback:"关闭回传",guided:"新接口训练",short:"原始短预算"};
 const pct = x => (x*100).toFixed(1)+"%";
 const fmt = (x,n=2) => (x>0?"+":"")+x.toFixed(n);
 const escapeText = text => String(text).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
@@ -92,12 +103,25 @@ function render(){
  const value=k=>m[k][metric+"_rate"], diff=value(target)-value("base");
  const score=k=>metric==="avg"?[m[k].solved_attempts,m[k].attempts]:[m[k]["solved_"+metric],m[k].tasks];
  $("summary").innerHTML='<div class="scroll">'+table("配对评估",["策略","通过 / 总数","修复率","生成 token","轮数"],keys.map(k=>[names[k],score(k).join(" / "),'<span class="rate">'+pct(value(k))+'</span>',m[k].generated.toLocaleString(),m[k].turns]))+'</div><div class="summary">'+names[target]+'相对原始模型　<strong>'+fmt(diff*100)+' 个百分点</strong></div>';
- const delta=s.paired[target+"_minus_base"];
- $("uncertainty").textContent="共同有效 "+s.common+" / "+s.intended+" 题，环境异常 "+s.environment_errors.length+" 次。"+(metric==="avg"?"按题配对 95% 区间为 "+delta.paired_interval.map(x=>fmt(100*x)).join(" 至 ")+" 个百分点。":"");
+ const detail=s.config;
+ $("design").textContent="工具 "+detail.scaffold+" · 每次最多 "+detail.turns+" 轮 · 单步 "+detail.max_new+" token · 上下文 "+detail.context.toLocaleString()+" token · 采样温度 "+detail.eval_temperature+(keys.includes("short")?"。原始短预算另用 10 轮、384 输出和 8,192 上下文。":"。");
+ const pairs=keys.includes("guided")?[["新接口下的训练","guided","base"],["原策略切到新接口后与基线之差","full","base"],["两种训练接口之差","guided","full"]]:[["整体强化学习","full","base"],["无回传训练","noback","base"],["回传增量","full","noback"],["推理预算","base","short"]];
+ const effects=pairs.filter(([label,a,b])=>keys.includes(a)&&keys.includes(b)).map(([label,a,b])=>{
+   const d=s.paired[a+"_minus_"+b],rev=s.paired[b+"_minus_"+a],delta=d||rev;
+   const interval=d?d.paired_interval:[-rev.paired_interval[1],-rev.paired_interval[0]];
+   const gain=100*(value(a)-value(b));
+   const desc=names[a]+" − "+names[b];
+   const row=[escapeText(label)+'<small class="delta">'+desc+'</small>','<b class="'+(gain>0?"increase":gain<0?"decrease":"")+'">'+fmt(gain)+'</b>'];
+   if(metric==="avg")row.push(interval.map(x=>fmt(x*100)).join(" 至 "),(d?delta.more:delta.less)+" / "+(d?delta.less:delta.more)+" / "+delta.tied);
+   return row;
+ });
+ $("comparisons").innerHTML=table("效应拆分",["配对差","百分点",...(metric==="avg"?["按题 95% 区间","改善 / 退步 / 持平"]:[])],effects);
+ $("uncertainty").textContent="共同有效 "+s.common+" / "+s.intended+" 题，环境异常 "+s.environment_errors.length+" 次。"+(metric==="avg"?"区间覆盖零时，小样本下仍可能没有净收益。":"区间和逐题胜负仅列于四次平均口径。");
  const rows=grid.tasks;
  if(!rows.some(r=>r.task===selected))selected=rows[0].task;
  const title=t=>t.split("__")[1].replace(/-(\d+)$/," #$1");
  $("matrix").innerHTML=table("逐题四次尝试",["任务",...keys.map(k=>names[k])],rows.map((r,i)=>['<button class="row-button" data-row="'+i+'">'+escapeText(title(r.task))+'</button>',...keys.map(k=>dots(r.attempts[k]))]));
+ $("matrix").querySelector("table").classList.toggle("many",keys.length>3);
  function inspect(i){
    const item=rows[i];selected=item.task;
    $("matrix").querySelectorAll("button").forEach(b=>{const on=Number(b.dataset.row)===i;b.closest("tr").classList.toggle("focus",on);b.setAttribute("aria-pressed",String(on))});
@@ -111,7 +135,13 @@ function changeStudy(){
  options($("scope"),Object.keys(data.studies[$("study").value]));render();
 }
 options($("study"),Object.keys(data.studies));$("study").onchange=changeStudy;$("scope").onchange=render;$("metric").onchange=render;changeStudy();
-$("train").innerHTML=table("训练记录",["实验","组数","过滤","策略更新","过测 / 尝试","参与训练的 token","峰值 GiB"],Object.entries(data.training).map(([k,v])=>[k,v.groups,v.filtered,v.policy_changes,v.solved+" / "+v.n,v.train_tokens.toLocaleString(),v.peak_gib.toFixed(2)]));
+$("train").innerHTML=table("训练记录",["实验","独立更新题","采样组","策略更新","优化步","过测 / 尝试","训练 token","峰值 GiB"],Object.entries(data.training).map(([k,v])=>[k,v.contributors+" / "+v.unique_tasks,v.groups,v.policy_changes,v.optimizer_steps,v.solved+" / "+v.n,v.train_tokens.toLocaleString(),v.peak_gib.toFixed(2)]));
+function showHorizon(){
+ const run=data.training[$("run").value], h=run.horizon;
+ $("horizon").textContent=h.tokens.toLocaleString()+" 个训练 token 中，"+h.backward_tokens.toLocaleString()+" 个获得非零回传，"+h.lag5_tokens.toLocaleString()+" 个受到至少 5 步后事件的净影响。"+(h.max_lag?"最远相隔 "+h.max_lag+" 步。":"已关闭回传。");
+ $("lags").innerHTML=table("信用分配距离",["距离（步）","可观察 token","受影响 token","占该距离可观察量"],run.lags.map(r=>[r.lag,Number(r.eligible_tokens).toLocaleString(),Number(r.nonzero_tokens).toLocaleString(),pct(r.nonzero_tokens/r.eligible_tokens)]));
+}
+options($("run"),Object.keys(data.training));$("run").onchange=showHorizon;showHorizon();
 function credit(){
  const weight=Number($("lambda").value);$("value").textContent=weight.toFixed(2);
  const at=i=>weight*data.credit.slice(i+1).reduce((acc,r,k)=>acc+r.delta*Math.pow(.9,k+1),0);
