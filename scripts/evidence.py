@@ -1,0 +1,143 @@
+"""Reconcile predictions, replays, policy digests and timings for completed runs."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+import datetime as dt
+import json
+import math
+
+from audit import ROOT, read, dump, trace
+from compare import write_csv
+
+
+def verify_phase(src, phase, expected, cfg, split):
+    dst = ROOT/"results"/src.name
+    entries = read(src/(phase+".json"))
+    replay = read(dst/(phase+"-replay.json"))
+    tokens = read(dst/(phase+"-tokens.json"))
+    tool_stats = read(dst/(phase+"-diagnostics.json"))["total"]
+    data = Counter()
+    seen = set()
+    policies = set()
+    solved_tasks = set()
+    if phase!="train":
+        assert [r["task"] for r in entries] == split["eval"]
+    for e in entries:
+        if "environment_error" in e:
+            data["environment_errors"] += 1
+            continue
+        key = e["name"]+".json.gz"
+        assert key not in seen
+        seen.add(key)
+        g = trace(src/key)
+        assert g["policy"] == e["policy"] and g["summary"] == e["summary"]
+        policies.add(e["policy"])
+        if phase != "train":
+            assert e["policy"] == expected
+        n = cfg["k"] if phase=="train" else cfg["eval_k"]
+        assert len(replay[key]) == len(g["trajectories"]) == n
+        for i,(t,rep) in enumerate(zip(g["trajectories"],replay[key],strict=True)):
+            assert t["solved"] == rep["solved"] and rep["matched"] and rep["state"] == t["state"]
+            assert rep["fixed"] == t["final"]["fixed"] and rep["stable"] == t["final"]["stable"]
+            assert rep["missing"] == len(t["final"]["missing"])
+            assert [p["turn"] for p in rep["probes"]] == [j for j,s in enumerate(t["steps"],1) if s.get("probe")]
+            assert all(p["matched"] for p in rep["probes"])
+            if phase!="train":
+                assert bool(e["passed"][i]) == t["solved"] and not rep["probes"]
+            data["replayed_probes"] += len(rep["probes"])
+            data["replayed_finals"] += 1
+            data["solved"] += int(t["solved"])
+            if t["solved"]:
+                solved_tasks.add(e["task"])
+            if t["final"]["missing"]:
+                data["missing_terminal_tests"] += 1
+        data["groups"] += 1
+        data["rollout_s"] += g["seconds"]
+        data["update_s"] += e.get("audit",{}).get("seconds",0.)
+        data["updates"] += int("audit" in e)
+        data["optimizer_steps"] += len(e.get("audit",{}).get("epochs",[]))
+        data["trained_tokens"] += e.get("audit",{}).get("trained_tokens",0)
+        data["masked_tokens"] += e.get("audit",{}).get("masked_prompt_tokens",0)
+        data["turns"] += g["summary"]["turns"]
+        data["generated"] += g["summary"]["generated"]
+    assert seen == set(replay)
+    assert data["groups"] == tokens["groups"]
+    assert data["generated"] == tokens["generated_tokens"] == tool_stats["generated"]
+    assert data["turns"] == tokens["turns"] == tool_stats["turns"]
+    assert data["replayed_finals"] == tool_stats["n"] and data["solved"] == tool_stats["solved"]
+    assert data["replayed_probes"] == tool_stats["probes"]
+    assert data["trained_tokens"] == tokens.get("update_reply_tokens",0)
+    assert data["masked_tokens"] == tokens.get("update_masked_tokens",0)
+    if phase == "train":
+        audit = read(dst/"train-audit.json")
+        assert audit["last"] == expected and audit["initial"] == entries[0]["policy"]
+        assert audit["verified"]["policy_changes"] == data["updates"]
+        assert math.isclose(audit["verified"]["update_s"],data["update_s"])
+        final = read(ROOT/"artifacts"/src.name/f"step-{data['updates']:03d}"/"audit.json")
+        assert final["policy"] == expected
+        if src.name != "pilot01":
+            assert read(dst/"peft-load.json")["policy"] == expected
+    return dict(run=src.name,phase=phase,groups=data["groups"],attempts=data["replayed_finals"],
+        solved=data["solved"],solved_unique=len(solved_tasks),turns=data["turns"],generated=data["generated"],
+        edits=tool_stats["edits"],ran_public_tests=tool_stats["tests_ran"],test_requests=tool_stats["tests_requested"],
+        invalid=tool_stats["invalid"],context_stops=tool_stats["stop"].get("context",0),
+        env_errors=data["environment_errors"],missing_attempts=data["missing_terminal_tests"],
+        probes=data["replayed_probes"],updates=data["updates"],optimizer_steps=data["optimizer_steps"],
+        trained_tokens=data["trained_tokens"],masked_tokens=data["masked_tokens"],
+        sample_env_s=round(data["rollout_s"],3),update_s=round(data["update_s"],3),
+        policy=expected)
+
+
+def audit_all(runs):
+    results, timing = [],[]
+    def trained(name):
+        return read(ROOT/"results"/name/"train-audit.json")["last"]
+    base = read(ROOT/"results/full01/train-audit.json")["initial"]
+    for name in runs:
+        src=ROOT/"runs"/name
+        cfg, split = read(src/"config.json"),read(src/"split.json")
+        events = [json.loads(line) for line in (src/"events.jsonl").read_text(encoding="utf8").splitlines()]
+        assert events and events[-1].get("event") == "completed"
+        start = dt.datetime.fromisoformat(events[0]["time"])
+        finish = dt.datetime.fromisoformat(events[-1]["time"])
+        attempts = [r for r in events if r.get("event")=="start"]
+        failures = [r for r in events if r.get("event")=="environment_error"]
+        phases=[p.stem for p in sorted(src.glob("*.json")) if p.stem not in ("config","split")]
+        if "train" in phases:
+            assert read(ROOT/"results"/name/"train-audit.json")["initial"] == base
+        for phase in phases:
+            if phase=="base":
+                checkpoint=base
+            elif phase in {"full","noback"}:
+                checkpoint=trained(phase+("02" if name=="extra02" else "01"))
+            elif phase=="post" and name=="guidedextra01":
+                checkpoint=trained("guided01")
+            else:
+                checkpoint=trained(name)
+            results.append(verify_phase(src,phase,checkpoint,cfg,split))
+        selected=[row for row in results if row["run"]==name]
+        seconds=round(sum(r["sample_env_s"]+r["update_s"] for r in selected),3)
+        timing.append(dict(run=name,start=start.isoformat(),finish=finish.isoformat(),
+            wall_seconds=int((finish-start).total_seconds()),recorded_seconds=seconds,
+            worker_starts=len(attempts),train_environment_errors=len(failures),
+            evaluation_environment_errors=sum(r["env_errors"] for r in selected),actual_gpu_count=1))
+    dest=ROOT/"results"/"evidence"
+    dest.mkdir(parents=True,exist_ok=True)
+    write_csv(dest/"phases.csv",results)
+    write_csv(dest/"timing.csv",timing)
+    summary = {k:sum(r[k] for r in results) for k in ("attempts","turns","generated","probes","updates",
+        "optimizer_steps","trained_tokens","masked_tokens","sample_env_s","update_s","env_errors","missing_attempts")}
+    summary["train_attempts"]=sum(r["attempts"] for r in results if r["phase"]=="train")
+    summary["eval_attempts"]=summary["attempts"]-summary["train_attempts"]
+    summary["train_environment_errors"]=sum(r["train_environment_errors"] for r in timing)
+    summary["run_elapsed_s"]=sum(r["wall_seconds"] for r in timing)
+    summary["runs"]=runs
+    dump(dest/"summary.json",summary)
+    print(summary)
+
+
+if __name__ == "__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("runs",nargs="+")
+    audit_all(p.parse_args().runs)

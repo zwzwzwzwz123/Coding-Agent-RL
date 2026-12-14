@@ -1,0 +1,133 @@
+# 复现与核验操作
+
+以下命令均从本项目根目录运行。实际使用 Windows 上的 WSL2 Ubuntu 22.04 控制器和一台远程 Linux GPU 服务器。无需调用第三方模型 API。旧的 SSH 授权有时间限制，重新连接前需取得服务器所有者授权。命令中的 SSH 别名及截止时间均由运行者在环境里设置。
+
+## 1　控制器
+
+使用 Ubuntu 22.04 自带的 Python 3.10，准备 git、pip、prlimit、flock、bubblewrap。系统须允许用户命名空间。安装脚本将控制器和运行任务的依赖分开装在用户缓存目录。控制器不需要安装 torch、Ray、VERL 或 Docker。
+
+```bash
+bash scripts/bootstrap.sh
+export MILE_CACHE="${MILE_CACHE:-$HOME/.local/share/swe-mile-lab}"
+export PYTHONPATH="$MILE_CACHE/tools-deps:$PWD/SWE-MILE"
+git -C SWE-MILE rev-parse HEAD
+python3 -m pytest -q tests
+python3 -m mile.sandbox data/raw/kayak__pypika-96.json
+```
+
+脚本会在缺失时检出上游固定版本，并只准备已冻结的 49 道题。原始分片为 PrimeIntellect/SWE-rebench-V2-Filtered-Verified，revision 为 03cc767ee33126b7fc7890ad57047e9dd6914cca。下载文件 SHA256 写在 mile/prepare.py。每道题的源归档及原始提交可从 results/dataset/qualification.csv 核对。任务均需在初始代码上失败、参考补丁后通过、重置后复现失败。公开仓库、模型及依赖的下载仅发生在准备阶段。
+
+初次筛选时准备过两批共 77 个候选。要复核全部剔除项，可在冻结划分之外执行以下命令。结果单独落盘，不能用环境差异产生的新划分替换正式划分。
+
+```bash
+python3 -m mile.prepare --candidates configs/candidates.json --output data/candidates-eligible.json --retry
+python3 -m mile.prepare --candidates configs/candidates-extra.json --output data/candidates-extra-eligible.json --retry
+python3 scripts/manifest.py
+```
+
+## 2　模型进程
+
+实测基础镜像 Ubuntu 22.04、Python 3.12.3、PyTorch 2.8.0+cu128、Triton 3.4.0。模型机使用单卡 RTX 6000D，显存 85,651 MiB，驱动 595.71.05。使用已有 torch 的系统解释器创建 venv。只需把下列模型文件和依赖清单传给服务器。以下示例假设授权主机已在 Linux 本地的 SSH 配置中设置别名。原实验使用 WSL 调用 Windows OpenSSH，也可以改用本地 Linux OpenSSH。
+
+```bash
+: "${MILE_HOST:?请设置已授权的 SSH 主机别名}"
+export MILE_WORKDIR=/root/autodl-tmp/mile
+ssh "$MILE_HOST" "mkdir -p '$MILE_WORKDIR'/mile '$MILE_WORKDIR'/scripts '$MILE_WORKDIR'/logs"
+scp mile/{__init__,worker,preflight}.py "$MILE_HOST:$MILE_WORKDIR/mile/"
+scp scripts/{model,load_adapter,audit}.py "$MILE_HOST:$MILE_WORKDIR/scripts/"
+scp scripts/remote_worker.sh requirements-worker.txt "$MILE_HOST:$MILE_WORKDIR/"
+```
+
+在授权服务器的模型根目录执行以下准备命令。
+
+```bash
+python -m venv --system-site-packages venv
+source venv/bin/activate
+python -m pip install -r requirements-worker.txt
+python scripts/model.py --source modelscope
+python scripts/model.py --check
+python -m mile.preflight
+```
+
+也可将下载源设为 hf。两个源统一校验 Qwen/Qwen3.5-4B 的 7 个文件，含 2 个完整权重分片。原始 Hugging Face revision 为 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a。预检只构造四层随机模型测试梯度通路。pilot01 和全部正式训练均加载完整的后训练文本模型。正式训练与评估时禁用额外下载。
+
+## 3　启动与复跑
+
+回到控制器。在新实验目录使用尚未写过的运行名。已有名称会尝试复用归档组和更新历史。需从零复跑同名实验时，使用独立的项目目录及远程工作目录，保留原有记录。
+
+```bash
+: "${MILE_HOST:?缺少已授权的 SSH 别名}"
+: "${MILE_STOP_AT:?请设置含时区的 ISO 8601 截止时间}"
+export MILE_STOP_AT
+export MILE_SSH="ssh -o BatchMode=yes -o ServerAliveInterval=30 -o ServerAliveCountMax=4 $MILE_HOST"
+export MILE_WORKER="$MILE_SSH 'cd $MILE_WORKDIR && bash remote_worker.sh $MILE_STOP_AT'"
+export PYTHONPATH="${MILE_CACHE:-$HOME/.local/share/swe-mile-lab}/tools-deps:$PWD/SWE-MILE"
+set -eo pipefail
+bash scripts/paired.sh all 2>&1 | tee -a logs/paired-queue.log
+python3 scripts/aggregate.py paired
+bash scripts/guided.sh 2>&1 | tee -a logs/guided-queue.log
+python3 scripts/aggregate.py both
+bash scripts/replicate.sh 2>&1 | tee -a logs/replica-queue.log
+```
+
+同一台 Linux 主机有沙箱权限与 GPU 时，可以用绝对路径指向模型进程的 Python 和 MODEL_PATH，跳过 SSH。如使用 remote_worker.sh，请将脚本放在项目根目录并使用同一目录下的 venv。控制器环境和模型 Python 仍分开。MILE_STOP_AT 将在下一请求前检查授权余量，remote_worker.sh 中的 timeout 提供进程硬截止。两者均不执行关机，也不能停止平台计费。
+
+本次正式实验先单独启动 full01，之后才启动配对脚本的 ablation 模式。对应逐步命令如下，切勿与上面的整套命令同时执行。
+
+```bash
+python3 -u -m mile.run --run full01 --config configs/full.json --mode all 2>&1 | tee -a logs/full01-all.log
+bash scripts/paired.sh ablation 2>&1 | tee -a logs/paired-queue.log
+```
+
+主脚本依次执行 full01 训练、基线、最终权重、noback01 训练、最终权重和 extra01 三模型评估。对照不重复采相同的原始模型。额外题从同一个 eval_seed 开始。guided.sh 用新工具复测三套策略。replicate.sh 在同一原始接口下使用第二个训练种子，每个分支从初始模型开始。评估只加载最终权重。原始 pilot01 在提交 af0c358 上通过以下命令运行，之后的提示与工具已有改动。
+
+```bash
+python3 -u -m mile.run --run pilot01 --config configs/pilot.json --mode train
+```
+
+## 4　检查点
+
+每个更新保存在 GPU 端 runs/实验名/step-NNN。adapter_model.safetensors 和 adapter_config.json 用于推理，optim.pt 用于继续训练，audit.json 保存策略摘要与梯度统计。命令中的 step-012 是这次 full01 的最终版本。纯推理不必读取优化器。
+
+```bash
+# 在模型机上独立加载，不启动训练
+python scripts/load_adapter.py runs/full01/step-012 --demo
+```
+
+调用标准 PeftModel.from_pretrained 时，底座须为 Qwen3_5ForCausalLM 的文本路径，显式提供模型目录。导出的适配器包解压后可把解压目录直接传给上面的加载器。独立加载脚本会核对张量哈希、运行前向、关闭增量权重并测量同一前缀 logits 变化。示例生成用于检验加载，不计入成绩。
+
+```bash
+# 控制器通过已授权的 SSH 取回最终权重
+python3 scripts/checkpoints.py --final full01 noback01
+python3 scripts/checkpoints.py --offline --final full01 noback01
+python3 scripts/export_adapter.py full01 noback01
+```
+
+需要全部中间版本时移除 --final。也能在模型机将已验证的本地增量放到其他目录，再从控制器执行单次评估。下例使用新运行名避免覆盖原实验。
+
+```bash
+python3 -m mile.run --run verify01 --config configs/full.json --mode post \
+    --checkpoint runs/full01/step-012 --label restored
+```
+
+## 5　故障恢复与离线复核
+
+每个组写入压缩 JSON 后再原子改名，train.json 仅在更新确认后写入。重启前核对事件、锁、进程和远端检查点。run 目录发生配置或划分变化时会拒绝复用。断在更新后的网络回包且云端已存在同名目录时，优先核对 audit.json、旧策略哈希和本地历史。不能直接覆盖没有确认的版本。已结束的试验若只需查看对比，无需重启模型。
+
+```bash
+tail -n 3 runs/full01/events.jsonl
+tail -n 5 runs/full01/worker.log
+tail -n 5 logs/paired-queue.log
+python3 scripts/audit.py pilot01 full01 noback01
+python3 scripts/ablation.py full01 noback01
+python3 -m mile.replay --run full01
+python3 -m mile.replay --run full01 --phase base
+python3 -m mile.replay --run full01 --phase post
+python3 scripts/compare.py --study base full01 base --study full full01 post \
+    --study noback noback01 post --output paired
+python3 scripts/compare.py --study base extra01 base --study full extra01 full \
+    --study noback extra01 noback --output paired-extra
+python3 scripts/aggregate.py paired
+```
+
+replay 默认复用已完成的重测记录，附加 --force 可重新执行每条轨迹。scripts/tokens.py 使用装有 Transformers 的独立 Python 和本地同名模型目录内经哈希验证的四个分词配置文件。它重建完整可见消息前缀和回复，检查停止 token、输入长度、采样种子及每次优化统计。实验记录中的 runs、logs、artifacts、data 和 models 保存在当前工作区，默认不推送到 Git。results 保留轻量表格和核验报告。

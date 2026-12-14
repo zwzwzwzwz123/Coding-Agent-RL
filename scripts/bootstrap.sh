@@ -15,5 +15,13 @@ fi
 /usr/bin/python3 -m pip install --target="$cache/tools-deps" --only-binary=:all: -r requirements-controller.txt
 /usr/bin/python3 -m pip install --target="$cache/deps" --only-binary=:all: --no-deps -r requirements-tests.txt
 export PYTHONPATH="$cache/tools-deps:$PWD/SWE-MILE"
-/usr/bin/python3 -m mile.prepare --candidates configs/split-v1.json
+/usr/bin/python3 -m mile.prepare --candidates configs/split-v1.json --output data/eligible.json
+/usr/bin/python3 -m mile.prepare --candidates configs/split-extra.json --output data/extra-eligible.json
+/usr/bin/python3 - <<'PY'
+import json
+from pathlib import Path
+for source,expected in [("data/eligible.json","configs/split-v1.json"),("data/extra-eligible.json","configs/split-extra.json")]:
+    if json.loads(Path(source).read_text()) != json.loads(Path(expected).read_text()):
+        raise SystemExit(f"Some tasks in {expected} failed qualification. Inspect data/qualification before training.")
+PY
 /usr/bin/python3 -m pytest -q tests
