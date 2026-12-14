@@ -36,7 +36,7 @@ def freeze(check_only=False):
         path = ROOT/"runs"/run
         assert cfg[run] == read(path/"config.json") and read(path/"split.json") == split
         events = [json.loads(s) for s in (path/"events.jsonl").read_text(encoding="utf8").splitlines()]
-        assert any(e["event"]=="completed" and e.get("mode")=="train" and not e.get("first_pass") for e in events)
+        assert any(e.get("event")=="completed" and e.get("mode")=="train" and not e.get("first_pass") for e in events)
         heads[arm] = [r for r in read(path/"train.json") if "audit" in r]
         assert heads[arm]
     limit = min(map(len,heads.values()))

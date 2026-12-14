@@ -91,3 +91,22 @@ def test_cluster_resamples_whole_repositories():
     assert cluster(a,panel([1,0,1]),1000)==[0.,1.]
     with pytest.raises(AssertionError):
         cluster(a,list(reversed(a)),1000)
+
+def test_horizon_decomposition_and_ablation():
+    from horizon import components
+    def step(nav,veri,delta,backward):
+        return dict(credit=dict(nav=nav,veri=veri,delta=delta,backward=backward))
+    steps=[step(1,0,.05,.2*(.9*.2-.81*.1)),step(1,1,.2,-.018),step(1,.5,-.1,0)]
+    rows=list(components(steps,.2))
+    assert rows[0][1][2] == pytest.approx(-.0162)
+    assert rows[1][0][2] == pytest.approx(-.018)
+    with pytest.raises(AssertionError):
+        list(components(steps,0))
+
+
+def test_elapsed_time_excludes_interleaved_work():
+    from evidence import completed_seconds
+    rows = [dict(event=name,time=f"2026-12-15T00:00:{second:02d}+08:00")
+            for name,second in [("start",0),("start",5),("completed",20),("start",40),("completed",55)]]
+    rows.insert(2,dict(task="training row"))
+    assert completed_seconds(rows)==30

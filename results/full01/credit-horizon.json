@@ -1,0 +1,14 @@
+{
+  "tokens": 27695,
+  "actions": 599,
+  "backward_tokens": 6337,
+  "lag5_tokens": 1499,
+  "lag5_verification_tokens": 1431,
+  "verification_before_first_edit_tokens": 4607,
+  "positive_tokens": 5957,
+  "negative_tokens": 380,
+  "max_lag": 9,
+  "net_token_mass_abs": 147.43315413586038,
+  "sum_absolute_lag_mass": 149.61505036941307,
+  "lag5_absolute_mass_fraction": 0.20062572086541167
+}

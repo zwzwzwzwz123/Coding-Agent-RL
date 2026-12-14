@@ -34,7 +34,7 @@ def versions():
         yield commit, files
 
 
-def evidence(runs):
+def evidence(runs, output="evidence"):
     commits = list(versions())
     launches, files = [], []
     for name in runs:
@@ -59,16 +59,16 @@ def evidence(runs):
         assert len(set(selected)) == len(selected)
         for p in selected:
             files.append(dict(path=p.relative_to(ROOT).as_posix(), bytes=p.stat().st_size, sha256=sha256(p)))
-    dest = ROOT/"results"/"evidence"
+    dest = ROOT/"results"/output
     dest.mkdir(parents=True, exist_ok=True)
     write_csv(dest/"launches.csv",launches)
     write_csv(dest/"raw-files.csv",files)
     print(len(launches),"launches matched to Git content,",len(files),"raw evidence files")
 
 
-def check():
+def check(output="evidence"):
     import csv
-    with (ROOT/"results/evidence/raw-files.csv").open(encoding="utf8",newline="") as f:
+    with (ROOT/"results"/output/"raw-files.csv").open(encoding="utf8",newline="") as f:
         rows = list(csv.DictReader(f))
     assert rows
     for item in rows:
@@ -81,9 +81,10 @@ def check():
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
+    p.add_argument("--output", default="evidence")
     p.add_argument("runs", nargs="*")
     a = p.parse_args()
     if a.check:
-        check()
+        check(a.output)
     else:
-        evidence(a.runs or read(ROOT/"results/evidence/summary.json")["runs"])
+        evidence(a.runs or read(ROOT/"results"/a.output/"summary.json")["runs"],a.output)

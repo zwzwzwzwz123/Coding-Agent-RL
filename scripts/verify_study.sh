@@ -7,9 +7,13 @@ python3 -m pytest tests -q
 python3 scripts/manifest.py
 python3 scripts/audit.py pilot01 full01 noback01 guided01 full02 noback02
 python3 scripts/optimization.py pilot01 full01 noback01 guided01 full02 noback02
+python3 scripts/horizon.py pilot01 full01 noback01 guided01 full02 noback02
+python3 scripts/training_diagnostics.py full01 noback01 guided01 full02 noback02
 python3 scripts/ablation.py full01 noback01
 python3 scripts/ablation.py full02 noback02
-python3 scripts/checkpoints.py --offline --final pilot01 full01 noback01 guided01 full02 noback02
+python3 scripts/checkpoints.py --offline pilot01 full01 noback01 guided01 full02 noback02
+python3 scripts/effective_delta.py full01 noback01
+python3 scripts/effective_delta.py full02 noback02
 verify_run() {
     local name="$1"
     shift

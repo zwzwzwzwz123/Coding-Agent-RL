@@ -122,11 +122,27 @@ def verify_phase(src, phase, expected, cfg, split):
         policy=expected)
 
 
-def audit_all(runs):
+def completed_seconds(events):
+    """Sum non-overlapping completed launches within a run, excluding gaps and aborted launches."""
+    elapsed = 0
+    start = None
+    for event in events:
+        if event.get("event")=="start":
+            start = dt.datetime.fromisoformat(event["time"])
+        elif event.get("event")=="completed":
+            end = dt.datetime.fromisoformat(event["time"])
+            assert start is not None and end >= start
+            elapsed += int((end-start).total_seconds())
+            start = None
+    return elapsed
+
+
+def audit_all(runs, output="evidence"):
     results, timing, incidents = [],[],[]
     def trained(name):
         return read(ROOT/"results"/name/"train-audit.json")["last"]
-    base = read(ROOT/"results/full01/train-audit.json")["initial"]
+    primary = "scale-full" if "scale-full" in runs else "full01"
+    base = read(ROOT/"results"/primary/"train-audit.json")["initial"]
     for name in runs:
         src=ROOT/"runs"/name
         cfg, split = read(src/"config.json"),read(src/"split.json")
@@ -145,8 +161,17 @@ def audit_all(runs):
         if "train" in phases:
             assert read(ROOT/"results"/name/"train-audit.json")["initial"] == base
         for phase in phases:
+            saved = {r["checkpoint"] for r in attempts
+                     if r.get("checkpoint") and r.get("label","post")==phase}
             if phase=="base":
                 checkpoint=base
+            elif saved:
+                assert len(saved)==1
+                key, = saved
+                run_name, step_name = key.split("/")[1:]
+                record, = [e for e in read(ROOT/"runs"/run_name/"train.json") if e.get("checkpoint")==key]
+                checkpoint=record["audit"]["policy"]
+                assert read(ROOT/"artifacts"/run_name/step_name/"audit.json")["policy"]==checkpoint
             elif phase in {"full","noback"}:
                 checkpoint=trained(phase+("02" if name=="extra02" else "01"))
             elif phase=="post" and name=="guidedextra01":
@@ -161,9 +186,10 @@ def audit_all(runs):
         seconds=round(sum(r["sample_env_s"]+r["update_s"] for r in selected),3)
         timing.append(dict(run=name,start=start.isoformat(),finish=finish.isoformat(),
             wall_seconds=int((finish-start).total_seconds()),recorded_seconds=seconds,
+            completed_launch_seconds=completed_seconds(events),
             worker_starts=len(attempts),interrupted_launches=len(aborted),train_environment_errors=len(failures)+unrecorded,
             evaluation_environment_errors=sum(r["env_errors"] for r in selected),actual_gpu_count=1))
-    dest=ROOT/"results"/"evidence"
+    dest=ROOT/"results"/output
     dest.mkdir(parents=True,exist_ok=True)
     write_csv(dest/"phases.csv",results)
     write_csv(dest/"timing.csv",timing)
@@ -175,6 +201,7 @@ def audit_all(runs):
     summary["train_environment_errors"]=sum(r["train_environment_errors"] for r in timing)
     summary["interrupted_launches"]=len(incidents)
     summary["run_elapsed_s"]=sum(r["wall_seconds"] for r in timing)
+    summary["completed_launch_seconds"]=sum(r["completed_launch_seconds"] for r in timing)
     summary["runs"]=runs
     dump(dest/"summary.json",summary)
     print(summary)
@@ -183,4 +210,6 @@ def audit_all(runs):
 if __name__ == "__main__":
     p=argparse.ArgumentParser()
     p.add_argument("runs",nargs="+")
-    audit_all(p.parse_args().runs)
+    p.add_argument("--output",default="evidence")
+    opts=p.parse_args()
+    audit_all(opts.runs,opts.output)
