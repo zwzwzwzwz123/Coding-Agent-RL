@@ -20,8 +20,12 @@ python3 scripts/scale_eval.py summarize
 if [[ -f runs/scale-aligned/aligned.json || -f results/scale-matched/summary.json ]]; then
     python3 scripts/scale_eval.py verify-matched
 fi
+if [[ -f results/scale-reserve/summary.json ]]; then
+    python3 scripts/reserve_manifest.py
+    python3 scripts/reserve.py --offline
+fi
 all=()
-for root in runs/dev-{original,focused,guided} runs/scale-{full,zero,short,aligned} runs/scale-{full,zero}-dev{1,2}; do
+for root in runs/dev-{original,focused,guided} runs/scale-{full,zero,short,aligned,reserve} runs/scale-{full,zero}-dev{1,2}; do
     if [[ ! -s "$root/config.json" ]]; then continue; fi
     name="${root##*/}"
     all+=("$name")

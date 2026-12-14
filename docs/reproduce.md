@@ -15,6 +15,8 @@ python3 -m pytest -q tests
 python3 -m mile.sandbox data/raw/kayak__pypika-96.json
 ```
 
+补充集的评估命令为 `python3 -u scripts/reserve.py`。仅在正式评估完成且剩余授权充足时运行。同一初始策略与两套正式权重，使用同一长推理预算。复核现有结果使用 `python3 scripts/reserve.py --offline`。
+
 脚本会在缺失时检出上游固定版本，并只准备已冻结的 49 道题。原始分片为 PrimeIntellect/SWE-rebench-V2-Filtered-Verified，revision 为 03cc767ee33126b7fc7890ad57047e9dd6914cca。下载文件 SHA256 写在 mile/prepare.py。每道题的源归档及原始提交可从 results/dataset/qualification.csv 核对。任务均需在初始代码上失败、参考补丁后通过、重置后复现失败。公开仓库、模型及依赖的下载仅发生在准备阶段。
 
 初次筛选时准备过两批共 77 个候选。要复核全部剔除项，可在冻结划分之外执行以下命令。结果单独落盘，不能用环境差异产生的新划分替换正式划分。
