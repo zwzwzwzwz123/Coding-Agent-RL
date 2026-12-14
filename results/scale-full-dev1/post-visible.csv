@@ -1,0 +1,10 @@
+group,attempts,turns,edits,public_runs,exact,footer_only,address_or_footer,other_public_variation
+post-000-wtforms__wtforms-568,4,25,4,4,25,0,0,0
+post-001-more-itertools__more-itertools-892,4,48,8,1,48,0,0,0
+post-002-python-attrs__attrs-1319,4,45,11,10,45,0,0,0
+post-003-python-attrs__attrs-1372,4,43,4,4,43,0,0,0
+post-004-kayak__pypika-33,4,51,4,3,51,0,0,0
+post-005-kayak__pypika-236,4,45,2,2,45,0,0,0
+post-006-pycqa__pyflakes-374,4,54,1,0,54,0,0,0
+post-007-pycqa__pyflakes-754,4,47,2,2,47,0,0,0
+post-008-python-attrs__attrs-1320,4,29,3,3,29,0,0,0

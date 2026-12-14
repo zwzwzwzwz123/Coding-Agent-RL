@@ -1,0 +1,84 @@
+{
+  "total": {
+    "n": 36,
+    "solved": 6,
+    "turns": 433,
+    "paths": 8,
+    "reads": 8,
+    "touched": 23,
+    "edited": 22,
+    "probes": 0,
+    "lost": 0,
+    "fixed": 9,
+    "f2p": 56,
+    "stable": 4453,
+    "p2p": 4992,
+    "missing": 534,
+    "generated": 27755,
+    "edits": 39,
+    "tests_requested": 30,
+    "tests_ran": 28,
+    "tests_passed": 16,
+    "invalid": 47,
+    "invalid_test_syntax": 0,
+    "errors": 94,
+    "edit_errors": 48,
+    "read_errors": 1,
+    "truncated": 10,
+    "failure": {
+      "solved": 6,
+      "no_repair": 11,
+      "missing_results": 1,
+      "no_repair_and_regression": 2,
+      "partial_repair": 2,
+      "no_final_edit": 14
+    },
+    "stop": {
+      "submit": 18,
+      "context": 3,
+      "turns": 15
+    }
+  },
+  "by_round": {
+    "1": {
+      "n": 36,
+      "solved": 6,
+      "turns": 433,
+      "paths": 8,
+      "reads": 8,
+      "touched": 23,
+      "edited": 22,
+      "probes": 0,
+      "lost": 0,
+      "fixed": 9,
+      "f2p": 56,
+      "stable": 4453,
+      "p2p": 4992,
+      "missing": 534,
+      "generated": 27755,
+      "edits": 39,
+      "tests_requested": 30,
+      "tests_ran": 28,
+      "tests_passed": 16,
+      "invalid": 47,
+      "invalid_test_syntax": 0,
+      "errors": 94,
+      "edit_errors": 48,
+      "read_errors": 1,
+      "truncated": 10,
+      "failure": {
+        "solved": 6,
+        "no_repair": 11,
+        "missing_results": 1,
+        "no_repair_and_regression": 2,
+        "partial_repair": 2,
+        "no_final_edit": 14
+      },
+      "stop": {
+        "submit": 18,
+        "context": 3,
+        "turns": 15
+      }
+    }
+  }
+}
