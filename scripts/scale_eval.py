@@ -24,7 +24,7 @@ def validate_design(conf):
     assert full["lam"] == .2 and dict(full,lam=0) == conf["scale-zero"]
     assert conf["scale-short"] == dict(full,turns=10,context=8192,max_new=384)
     assert full["split"] == "configs/split-scale.json"
-    assert full["eval_k"] == 4 and full["scale_recheck"] and full["stable_test_timings"]
+    assert full["eval_k"] == 4 and full["scale_recheck"] and full["stable_test_timings"] and full["stable_repr"]
 
 
 def freeze(check_only=False):

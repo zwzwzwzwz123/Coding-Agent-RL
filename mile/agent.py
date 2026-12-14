@@ -188,6 +188,8 @@ class Agent:
              or (getattr(self, "stable_train_timings", False) and self.train))
                 and s["tool"] == "execute_bash" and s["ok"]):
             s["observation"] = strip_test_timing(s["observation"])
+        if getattr(self, "stable_repr", False) and s["tool"] == "execute_bash" and s["ok"]:
+            s["observation"] = strip_repr_address(s["observation"])
         s.update(generated)
         s["seconds"] = round(time.monotonic() - start, 4)
         self.steps.append(s)
@@ -226,6 +228,11 @@ def strip_test_timing(text):
     return re.sub(r"(?m)(?<=\S) in \d+(?:\.\d+)?s(?=\s*(?:=+)?$)", "", text)
 
 
+def strip_repr_address(text):
+    """Hide ephemeral Python object locations, preserving literal integers in assertions."""
+    return re.sub(r"(?<= at )0x[0-9a-fA-F]{8,16}(?=>)", "<address>", text)
+
+
 def roll_group(remote, task_id, k, train, config, seed, progress=None):
     scaffold = config.get("scaffold", "original")
     agent_class = Agent
@@ -252,6 +259,7 @@ def roll_group(remote, task_id, k, train, config, seed, progress=None):
             agents.append(agent_class(task, turns=config["turns"], train=train))
             agents[-1].stable_train_timings = config.get("stable_train_timings", False)
             agents[-1].stable_test_timings = config.get("stable_test_timings", False)
+            agents[-1].stable_repr = config.get("stable_repr", False)
         base = grade(task, agents[0].repo)
         if base["results"] != audit["checks"][0]["results"]:
             raise EnvironmentError("base drift")

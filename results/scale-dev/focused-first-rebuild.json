@@ -1,0 +1,28 @@
+{
+  "public_fields": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "problem_statement"
+  ],
+  "groups": 9,
+  "totals": {
+    "turns": 466,
+    "edits": 54,
+    "public_runs": 32,
+    "exact": 465,
+    "other_public_variation": 1,
+    "attempts": 36
+  },
+  "differences": [
+    {
+      "group": "base-000-wtforms__wtforms-568",
+      "sample": 4,
+      "turn": 6,
+      "original_hash": "ac0d5f30883ca76f6418e427e940590f7aa893d0a32e5df6276b47f9c0789a9c",
+      "replay_hash": "973a2f2ab71665591bfbceb6254f7ca42846ac3377146f23a598debefb442fb7",
+      "original_exit": "pytest exit 1",
+      "replay_exit": "pytest exit 1"
+    }
+  ]
+}

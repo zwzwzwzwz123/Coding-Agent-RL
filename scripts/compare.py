@@ -102,7 +102,7 @@ def compare(studies, output):
         cfg, split = read(src / "config.json"), read(src / "split.json")
         eval_cfg = {k:cfg.get(k) for k in ("eval_k","turns","context","max_new","eval_temperature","eval_seed")}
         eval_cfg["scaffold"] = cfg.get("scaffold", "original")
-        for key in ("stable_test_timings", "scale_recheck"):
+        for key in ("stable_test_timings", "scale_recheck", "stable_repr"):
             if cfg.get(key):
                 eval_cfg[key] = True
         eval_settings = eval_settings or eval_cfg

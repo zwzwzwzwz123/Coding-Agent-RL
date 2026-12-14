@@ -11,7 +11,7 @@ from audit import ROOT, read, trace
 from compare import write_csv
 
 sys.path.insert(0,str(ROOT))
-from mile.agent import Agent, load_task, strip_test_timing
+from mile.agent import Agent, load_task, strip_test_timing, strip_repr_address
 from mile.guided import GuidedAgent
 from mile.focused import FocusedAgent
 from mile.prepare import save
@@ -29,6 +29,7 @@ def rebuild(t, cfg, phase, index):
     public = {k:raw[k] for k in FIELDS}
     cls = INTERFACES[cfg.get("scaffold","original")]
     actor = cls(public, turns=cfg["turns"], train=False)
+    actor.stable_repr = cfg.get("stable_repr", False)
     actor.stable_test_timings = (cfg.get("stable_test_timings",False)
                                  or phase=="train" and cfg.get("stable_train_timings",False))
     results = Counter()
@@ -57,6 +58,9 @@ def rebuild(t, cfg, phase, index):
                 assert is_public, (t["task"],index,i,"Unexpected public text mismatch")
                 if strip_test_timing(now["observation"])==strip_test_timing(step["observation"]):
                     results["footer_only"]+=1
+                elif strip_repr_address(strip_test_timing(now["observation"])) == strip_repr_address(
+                        strip_test_timing(step["observation"])):
+                    results["address_or_footer"]+=1
                 else:
                     results["other_public_variation"]+=1
                     exceptions.append(dict(sample=index,turn=i,
@@ -87,10 +91,11 @@ def inspect(name, phase, workers):
                 stats.update(counts)
                 differences.extend(dict(group=r["name"],**item) for item in changes)
             stats["attempts"] = len(rows)
-            assert stats["turns"]==g["summary"]["turns"]==sum(stats[k] for k in ("exact","footer_only","other_public_variation"))
+            assert stats["turns"]==g["summary"]["turns"]==sum(stats[k] for k in
+                ("exact","footer_only","address_or_footer","other_public_variation"))
             total.update(stats)
             table.append(dict(group=r["name"],**{k:stats[k] for k in
-                 ("attempts","turns","edits","public_runs","exact","footer_only","other_public_variation")}))
+                 ("attempts","turns","edits","public_runs","exact","footer_only","address_or_footer","other_public_variation")}))
     assert table
     write_csv(dest/(phase+"-visible.csv"),table)
     save(dest/(phase+"-visible.json"),dict(public_fields=FIELDS,groups=len(table),totals=total,differences=differences))

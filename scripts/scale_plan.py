@@ -26,7 +26,8 @@ def configs(chosen, lr, k, seed):
     preset = read(ROOT/"configs"/f"dev-{chosen}.json")
     assert preset["scaffold"] == chosen and preset["scale_recheck"]
     common = dict(preset, split="configs/split-scale.json",seed=seed,eval_seed=824321,
-                  lr=lr,k=k,passes=2,max_updates=120,paired_retries="configs/scale-retries.json")
+                  lr=lr,k=k,passes=2,max_updates=120,paired_retries="configs/scale-retries.json",
+                  stable_repr=True)
     return {"scale-full":dict(common, lam=.2),
             "scale-zero":dict(common, lam=0),
             "scale-short":dict(common, turns=10,context=8192,max_new=384)}

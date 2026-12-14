@@ -1,0 +1,10 @@
+group,attempts,turns,edits,public_runs,exact,footer_only,address_or_footer,other_public_variation
+base-000-wtforms__wtforms-568,4,50,11,10,49,0,1,0
+base-001-more-itertools__more-itertools-892,4,44,12,3,44,0,0,0
+base-002-python-attrs__attrs-1319,4,55,7,5,55,0,0,0
+base-003-python-attrs__attrs-1372,4,46,8,8,46,0,0,0
+base-004-kayak__pypika-33,4,59,5,3,59,0,0,0
+base-005-kayak__pypika-236,4,57,4,2,57,0,0,0
+base-006-pycqa__pyflakes-374,4,56,0,0,56,0,0,0
+base-007-pycqa__pyflakes-754,4,56,0,0,56,0,0,0
+base-008-python-attrs__attrs-1320,4,43,7,1,43,0,0,0

@@ -62,6 +62,13 @@ def test_guided_search_and_reward(guided):
     assert rows[3]["veri"] == pytest.approx(1 / 3)
 
 
+def test_object_address_normalization_avoids_literal_hex():
+    from mile.agent import strip_repr_address
+    noisy = "expected 0xDEADBEEF, got <module.Widget object at 0x7f3a312f12a0>"
+    assert strip_repr_address(noisy) == "expected 0xDEADBEEF, got <module.Widget object at <address>>"
+    assert strip_repr_address("file at 0xDEADBEEF here") == "file at 0xDEADBEEF here"
+
+
 def test_timing_normalization_is_train_only(monkeypatch):
     assert strip_test_timing("36 passed in 0.07s\n") == "36 passed\n"
     assert strip_test_timing("1.07s delay in 0.08s expected") == "1.07s delay in 0.08s expected"
