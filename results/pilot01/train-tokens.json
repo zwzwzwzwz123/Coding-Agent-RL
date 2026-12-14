@@ -1,0 +1,10 @@
+{
+  "turns": 40,
+  "max_prompt": 6885,
+  "max_reply": 175,
+  "groups": 1,
+  "prompt_tokens": 108255,
+  "generated_tokens": 1662,
+  "update_masked_tokens": 108255,
+  "update_reply_tokens": 1662
+}

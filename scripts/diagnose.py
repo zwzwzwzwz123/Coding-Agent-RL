@@ -4,8 +4,6 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import csv
-import json
-from pathlib import Path
 from audit import ROOT, read, dump, trace
 
 

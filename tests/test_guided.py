@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from mile.agent import Agent, load_task
+from mile.agent import Agent, load_task, strip_test_timing
 from mile.guided import GuidedAgent
 from mile.credit import process_credit
 from mile.sandbox import grade
@@ -60,3 +60,18 @@ def test_guided_search_and_reward(guided):
     rows = process_credit(guided.task, base, steps)
     assert [r["nav"] for r in rows] == [0, 0.2, 1.0, 1.0]
     assert rows[3]["veri"] == pytest.approx(1 / 3)
+
+
+def test_timing_normalization_is_train_only(monkeypatch):
+    assert strip_test_timing("36 passed in 0.07s\n") == "36 passed\n"
+    assert strip_test_timing("1.07s delay in 0.08s expected") == "1.07s delay in 0.08s expected"
+    message = "pytest exit 0\n36 passed in 0.06s\n"
+    for train,enabled in [(False,True), (True,False), (False,False), (True,True)]:
+        a = Agent(load_task("kayak__pypika-96"), train=train)
+        try:
+            a.stable_train_timings = enabled
+            monkeypatch.setattr(a,"public_test", lambda cmd:message)
+            a.consume(dict(text='{"tool":"execute_bash","command":"pytest pypika/tests/test_joins.py"}'))
+            assert ("0.06s" not in a.messages[-1]["content"]) == (train and enabled)
+        finally:
+            a.close()

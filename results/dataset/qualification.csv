@@ -1,0 +1,78 @@
+partition,role,task,repo,eligible,reason,f2p,p2p,commit,statuses,archive_sha256
+main,train,kayak__pypika-96,kayak/pypika,1,,3,36,d0e14405648a4e412a4c0f6621ceb4c1d1ae500b,0+36 (1) / 3+36 (0) / 0+36 (1),c606d4d7687de50415e299e41ec54bfb87a635f74ba5447edb3c8ea6b3a96d53
+main,train,more-itertools__more-itertools-412,more-itertools/more-itertools,1,,1,322,c0465331cbc0d882cd7dce5c0bd19aaf46dfb968,0+322 (1) / 1+322 (0) / 0+322 (1),f8c8cce02a97243eada72e27a501e2f5f76c38ec086eb64c7bc02c279d96684b
+main,train,kayak__pypika-112,kayak/pypika,1,,1,45,db70dad853486ea021b28c9fe581ba1f25fed28c,0+45 (1) / 1+45 (0) / 0+45 (1),741c50a1722ea27a7e70f356f08e10445e8033aff479e1653aa5db7a785c18da
+main,train,mpmath__mpmath-713,mpmath/mpmath,1,,1,1,88f26061a5f6c6350f45e69dacf871547c97696b,0+1 (1) / 1+1 (0) / 0+1 (1),2a10e9483af6db14925fd77d7320dba2679986e43cc4aadcfca24e4d8e1cffd7
+main,train,mpmath__mpmath-904,mpmath/mpmath,0,base-missing,1,55,6560982f1f2474824e758bd2df0070280befece3,0+54 (1),47656a7422762975c30e2561140385a304180a3291a3fa0c1078f2a81ca92d4c
+main,train,mpmath__mpmath-854,mpmath/mpmath,1,,1,51,0a93ade96549e1a9c55a0384a4e2c03254720bd4,0+51 (1) / 1+51 (0) / 0+51 (1),4df43b9806b5d04e70e7d53b94ec698d3413032d81b792006ede0aedfeef9d00
+main,train,kayak__pypika-135,kayak/pypika,1,,4,78,081a3d339b920e6730bf5ca6e038c8c1f7fc99d2,0+78 (1) / 4+78 (0) / 0+78 (1),6383f7c1a9865497ed00ff9226c1dd83d3c692d30eb9c4e7864c9a875dc0ec79
+main,train,kayak__pypika-56,kayak/pypika,1,,2,77,494017c885423df541993cc487ca2695e4b9cbd2,0+77 (1) / 2+77 (0) / 0+77 (1),53adf746c5022535e5a9fda4cd5cb363460e0bd1e655cb820c210a92368a3ec6
+main,train,kayak__pypika-16,kayak/pypika,1,,2,18,557446b866115428082b174a817369ef07236d44,0+18 (1) / 2+18 (0) / 0+18 (1),c22aa7069cb555f6975dd239610d2224159d28ae4f3f4f5b2049e487a551ef3a
+main,train,kayak__pypika-127,kayak/pypika,1,,1,113,9af856f34d14b8364d7944bf12d7179b72002b27,0+113 (1) / 1+113 (0) / 0+113 (1),1c453d2c0fa292d9692ae789a2c486f058b1b9df2a4563eb0492fae7d8665e8c
+main,train,kayak__pypika-181,kayak/pypika,1,,2,120,3049c464924d77a381d7fc896ad296c9f84cfaa0,0+120 (1) / 2+120 (0) / 0+120 (1),10076bd46707365eb8ba584276ac4fa65878b06c2120bc18df7f3000aaa664b7
+main,train,kayak__pypika-80,kayak/pypika,1,,1,35,916c9a26b8c68a08fc775c2da3af5c23d88b2199,0+35 (1) / 1+35 (0) / 0+35 (1),8c599fa77e179012812c571ed26ed6ce62a9e0a942476ccc45a9b7f1e767d845
+main,train,sdispater__tomlkit-71,sdispater/tomlkit,0,base-execution,1,52,f90b668a595b7fc1c75a480b38856b1cc6029c9f,0+0 (2),bcd44d871b7e50489e5aca7ac6a48e655943497899e57dc65bdb027c0ab38b7c
+main,train,asottile__add-trailing-comma-178,asottile/add-trailing-comma,1,,1,1,5a4579120b7172c9a23f0a03b473133b8643b46d,0+1 (1) / 1+1 (0) / 0+1 (1),18a4ca8978c6959581c99b1b041ef035586b7991a93418fcdee0a6bc2b3d5636
+main,train,python-attrs__attrs-671,python-attrs/attrs,0,base-execution,1,9,1a29941d5cf74ca585780495cb6c17fd013ec861,0+0 (4),26d2d3839d17cb7d591c147592f7f2731c8578c5fc8ca1011fb71349a74d8a76
+main,train,python-attrs__attrs-1417,python-attrs/attrs,1,,1,13,19943b775d40c018e844f2cb1728442f58112a3b,0+13 (1) / 1+13 (0) / 0+13 (1),15af4fdee4d79f6bdfec12a68584b13efd62996b25c0344d668dc3a1b335d619
+main,train,pycqa__pyflakes-508,PyCQA/pyflakes,1,,1,24,1911c203a13826d2eb03d582d60874b91e36f4fc,0+24 (1) / 1+24 (0) / 0+24 (1),42befdbbd347f9a707c02dd2c03d311fceca2d23584fadf5dffdf01d36c5fa34
+main,train,pycqa__pyflakes-619,PyCQA/pyflakes,1,,1,49,40e6dc23a8fc48f814e0c81fdcd936321ab9c023,0+49 (1) / 1+49 (0) / 0+49 (1),01c3857a7db38ca70d7cca6f97887f0dcca3d6809f78fef0e34b2620dd072fe3
+main,train,slackapi__python-slack-sdk-1137,slackapi/python-slack-sdk,1,,4,146,6c46f323c1e02417d63e33f4a08dbeaf853689ac,0+146 (1) / 4+146 (0) / 0+146 (1),9d0ae0df1e738ea4d117c6421d8bdc20f343e845e33372f9b40a69cf12031bea
+main,train,slackapi__python-slack-sdk-972,slackapi/python-slack-sdk,0,TimeoutExpired,3,9,c59fe5ca350f2e4bdcd0a36ade33264b74374a28,,dc2abb625a2e6819916ad7dfdb5b2dde3fc21a861d27f5e06b444ae19295cdc7
+main,train,mpmath__mpmath-926,mpmath/mpmath,0,base-missing,1,58,18b83d144d9e0b26c7b1d62c83adf5d5991a9b69,0+57 (1),9c7985ebb7de9b326608b975444fd0ca8d1025df8e9ebf1a9d28470b1afe043a
+main,train,wtforms__wtforms-808,wtforms/wtforms,1,,1,4,e205a991470f2054148734f6aa67ca49964b76ee,0+4 (1) / 1+4 (0) / 0+4 (1),9338108e0de671e0a07074d28d8851748e9bec9bd39652fe51979f3bba417a78
+main,train,wtforms__wtforms-688,wtforms/wtforms,1,,1,36,32c75649f5d06802c3b4a0a7cbe8c3b43e07b171,0+36 (1) / 1+36 (0) / 0+36 (1),6aad4fc4e513b4db063be43885b1be2f21923c7755c72eedfa7a37239cb60407
+main,eval,pallets__click-1614,pallets/click,0,gold-return-code,2,27,6c1eabae3bc08fba81f8b18f8a9111a93f2b0107,0+27 (1) / 2+27 (1) / 0+27 (1),a0f3a4e0804e502d065d946a90e86b79d45adf9e6c62361f88342f4c389320d9
+main,eval,pallets__click-1615,pallets/click,1,,1,13,f3e55b6e2351d506470ccb9ed719eedb34b4c5b4,0+13 (1) / 1+13 (0) / 0+13 (1),10adb2588f4d86d2633ac2c6e9668dbc0a160d2d675b05d6ddd808fbe656ccb8
+main,eval,pallets__click-1930,pallets/click,1,,1,33,2184ab1fdaf2956457c866dc68f87d09ca9af101,0+33 (1) / 1+33 (0) / 0+33 (1),a54ea6bcab1851854bbfae9575ac201380891f3334655bec57b1c1b5ecb486ec
+main,eval,pallets__click-1481,pallets/click,1,,1,22,856f0b72c8d91d1abbdaff97eecb1528810f5eb2,0+22 (1) / 1+22 (0) / 0+22 (1),54da677fe5a9e6980f3f7e7fbb8f7c90d6cb1bb20773b11b8643429b9ebcf8b7
+main,eval,pallets__click-2217,pallets/click,1,,1,14,bf9da4838986af3bc09a1b16974d154c61dcbe3f,0+14 (1) / 1+14 (0) / 0+14 (1),b03b9c7f5309711a75a0dd1e3636cc7917ea003c22b0400860df9e618ad60e5b
+main,eval,pallets__click-2417,pallets/click,1,,1,3,e4066e1f325088ee42ae7bc0bc6c2e47533ff2c3,0+3 (1) / 1+3 (0) / 0+3 (1),883296ed77bfae8582e685d3031e9ba6564e04ebaa374a6a9982e9052768b4ab
+main,eval,pallets__click-1755,pallets/click,1,,1,71,7dd9b12b0d22e5a8a8674488684fd2bb799f2945,0+71 (1) / 1+71 (0) / 0+71 (1),ffaddf3122239446ca97c8133c25dfce93b4f946fc2d1163e3c059423da86ce8
+main,eval,pallets__click-2369,pallets/click,1,,1,39,a4f5450a2541e2f2f8cacf57f50435eb78422f99,0+39 (1) / 1+39 (0) / 0+39 (1),21b2e62f55b92f6821605e299d47efeaac0e854287e3dd35971c79ae056c53ed
+main,eval,python-markdown__markdown-1494,Python-Markdown/markdown,0,base-p2p,1,70,0b5e80efbb83f119e0e38801bf5b5b5864c67cd0,0+56 (1) / 0+56 (1) / 0+56 (1),256328e664e18a73fd8bc7a1d89c637e8e91bc3f72e050cbfbd212a95636be64
+main,eval,python-markdown__markdown-1050,Python-Markdown/markdown,0,base-p2p,1,239,6b6cd8bc2f0a870ed309f8b8036492af535e75a1,0+97 (1) / 0+97 (1) / 0+97 (1),9a97e58a61f5368890f9a542c62e304aece01c65aad666a3a4a99751df0d61ff
+main,eval,python-markdown__markdown-1426,Python-Markdown/markdown,0,gold-return-code,2,105,a2a9c53ea262ea0d39e76aa18430ce071fbe68d5,0+105 (1) / 2+105 (1) / 0+105 (1),52014d12a2f0d22b9cbc34cc8578a4fb2be04a581b0943ece96f34cebc6fb8db
+main,eval,pallets__jinja-1449,pallets/jinja,1,,1,52,1037184acd368f2d99241a8677a80854e19d2e1b,0+52 (1) / 1+52 (0) / 0+52 (1),fe5da7c419a0795a09680878a99d9df4d72333c12db18b0c520c3f16b88987c2
+main,eval,pallets__jinja-1702,pallets/jinja,1,,1,21,791dd3b0415b99faac229d42a81db1d7096b003c,0+21 (1) / 1+21 (0) / 0+21 (1),045c8928b84f8d41d2bdd123b10abbca7769083f618e92b18686963fff65b100
+main,eval,pallets__jinja-1782,pallets/jinja,1,,1,48,a4abbfd7538e9ff216244266579232585033136c,0+48 (1) / 1+48 (0) / 0+48 (1),d6632b4949bbbe6369b6924b9ae9593aedb3cf69688e8a778467aec35e88c2fc
+main,eval,astanin__python-tabulate-362,astanin/python-tabulate,1,,1,10,537d7b03932263062d37a7e747f19a385709b9f7,0+10 (1) / 1+10 (0) / 0+10 (1),e6ab166e9c8cbaaf617a5f5ee0943a098b9a09de9da5b9e00385a05b8e863e04
+main,eval,pallets__werkzeug-2194,pallets/werkzeug,0,base-execution,1,100,b22679e119387478f084ed066643b4245fe89c42,0+0 (4),4f3c156c7e4c36c6796c24982851f56433ef61cd95dc33d77e83f20a3915037d
+main,eval,pallets__werkzeug-2365,pallets/werkzeug,0,base-execution,1,62,2b05281c5ccfe6ae01b14598091399ef838ea11d,0+0 (4),94ec29b659d3d52c91fb6d7950d754dffbe259bea38b4de57029d1e6aed3fc9d
+main,eval,jsonpickle__jsonpickle-469,jsonpickle/jsonpickle,1,,2,16,04a66faa4501c5371d05bbbd2789c16af7f6f962,0+16 (1) / 2+16 (0) / 0+16 (1),f849b8056ef84f2e4457465ea4b784f0368dc8d72d9e3266ef9a0420128aeb67
+main,eval,cloudpipe__cloudpickle-254,cloudpipe/cloudpickle,0,base-execution,2,132,da4f332cd3512b3edbe1390dfa479a81025fe9fc,0+0 (2),3b7fe08124ced4dbd4a789a0ecc8740a89ab8cd24fce2c4f1269fbc03351819a
+main,eval,cloudpipe__cloudpickle-329,cloudpipe/cloudpickle,0,base-execution,2,167,c3982ea2b9d03b14b284cf85885158144652fbfe,0+0 (2),9b08eae7f0c0304606af9a521826e32b24340d9e72b93708a55740d86840d143
+main,eval,jazzband__tablib-456,jazzband/tablib,0,base-execution,1,102,7a6c623cca51293d82bfc1f09bb1aa123708f2da,0+0 (2),6479c639a09d56c5d186f8f5d159540277a13245bf05fbe6cc481b1dd4a3d293
+extra,dev,wtforms__wtforms-548,wtforms/wtforms,0,base-p2p,2,142,caeb39aad8dec6ffe4d6f1dc7aa5134c56aed175,0+122 (1) / 2+122 (1) / 0+122 (1),f5afbada2582809da5c912acf1eb4dcf36c80f739f05896d7c1dac24be00c994
+extra,dev,wtforms__wtforms-568,wtforms/wtforms,1,,1,20,df892b87365f4a62cab33c98f49ed84660bd18e6,0+20 (1) / 1+20 (0) / 0+20 (1),556df24d13358d158880a56a5f8ef297a209e91048402760bb21a0c68198def2
+extra,dev,more-itertools__more-itertools-892,more-itertools/more-itertools,1,,1,533,1ae91eb4ff6ee9c326bc1ceb52e2d6edbdb0c3a8,0+533 (1) / 1+533 (0) / 0+533 (1),755da07f9ad9d6790019c4b47122affd296d68ea77d66573ba36a96d3a2883a0
+extra,dev,python-attrs__attrs-1319,python-attrs/attrs,1,,2,260,689a0e64012d1e576ebd99e786a254bc537582c6,0+260 (1) / 2+260 (0) / 0+260 (1),949b95dcb052a1416dce935d1e8a9323652179a6509f8f364d2bb60c288cb490
+extra,dev,python-attrs__attrs-1372,python-attrs/attrs,1,,4,33,ee0f19b696c60064c58cdc08b3265aef56d49ff8,0+33 (1) / 4+33 (0) / 0+33 (1),4ea9256764a90c65e0465689cc2237f2660186c117cb8fe50d4f4c084d2caa36
+extra,dev,kayak__pypika-33,kayak/pypika,1,,2,27,675812eca20b252fa572404be81aecf0c54b114d,0+27 (1) / 2+27 (0) / 0+27 (1),53d97eb070256d1b5b6f5a1487d0f32ac3912deda10518db085eafe1767bfc77
+extra,dev,kayak__pypika-236,kayak/pypika,1,,1,61,9dcf4f7731940b1c4f74830d65b152c0a715aedd,0+61 (1) / 1+61 (0) / 0+61 (1),4e13750ffbb66e7f93890e3896da2d18e3d92e3f7d30a662ba3c0dd1e8953338
+extra,dev,pycqa__pyflakes-374,PyCQA/pyflakes,1,,1,121,7c74ab0ddccb60a9154c2af5aa4ee4581ccada4a,0+121 (1) / 1+121 (0) / 0+121 (1),9b65778e9629086bbd0d1aa2d2d2cd7ca97d5f1552e9494bd64333fa3eb83dd4
+extra,dev,pycqa__pyflakes-754,PyCQA/pyflakes,1,,1,41,4158a4537773ec3da41aed5afdea46c121082804,0+41 (1) / 1+41 (0) / 0+41 (1),4b54ebe324d51ecd45643eb27a96acaf6f1cd6818a4bf4180713ad48f4454dcf
+extra,dev,python-attrs__attrs-1320,python-attrs/attrs,1,,1,152,09161fc9181bf94aa3bbc5509c663d736a9553dc,0+152 (1) / 1+152 (0) / 0+152 (1),67b8abcf572d7de6a3c83292a12a059da306edcda1dbbcd177f926860966dac8
+extra,eval,rpi-distro__python-gpiozero-203,RPi-Distro/python-gpiozero,0,base-execution,1,7,9cc9242f27f5841671b9a4a762ef2553fb506d4f,0+0 (2),eb43ef04f8ffb8e9ed46dbb402dbe1922a91ac41b50237b497b0014015c0646e
+extra,eval,timothycrosley__isort-917,timothycrosley/isort,0,base-execution,1,150,3dbbc6b01d6cfc9a133a95ad9438425cd635377e,0+0 (2),a3ed2b578c2d6b7f421e9cfa9533279a89d4ece4139a1f09ca680f2448a65947
+extra,eval,python-babel__babel-301,python-babel/babel,0,base-missing,1,28,5d0c4ef8a55bc507650e9ff750328883d371d5c3,0+0 (1),47e18ce966404a3d98935e0de4631aef04071b3177fb3fc68298a23a8a06136b
+extra,eval,nephila__python-taiga-82,nephila/python-taiga,0,base-execution,1,6,e2f0de99c27c8f54f49ce5e2965eeb16af1c0b12,0+0 (2),1f9cc5f1cfcec13ca434a7cf82f8531d089b78a9131d4f045ecb78db82da0e0a
+extra,eval,pycqa__docformatter-254,PyCQA/docformatter,0,base-execution,1,9,5c9744e98098dd9a092b591b196df7e133d51117,0+0 (2),875a9b216739c7d2324bf82a24eb7acfb9799394ebf5963d302065572e5b5c98
+extra,eval,codezonediitj__pydatastructs-211,codezonediitj/pydatastructs,1,,1,1,26c08483ec976ff95148ef0b4bf8ecbad135e822,0+1 (1) / 1+1 (0) / 0+1 (1),519854e388bbb957909b570474cff49fd04065685a7e40fc44ef8e1a6dd51cca
+extra,eval,pypa__packaging-47,pypa/packaging,0,base-execution,1,914,8cd44767cd01a897af0ac79217b77c8ffe6ec837,0+0 (2),7f70b421d527dabf43ad29b41ab0081186e8fc2e1b3b929470d3c42808756d97
+extra,eval,astanin__python-tabulate-268,astanin/python-tabulate,0,base-missing,1,32,95ae5eb61ef969749e904c90ab429003238d6212,0+23 (1),66d798328c1cf99b18a8321775ab775cd514b4afeaeab23d1ad229e58277040d
+extra,eval,kinto__kinto-http.py-135,Kinto/kinto-http.py,0,base-execution,2,73,6f06e31f0ae14e838ade5d82541aed2f01c6de91,0+0 (2),0973a0cedeb562f7b6ee700b98d80a4cddcb97941b8b228858459bfe8eb06016
+extra,eval,iterative__shtab-182,iterative/shtab,1,,1,50,fb31adcddcee28805a6ca61aea9f4527c4ff67cf,0+50 (1) / 1+50 (0) / 0+50 (1),8af52e4a7a96cbe383055ebe36498646f34a5a9aa78830418749a8926bf5ccf1
+extra,eval,dynaconf__dynaconf-811,dynaconf/dynaconf,0,base-execution,1,33,82114d19726c9c52009d2793d69b0b5099292be9,0+0 (4),7edfbcdfbe8f47783ddd376d20f2f2951886db3bb06cb9870b7ff40445cc02fa
+extra,eval,keon__algorithms-402,keon/algorithms,1,,1,9,f5fec1231f5c6212fc5c5faf7e42780da721fdd9,0+9 (1) / 1+9 (0) / 0+9 (1),02fecf73b4f511065d897cbd9b50272291b3cf2140dc0a66fbf2314e29eb2ba4
+extra,eval,pylons__waitress-249,Pylons/waitress,1,,2,121,5583715063c30fda571ab0e0169b0068403dc53d,0+121 (1) / 2+121 (0) / 0+121 (1),c0dfc707af4a72111db242def1d1d159e98827455641d9e15ed426c385e24d59
+extra,eval,jsonpickle__jsonpickle-342,jsonpickle/jsonpickle,0,base-missing,1,103,b2a1b8e7ac06c38bbf5917a5dc10baa99c010387,0+101 (1),b3cebed62dc75b876abb1888cbe9bf7581049c139442f85b8229f4a3bde05670
+extra,eval,pallets__jinja-1852,pallets/jinja,1,,1,5,48b0687e05a5466a91cd5812d604fa37ad0943b4,0+5 (1) / 1+5 (0) / 0+5 (1),fcc612b5354f747f94c2c88adf03ffd96629b6de7b8e0fefed879f350bed3655
+extra,eval,pallets__jinja-1665,pallets/jinja,1,,1,53,fbc3a696c729d177340cc089531de7e2e5b6f065,0+53 (1) / 1+53 (0) / 0+53 (1),28e4f3d6aba39271e324ce8da365bfad8a6c4919d80a67b1fd715934ed057dd6
+extra,eval,pallets__click-1617,pallets/click,1,,2,45,4e0dd2bf848bd7fc8ac4311d19e5fb81f5b84f7f,0+45 (1) / 2+45 (0) / 0+45 (1),e1a9a09aca1413106d74dfdf0cdc1d1cf2008d9cafbd9ebadac405454b2ddee2
+extra,eval,pallets__click-1915,pallets/click,1,,1,15,329b1001755452c96dcefcf4a3c799a2463710e0,0+15 (1) / 1+15 (0) / 0+15 (1),33af7a4343c8d1b090f194c28cfed328d03d2301be800ac98a9811584d7975eb
+extra,eval,jsonpickle__jsonpickle-565,jsonpickle/jsonpickle,0,base-missing,1,170,9a6822734ea5d06967c0c514db3c5d577d6c1dc2,0+168 (1),06154f212b3d22c5e4fecbdd29dd7602b460455ac63b3748f1747ae75df92f3d
+extra,eval,jsonpickle__jsonpickle-385,jsonpickle/jsonpickle,0,base-missing,1,107,a6e17f7656854fc4bb2d77de4b076a0980a595d5,0+105 (1),253d0c20eb7cc9e08be0bab397d02e39d7c8446fc5ea40a865e49f239344e9dd
+extra,eval,jsonpickle__jsonpickle-501,jsonpickle/jsonpickle,0,base-missing,1,115,e84268ae87b04e123035e1727e8369c987ca0d63,0+114 (1),6dab519e3000e1347e4aebff0294bd389ed657c1e748af185aa511e84007c376
+extra,eval,pallets__click-2696,pallets/click,1,,1,115,0e0c00324a5af35f8995c7ff88df67b0f5594a58,0+115 (1) / 1+115 (0) / 0+115 (1),98db54a54da4a9a7ba6f108337ef798d04644205b405b9bf4906babf4994d059
+extra,eval,pallets__click-2788,pallets/click,1,,1,36,380008389b32ca2b7de7c73f670a9eee1562004e,0+36 (1) / 1+36 (0) / 0+36 (1),e24706643c5c22ecb7b524c6038a5c6218dfb7e9f1a532bb2c0a46dc01eb4c06

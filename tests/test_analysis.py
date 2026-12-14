@@ -1,0 +1,53 @@
+"""Reporting invariants. Synthetic rows here never contribute to experiment results."""
+import json
+from pathlib import Path
+import sys
+import pytest
+
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from aggregate import compare_rows, reduce_panel, sign_test
+from compare import score, paired
+
+
+def make_row(task, passed):
+    return dict(task=task, passed=passed, seconds=1,
+                summary=dict(generated=100,turns=5,edits=2,invalid=0,tool_errors=1,stops={"submit":1}))
+
+
+def test_rates_and_pairing():
+    a = [make_row("r__one-1",[1,0,0,0]), make_row("r__two-2",[0,0,0,0])]
+    b = [make_row("r__one-1",[0,0,0,0]), make_row("r__two-2",[0,1,1,1])]
+    summary = score([*a, {"task":"r__three-3", "environment_error":"timeout"}])
+    assert summary["first_rate"] == summary["any_rate"] == 0.5
+    assert summary["avg_rate"] == 0.125
+    assert reduce_panel(b)["first_rate"] == 0
+    x = compare_rows(a,b)
+    assert x["delta_avg"] == 0.25
+    assert x["more"] == x["less"] == 1
+    assert x["tied"] == 0
+    assert x["gain_any"] == ["r__two-2"] and x["lost_any"] == ["r__one-1"]
+    assert x["paired_interval"] == [-0.25,0.75]
+    assert x["repo_macro_delta"] == 0.25
+    assert x["leave_one_repo_out"] == {"r__one":0.75,"r__two":-0.25}
+    assert sign_test(0,0) == sign_test(1,1) == 1
+    assert sign_test(0,5) == 0.0625
+    with pytest.raises(AssertionError):
+        paired(a,list(reversed(b)))
+
+
+def test_frozen_comparisons():
+    def config(name):
+        return json.loads((ROOT/"configs"/(name+".json")).read_text())
+    full = config("full")
+    assert config("noback") == dict(full, lam=0)
+    assert config("guided") == dict(full, scaffold="guided")
+    assert config("extra") == dict(full, split="configs/split-extra.json")
+    assert config("guided-extra") == dict(config("extra"), scaffold="guided")
+    assert config("replica") == dict(full, seed=161803, stable_train_timings=True)
+    assert config("replica-noback") == dict(config("replica"), lam=0)
+    a,b = config("split-v1"),config("split-extra")
+    parts = [a["train"], a["eval"], b["train"], b["eval"]]
+    assert len(set(sum(parts,[]))) == sum(map(len,parts))
+    assert not {k.rsplit("-",1)[0] for k in a["train"]+b["train"]} & {k.rsplit("-",1)[0] for k in a["eval"]+b["eval"]}

@@ -184,6 +184,9 @@ class Agent:
             return
         start = time.monotonic()
         s = self.act(generated["text"])
+        if (getattr(self, "stable_train_timings", False) and self.train
+                and s["tool"] == "execute_bash" and s["ok"]):
+            s["observation"] = strip_test_timing(s["observation"])
         s.update(generated)
         s["seconds"] = round(time.monotonic() - start, 4)
         self.steps.append(s)
@@ -217,6 +220,11 @@ class Agent:
                     steps=self.steps, patch=patch, state=self.state, messages=self.messages)
 
 
+def strip_test_timing(text):
+    """Remove pytest's footer duration only in the prespecified replication arms."""
+    return re.sub(r"(?m)(?<=\S) in \d+(?:\.\d+)?s(?=\s*(?:=+)?$)", "", text)
+
+
 def roll_group(remote, task_id, k, train, config, seed, progress=None):
     scaffold = config.get("scaffold", "original")
     agent_class = Agent
@@ -233,6 +241,7 @@ def roll_group(remote, task_id, k, train, config, seed, progress=None):
     try:
         for _ in range(k):
             agents.append(agent_class(task, turns=config["turns"], train=train))
+            agents[-1].stable_train_timings = config.get("stable_train_timings", False)
         base = grade(task, agents[0].repo)
         if base["results"] != audit["checks"][0]["results"]:
             raise EnvironmentError("base drift")

@@ -1,0 +1,81 @@
+{
+  "main": {
+    "candidates": 44,
+    "accepted": 30,
+    "excluded": {
+      "base-missing": 2,
+      "base-execution": 7,
+      "TimeoutExpired": 1,
+      "gold-return-code": 2,
+      "base-p2p": 2
+    },
+    "roles": {
+      "eval": {
+        "tasks": 12,
+        "repos": 4,
+        "f2p": 13,
+        "p2p": 342
+      },
+      "train": {
+        "tasks": 18,
+        "repos": 8,
+        "f2p": 29,
+        "p2p": 1169
+      }
+    }
+  },
+  "extra": {
+    "candidates": 33,
+    "accepted": 19,
+    "excluded": {
+      "base-p2p": 1,
+      "base-execution": 7,
+      "base-missing": 6
+    },
+    "roles": {
+      "dev": {
+        "tasks": 9,
+        "repos": 5,
+        "f2p": 14,
+        "p2p": 1248
+      },
+      "eval": {
+        "tasks": 10,
+        "repos": 6,
+        "f2p": 12,
+        "p2p": 450
+      }
+    }
+  },
+  "all": {
+    "candidates": 77,
+    "accepted": 49,
+    "excluded": {
+      "base-missing": 8,
+      "base-execution": 14,
+      "TimeoutExpired": 1,
+      "gold-return-code": 2,
+      "base-p2p": 3
+    },
+    "roles": {
+      "dev": {
+        "tasks": 9,
+        "repos": 5,
+        "f2p": 14,
+        "p2p": 1248
+      },
+      "eval": {
+        "tasks": 22,
+        "repos": 8,
+        "f2p": 25,
+        "p2p": 792
+      },
+      "train": {
+        "tasks": 18,
+        "repos": 8,
+        "f2p": 29,
+        "p2p": 1169
+      }
+    }
+  }
+}
