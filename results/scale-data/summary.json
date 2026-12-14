@@ -1,0 +1,26 @@
+{
+  "tasks": {
+    "train-original": 18,
+    "train-new": 42,
+    "development": 9,
+    "eval-original": 22,
+    "eval-new": 10
+  },
+  "train_repos": 17,
+  "eval_repos": 15,
+  "new_eval_repos": 7,
+  "overlap": [],
+  "candidates": 146,
+  "pass_initial": 56,
+  "excluded": {
+    "base-p2p": 20,
+    "base-execution": 55,
+    "gold-return-code": 11,
+    "base-missing": 3,
+    "base-f2p": 1,
+    "slow-tests": 3,
+    "recheck-drift": 1
+  },
+  "split_sha256": "374d004b7b2ad0db2039b2fe0008885da1702a54f484eeebb710f9bd667cb201",
+  "dependencies_sha256": "4c889dc6a597b82e794633ba2b2c5c308a47cb56abda964e1a27d3bdaeea84b6"
+}

@@ -1,0 +1,20 @@
+{
+  "train": [
+    "amaranth-lang__amaranth-1098",
+    "amaranth-lang__amaranth-1429",
+    "aspp__pelita-863",
+    "nengo__nengo-1646",
+    "pyomo__pyomo-3472",
+    "pypa__packaging-499",
+    "pypa__packaging-734",
+    "python-attrs__attrs-1165",
+    "python-attrs__attrs-760",
+    "quantecon__quantecon.py-769",
+    "stac-utils__pystac-1018",
+    "textualize__rich-2031",
+    "wtforms__wtforms-551",
+    "yt-project__unyt-72",
+    "yukinarit__pyserde-542"
+  ],
+  "eval": []
+}
