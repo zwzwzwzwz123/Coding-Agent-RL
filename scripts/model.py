@@ -17,6 +17,7 @@ CHECKSUMS = {
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
+    p.add_argument("--tokenizer-only", action="store_true", help="Only the four files needed by scripts/tokens.py")
     p.add_argument("--source", choices=["hf", "modelscope"], default="hf")
     p.add_argument("--dir", default="models/Qwen3.5-4B", type=Path)
     a = p.parse_args()
@@ -24,6 +25,8 @@ if __name__ == "__main__":
     base = ("https://huggingface.co/Qwen/Qwen3.5-4B/resolve/"+REV if a.source=="hf" else
             "https://modelscope.cn/models/Qwen/Qwen3.5-4B/resolve/master")
     for f, expected in CHECKSUMS.items():
+        if a.tokenizer_only and f not in {"config.json","chat_template.jinja","tokenizer.json","tokenizer_config.json"}:
+            continue
         path = a.dir / f
         download = not path.is_file() and not a.check
         src = a.dir / (f + ".partial") if download else path

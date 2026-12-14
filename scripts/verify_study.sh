@@ -46,4 +46,6 @@ python3 scripts/aggregate.py replicated
 python3 scripts/seed_summary.py
 python3 scripts/matched.py --offline 01 02
 python3 scripts/evidence.py pilot01 full01 noback01 extra01 guided01 guidedextra01 full02 noback02 extra02 "${matched[@]}"
+python3 scripts/provenance.py
+python3 scripts/provenance.py --check
 python3 scripts/report.py

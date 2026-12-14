@@ -68,6 +68,7 @@ python3 scripts/aggregate.py paired
 bash scripts/guided.sh 2>&1 | tee -a logs/guided-queue.log
 python3 scripts/aggregate.py both
 bash scripts/replicate.sh 2>&1 | tee -a logs/replica-queue.log
+python3 -u scripts/matched.py 01 02 2>&1 | tee -a logs/matched-queue.log
 ```
 
 同一台 Linux 主机有沙箱权限与 GPU 时，可以用绝对路径指向模型进程的 Python 和 MODEL_PATH，跳过 SSH。如使用 remote_worker.sh，请将脚本放在项目根目录并使用同一目录下的 venv。控制器环境和模型 Python 仍分开。MILE_STOP_AT 将在下一请求前检查授权余量，remote_worker.sh 中的 timeout 提供进程硬截止。两者均不执行关机，也不能停止平台计费。
@@ -131,3 +132,25 @@ python3 scripts/aggregate.py paired
 ```
 
 replay 默认复用已完成的重测记录，附加 --force 可重新执行每条轨迹。scripts/tokens.py 使用装有 Transformers 的独立 Python 和本地同名模型目录内经哈希验证的四个分词配置文件。它重建完整可见消息前缀和回复，检查停止 token、输入长度、采样种子及每次优化统计。实验记录中的 runs、logs、artifacts、data 和 models 保存在当前工作区，默认不推送到 Git。results 保留轻量表格和核验报告。
+
+## 6　完整证据复核
+
+在有 Transformers 的独立 Python 中运行分词复核。可以使用模型机已经下载的四个分词文件，或用第一条命令只下载这四个文件。若已下载，附加 `--check` 可强制离线校验。Windows PowerShell 在本项目中使用如下命令。
+
+```powershell
+python scripts/model.py --tokenizer-only
+$runs = Get-ChildItem -Directory runs | Where-Object { Test-Path (Join-Path $_.FullName 'config.json') }
+python scripts/tokens.py $runs.Name
+```
+
+在 WSL 中运行完整复核需要本地原始记录、已取回的最终检查点和独立加载结果。训练期间保存的 PEFT 验证文件来自模型机 `python scripts/load_adapter.py runs/实验名/step-NNN --demo` 的标准输出，回传为 `results/实验名/peft-load.json`。同名中间实验需要保留原始轨迹，不能只拷贝 Git 跟踪的汇总数据。
+
+```bash
+python3 scripts/provenance.py --check
+bash scripts/verify_study.sh
+python3 scripts/export_adapter.py pilot01 full01 noback01 guided01 full02 noback02
+```
+
+首条命令按照本次实验随附的摘要检查原始轨迹，仅适用于原始实验档案。复跑数据请单独存放。完整脚本会重新生成当前工作区的清单。每次启动记录的 `mile/*.py` 摘要与本地 Git 历史逐文件比对，找到内容完全相同的提交并写到 `results/evidence/launches.csv`。这一列标识源码内容，运行时 HEAD 还可能包含其他说明文档或脚本变更。
+
+算力统计以 `results/evidence/timing.csv` 的启动和结束时间为准，包含程序加载、网络通信、测试和中断恢复。单机计时器分别记录控制器采样用时和模型更新用时。在 WSL 实测中，这两者的和有时略大于墙钟时间，不能拿它们相加推算账单或纯 GPU 计算时间。真实费用需以租卡平台记录为准。
