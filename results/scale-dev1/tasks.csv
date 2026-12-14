@@ -1,0 +1,10 @@
+task,base,base_attempts,full,full_attempts,zero,zero_attempts
+wtforms__wtforms-568,4,1 1 1 1,4,1 1 1 1,4,1 1 1 1
+more-itertools__more-itertools-892,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+python-attrs__attrs-1319,1,1 0 0 0,0,0 0 0 0,1,0 0 0 1
+python-attrs__attrs-1372,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+kayak__pypika-33,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+kayak__pypika-236,0,0 0 0 0,2,0 1 0 1,1,0 1 0 0
+pycqa__pyflakes-374,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+pycqa__pyflakes-754,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+python-attrs__attrs-1320,1,0 0 0 1,0,0 0 0 0,0,0 0 0 0

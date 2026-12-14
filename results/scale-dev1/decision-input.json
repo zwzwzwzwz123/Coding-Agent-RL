@@ -1,0 +1,101 @@
+{
+  "checkpoints": {
+    "full": {
+      "checkpoint": "runs/scale-full/step-014",
+      "updates": 14,
+      "unique": 14,
+      "tokens": 56237
+    },
+    "zero": {
+      "checkpoint": "runs/scale-zero/step-013",
+      "updates": 13,
+      "unique": 13,
+      "tokens": 48158
+    }
+  },
+  "stage": "dev1",
+  "policies": {
+    "base": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "full": "c27ad0500e018fd08f8ce7bd76e06a85f292e10f96565396e1612e91d7518f99",
+    "zero": "c606aaf174fa1f60fb1b56dc4f097ae7c5ee59282b7d06755afe0d96356f3cbe"
+  },
+  "paired": {
+    "full_minus_zero": {
+      "delta_avg": 0.0,
+      "paired_interval": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ],
+      "more": 1,
+      "less": 1,
+      "tied": 7,
+      "gain_any": [],
+      "lost_any": [
+        "python-attrs__attrs-1319"
+      ],
+      "sign_test_two_sided": 1.0,
+      "num_repos": 5,
+      "repo_macro_delta": 0.008333333333333335,
+      "leave_one_repo_out": {
+        "wtforms__wtforms": 0.0,
+        "more-itertools__more-itertools": 0.0,
+        "python-attrs__attrs": 0.041666666666666664,
+        "kayak__pypika": -0.03571428571428571,
+        "pycqa__pyflakes": 0.0
+      }
+    },
+    "full_minus_base": {
+      "delta_avg": 0.0,
+      "paired_interval": [
+        -0.1111111111111111,
+        0.1388888888888889
+      ],
+      "more": 1,
+      "less": 2,
+      "tied": 6,
+      "gain_any": [
+        "kayak__pypika-236"
+      ],
+      "lost_any": [
+        "python-attrs__attrs-1319",
+        "python-attrs__attrs-1320"
+      ],
+      "sign_test_two_sided": 1.0,
+      "num_repos": 5,
+      "repo_macro_delta": 0.01666666666666667,
+      "leave_one_repo_out": {
+        "wtforms__wtforms": 0.0,
+        "more-itertools__more-itertools": 0.0,
+        "python-attrs__attrs": 0.08333333333333333,
+        "kayak__pypika": -0.07142857142857142,
+        "pycqa__pyflakes": 0.0
+      }
+    },
+    "zero_minus_base": {
+      "delta_avg": 0.0,
+      "paired_interval": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ],
+      "more": 1,
+      "less": 1,
+      "tied": 7,
+      "gain_any": [
+        "kayak__pypika-236"
+      ],
+      "lost_any": [
+        "python-attrs__attrs-1320"
+      ],
+      "sign_test_two_sided": 1.0,
+      "num_repos": 5,
+      "repo_macro_delta": 0.008333333333333335,
+      "leave_one_repo_out": {
+        "wtforms__wtforms": 0.0,
+        "more-itertools__more-itertools": 0.0,
+        "python-attrs__attrs": 0.041666666666666664,
+        "kayak__pypika": -0.03571428571428571,
+        "pycqa__pyflakes": 0.0
+      }
+    }
+  }
+}
