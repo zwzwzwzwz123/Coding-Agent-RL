@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>SWE-MILE · 仓库级修复实验</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f5,#141818);--fg:light-dark(#152b32,#edf4f3);--muted:light-dark(#51656a,#a9bbbb);--rule:light-dark(#d5dbd8,#384747);--paper:light-dark(#fff,#1a2222);--pass:light-dark(#006454,#6ad1b1);--mark:light-dark(#b24a19,#ffa57a);--tint:color-mix(in srgb,var(--pass) 7%,var(--paper))}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:40px clamp(14px,4vw,50px) 80px}
+header{padding-bottom:21px;border-bottom:3px solid var(--fg)}
+.overline, .number{font:600 12px/1.7 ui-monospace,Consolas,monospace;letter-spacing:.1em;color:var(--pass)}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,43px);letter-spacing:-.04em;line-height:1.3;margin:12px 0}
+h2{font-size:22px;line-height:1.4;margin:4px 0 12px}p,small{color:var(--muted)}p{max-width:80ch}
+section{margin-top:32px}label{display:grid;gap:5px;color:var(--muted);font-size:13px}
+.controls{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:17px 0}select,button,input{accent-color:var(--pass);font:inherit;color:var(--fg)}
+select,button{background:var(--paper);border:1px solid var(--rule);border-radius:5px;padding:9px 12px;min-height:42px;max-width:100%}
+select{font-size:15px}input[type=range]{width:min(360px,100%)}button:hover,summary:hover{color:var(--pass)}
+.matrix,.scroll{overflow-x:auto;background:var(--paper);border-block:1px solid var(--rule);margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+th,td{text-align:right;padding:10px 13px;border-bottom:1px solid var(--rule);font-weight:400}
+th:first-child,td:first-child{text-align:left}thead th{color:var(--muted);font-size:13px;background:var(--tint);font-weight:600}
+tbody tr:last-child td{border:0}tbody tr:hover,tbody .focus{background:var(--tint)}
+.rate{font:600 clamp(20px,2vw,24px)/1.4 ui-monospace,Consolas,monospace;color:var(--pass)}
+.details{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.summary{padding:14px 0 3px;font-size:16px;font-weight:600;white-space:normal}
+.summary strong{color:var(--pass)}
+.dots{display:inline-flex;gap:4px;align-items:center}.dot{font:600 12px/19px ui-monospace,monospace;text-align:center;width:19px;border-radius:50%;color:var(--muted);background:var(--bg)}
+.yes{background:var(--pass);color:var(--paper)}.increase{color:var(--pass)}.decrease{color:var(--mark)}
+.matrix td{padding:6px 12px}.row-button{font-size:14px;background:none;border:none;text-align:left;padding:1px 0;min-height:32px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule)}
+.note{font-size:13px}.question{background:var(--tint);padding:15px 18px;overflow-wrap:anywhere}
+.question b{font-weight:600}.question .scroll{margin-bottom:0}.question td,.question th{padding:6px 10px}
+details{padding:12px 0;border-bottom:1px solid var(--rule)}summary{font-weight:600;cursor:pointer}
+.proof td,.proof th{padding:8px 10px}.proof tbody tr:nth-last-child(-n+2){background:var(--tint)}
+pre{background:var(--paper);padding:14px;white-space:pre-wrap;word-break:break-word;font:13px/1.55 ui-monospace,Consolas,monospace}
+footer{margin-top:40px;padding-top:15px;border-top:2px solid var(--fg);color:var(--muted);font-size:13px}
+@media(max-width:640px){main{padding-top:22px}section{margin-top:26px}label{max-width:100%}td,th{padding:8px 10px}.question{padding:10px}.row-button{min-height:42px}.controls{gap:9px}h2{font-size:20px}}
+@media(max-width:540px){
+ #summary tr>*:nth-child(n+4){display:none}
+ #summary td,#summary th{padding:9px 5px}
+ #matrix table{table-layout:fixed;white-space:normal}
+ #matrix td,#matrix th{padding:6px 2px;font-size:12px;text-align:center}
+ #matrix tr>*:first-child{text-align:left;width:30%}
+ #matrix .row-button{font-size:12px;overflow-wrap:anywhere}
+ #matrix .dots{gap:2px}
+ #matrix .dot{width:clamp(13px,3.75vw,17px);line-height:16px;font-size:11px}
+ #question td,#question th{padding:6px 5px;font-size:12px}
+ #question tr>*:nth-child(5),#question tr>*:nth-child(7){display:none}
+}
+@media print{body{background:white;color:black}main{max-width:none;padding:0}section,.question{break-inside:avoid}table{font-size:10px}.scroll,.matrix{overflow:visible}th,td,.matrix td{padding:3px 5px}.row-button{font-size:11px;min-height:18px}.dot{border:1px solid currentColor}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="overline">SWE-MILE　/　QWEN3.5-4B　/　LORA</div>
+<h1>训练后，哪些问题修好了？</h1>
+<p>在训练仓库之外，每道题独立尝试四次。只有待修测试全部通过、既有测试无回归，才记为成功。</p></header>
+<section><span class="number">01　/　留出评估</span><h2>同一组问题，逐题配对</h2>
+<div class="controls"><label>比较条件<select id="study"></select></label><label>题目范围<select id="scope"></select></label><label>统计口径<select id="metric"><option value="avg">四次平均</option><option value="first">第一次尝试</option><option value="any">四次至少一次</option></select></label></div>
+<div id="summary" aria-live="polite"></div><p class="note" id="uncertainty"></p>
+<details open><summary>逐题结果</summary><div class="details"><span class="note">每格从左至右为第 1 至 4 次尝试，✓ 通过，× 未通过。选择题号可查看测试计数。</span></div>
+<div id="matrix" class="matrix"></div><div class="question" id="question" aria-live="polite"></div></details>
+<details><summary>怎么理解这些数字</summary><p>四次平均给每道题相同的权重。四次至少一次需要测试判分器判断哪次成功，单次提交无法保证达到这一水平。区间按题配对重采样 20,000 次，同仓库相关性和训练种子波动仍可能影响结果。</p>
+<p>额外行为检查发现 Click #2417 中，删除自定义命令类设置的补丁也能通过指定测试。主实验训练后通过该题的三次尝试里有两次没有保留自定义类。补充检查不改变表内分数。</p></details>
+</section>
+<section><span class="number">02　/　训练记录</span><h2>哪些采样组实际更新了策略？</h2>
+<div id="train" class="scroll"></div><p class="note">只用同题终奖有差异的组做更新。限轮成功会折扣奖励，所以全部过测的组也可能被保留。每次策略更新含两个优化步。</p></section>
+<section><span class="number">03　/　真实轨迹</span><h2>第十步引入的回归怎样影响第九步？</h2>
+<p>PyPika #96 第 2 条轨迹在第九步修好全部测试，随后一次编辑让 1 条旧测试失败。调整 λ 可重算同一轨迹的逐步优势，模型权重和修复率保持不变。</p>
+<div class="controls"><label>未来势差回传权重 λ　<output id="value" for="lambda">0.20</output><input type="range" id="lambda" min="0" max="0.4" step="0.01" value="0.20"></label><button id="zero">关闭回传</button><button id="paper">论文设定</button></div>
+<div id="effect" aria-live="polite"></div><div class="scroll proof" id="proof"></div>
+<details><summary>查看最后两次编辑</summary><pre id="actions"></pre></details></section>
+<footer>单卡 RTX 6000D · SWE-rebench V2 Python 子集 · 模型仅接收公开工作区反馈 · 训练集与评估集不共享仓库</footer>
+</main>
+<script type="application/json" id="payload">__MILE_RESULTS__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("payload").textContent);
+const names = {base:"原始模型",full:"完整训练",noback:"关闭回传",guided:"新接口训练"};
+const pct = x => (x*100).toFixed(1)+"%";
+const fmt = (x,n=2) => (x>0?"+":"")+x.toFixed(n);
+const escapeText = text => String(text).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const table = (caption, headers, rows) => '<table aria-label="'+caption+'"><thead><tr>'+headers.map(k=>'<th scope="col">'+k+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join("")+'</tr>').join("")+'</tbody></table>';
+function options(el, keys){el.replaceChildren(...keys.map(k=>new Option(k,k)))}
+const dots = a=>'<span class="dots">'+a.map((r,j)=>'<span class="dot '+(r[0]?'yes':'')+'" aria-label="第'+(j+1)+'次'+(r[0]?'通过':'未通过')+'">'+(r[0]?'✓':'×')+'</span>').join("")+'</span>';
+let selected="pallets__click-2369";
+function render(){
+ const grid=data.studies[$("study").value][$("scope").value], s=grid.summary, m=s.metrics, keys=Object.keys(m), metric=$("metric").value;
+ const target=keys.includes("guided")?"guided":"full";
+ const value=k=>m[k][metric+"_rate"], diff=value(target)-value("base");
+ const score=k=>metric==="avg"?[m[k].solved_attempts,m[k].attempts]:[m[k]["solved_"+metric],m[k].tasks];
+ $("summary").innerHTML='<div class="scroll">'+table("配对评估",["策略","通过 / 总数","修复率","生成 token","轮数"],keys.map(k=>[names[k],score(k).join(" / "),'<span class="rate">'+pct(value(k))+'</span>',m[k].generated.toLocaleString(),m[k].turns]))+'</div><div class="summary">'+names[target]+'相对原始模型　<strong>'+fmt(diff*100)+' 个百分点</strong></div>';
+ const delta=s.paired[target+"_minus_base"];
+ $("uncertainty").textContent="共同有效 "+s.common+" / "+s.intended+" 题，环境异常 "+s.environment_errors.length+" 次。"+(metric==="avg"?"按题配对 95% 区间为 "+delta.paired_interval.map(x=>fmt(100*x)).join(" 至 ")+" 个百分点。":"");
+ const rows=grid.tasks;
+ if(!rows.some(r=>r.task===selected))selected=rows[0].task;
+ const title=t=>t.split("__")[1].replace(/-(\d+)$/," #$1");
+ $("matrix").innerHTML=table("逐题四次尝试",["任务",...keys.map(k=>names[k])],rows.map((r,i)=>['<button class="row-button" data-row="'+i+'">'+escapeText(title(r.task))+'</button>',...keys.map(k=>dots(r.attempts[k]))]));
+ function inspect(i){
+   const item=rows[i];selected=item.task;
+   $("matrix").querySelectorAll("button").forEach(b=>{const on=Number(b.dataset.row)===i;b.closest("tr").classList.toggle("focus",on);b.setAttribute("aria-pressed",String(on))});
+   const items=keys.flatMap(k=>item.attempts[k].map(([ok,f,F,p,P,t,e,z],j)=>[names[k]+" · "+(j+1),ok?"通过":"未通过",f+" / "+F,p+" / "+P,z,t,e?"是":"否"]));
+   $("question").innerHTML="<b>"+escapeText(title(item.task))+"</b>　"+escapeText(item.issue)+'<div class="scroll">'+table("测试明细",["策略 · 次序","结果","待修通过","旧测试保持","缺失","轮数","有改动"],items)+'</div>';
+ }
+ $("matrix").querySelectorAll("button").forEach(b=>b.onclick=()=>inspect(Number(b.dataset.row)));
+ inspect(rows.findIndex(r=>r.task===selected));
+}
+function changeStudy(){
+ options($("scope"),Object.keys(data.studies[$("study").value]));render();
+}
+options($("study"),Object.keys(data.studies));$("study").onchange=changeStudy;$("scope").onchange=render;$("metric").onchange=render;changeStudy();
+$("train").innerHTML=table("训练记录",["实验","组数","过滤","策略更新","过测 / 尝试","参与训练的 token","峰值 GiB"],Object.entries(data.training).map(([k,v])=>[k,v.groups,v.filtered,v.policy_changes,v.solved+" / "+v.n,v.train_tokens.toLocaleString(),v.peak_gib.toFixed(2)]));
+function credit(){
+ const weight=Number($("lambda").value);$("value").textContent=weight.toFixed(2);
+ const at=i=>weight*data.credit.slice(i+1).reduce((acc,r,k)=>acc+r.delta*Math.pow(.9,k+1),0);
+ $("effect").textContent="第 9 步回传 "+fmt(at(8),5)+"，最终优势 "+fmt(data.credit[8].advantage_without_backward+at(8),5)+"。";
+ $("proof").innerHTML=table("回传信用分解",["步骤","操作","待修 / 3","保持 / 36","当前势差","未来回传","总优势"],data.credit.map((r,i)=>[r.turn,r.tool,r.fixed,r.stable,fmt(r.delta,5),fmt(at(i),5),fmt(r.advantage_without_backward+at(i),5)]));
+}
+$("lambda").oninput=credit;$("zero").onclick=()=>{$("lambda").value=0;credit()};$("paper").onclick=()=>{$("lambda").value=.2;credit()};credit();
+$("actions").textContent=data.actions.slice(-2).map((s,i)=>"第 "+(i+9)+" 步\n"+JSON.parse(s).new).join("\n\n");
+</script>
+</body>
+</html>
