@@ -33,3 +33,61 @@ def test_trailing_brace_count_only():
     assert extra_brace('{"tool":"search","query":"a"}}') == "search"
     assert extra_brace('{"tool":"search","query":"a"}') == ""
     assert extra_brace('{"tool":"search","query":"a"}} more') == ""
+
+def test_training_rounds_are_locked(tmp_path,monkeypatch):
+    import json
+    import mile.run as runner
+    monkeypatch.setattr(runner, "ROOT", tmp_path)
+    cfg = dict(paired_retries="retries.json",passes=2,seed=4332)
+    split = dict(train=["a","b","c"],eval=["e"])
+    assert runner.training_rounds(cfg,split,tmp_path,True) == [[(0,"a"),(1,"b"),(2,"c")]]
+    plan = dict(train=split["train"],seed=4332,tasks=["c","a"])
+    p = tmp_path/"retries.json"
+    p.write_text(json.dumps(plan))
+    assert runner.training_rounds(cfg,split,tmp_path)[1] == [(2,"c"),(0,"a")]
+    p.write_text(json.dumps(dict(plan,tasks=["b"])))
+    with pytest.raises(ValueError,match="changed"):
+        runner.training_rounds(cfg,split,tmp_path)
+    p.write_text(json.dumps(dict(plan,tasks=["e"])))
+    with pytest.raises(ValueError,match="invalid"):
+        runner.training_rounds(cfg,split,tmp_path)
+    assert runner.training_rounds(dict(passes=2),split,tmp_path)[1] == [(0,"a"),(1,"b"),(2,"c")]
+
+
+def test_scale_rank_is_symmetric():
+    from scale_plan import priority
+    a = dict(updated=True,best=1.,edited=5,easy=False)
+    b = dict(updated=False,best=0.,edited=2,easy=False)
+    partial = dict(b,best=.5)
+    assert priority(a,b,3) == priority(b,a,3)
+    assert priority(b,a,3) < priority(b,partial,3) < priority(a,a,3) < priority(b,b,3)
+    assert priority(dict(b,easy=True),dict(b,easy=True),3)[0] == 5
+
+def test_budget_guard_keeps_everything_else_fixed():
+    import copy
+    from scale_plan import configs
+    from scale_eval import validate_design, normalized
+    good = configs("focused", 5e-5, 6, 314159)
+    validate_design(good)
+    for key in ("scaffold", "seed", "eval_seed", "stable_test_timings", "eval_k", "eval_temperature"):
+        bad = copy.deepcopy(good)
+        bad["scale-short"][key] = "tampered"
+        with pytest.raises(AssertionError):
+            validate_design(bad)
+    def message(n):
+        return [{"role":"system","content":f"Use {n} turns."},{"role":"user","content":"keep 10 turns in issue"}]
+    assert normalized(message(15),15) == normalized(message(10),10)
+    with pytest.raises(AssertionError):
+        normalized(message(15),10)
+
+
+def test_cluster_resamples_whole_repositories():
+    from scale_eval import cluster
+    tasks = ["x__a-1","x__a-2","y__b-1"]
+    def panel(rates):
+        return [dict(task=t,passed=[v]) for t,v in zip(tasks,rates)]
+    a = panel([0,1,0])
+    assert cluster(a,a,1000)==[0.,0.]
+    assert cluster(a,panel([1,0,1]),1000)==[0.,1.]
+    with pytest.raises(AssertionError):
+        cluster(a,list(reversed(a)),1000)
