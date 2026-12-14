@@ -206,7 +206,8 @@ class Agent:
         if self.train:
             prev = next((s["probe"] for s in reversed(self.steps) if s.get("probe")), base)
             if final["results"] != prev["results"]:
-                raise EnvironmentError("verification changed for identical final snapshot")
+                differences = [n for n in final["results"] if final["results"][n] != prev["results"][n]]
+                raise EnvironmentError(f"verification drift for {self.task['instance_id']} {self.state}: {differences[:5]}")
             process_credit(self.task, base, self.steps, lam)
         patch = "".join("".join(difflib.unified_diff(
                     self.initial[p].splitlines(True), self.files[p].splitlines(True), f"a/{p}", f"b/{p}"))

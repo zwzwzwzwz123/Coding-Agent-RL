@@ -88,6 +88,7 @@ def prepare(row, retry=False, force=False):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--candidates", type=Path, default=ROOT / "configs/candidates.json")
+    parser.add_argument("--output", type=Path, default=ROOT / "data/eligible.json")
     parser.add_argument("--retry", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--workers", type=int, default=3)
@@ -107,7 +108,7 @@ def main():
     with cf.ThreadPoolExecutor(args.workers) as pool:
         results = {r["id"]: r for r in pool.map(lambda i: prepare(data[i], args.retry, args.force), ids)}
     manifest = {k: [i for i in v if results[i]["eligible"]] for k, v in groups.items()}
-    save(ROOT / "data/eligible.json", manifest)
+    save(args.output, manifest)
     print({k: len(v) for k, v in manifest.items()})
 
 

@@ -66,8 +66,14 @@ def run_tests(repo, args, timeout=40):
         cmd.extend(["--setenv", key, value])
     if (repo / "logs").is_dir():
         cmd.extend(["--tmpfs", "/repo/logs"])
-    cmd.extend(["--", "/usr/bin/python3", "-S",
-                "-m", "pytest", "-o", "addopts=", *args])
+    cmd.extend(["--", "/usr/bin/python3", "-S"])
+    if (repo / "mpmath").is_dir():
+        # test_eig_dyn draws matrices via mp.rand() from Python's global PRNG.
+        # Fix the same draws for public tests, probes and final verification.
+        cmd.extend(["-c", "import random, pytest, sys; random.seed(42); sys.exit(pytest.main(sys.argv[1:]))"])
+    else:
+        cmd.extend(["-m", "pytest"])
+    cmd.extend(["-o", "addopts=", *args])
     # Resource ceilings apply only to this child. No model-produced shell is executed.
     cmd = ["prlimit", "--as=1610612736", "--cpu=30", "--nofile=512",
            "--fsize=16777216", "--core=0", "--", *cmd]

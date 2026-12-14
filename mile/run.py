@@ -148,7 +148,13 @@ def train(remote, cfg, split, root, run):
                 continue
             seed = cfg["seed"] + 10000 * epoch + 100 * i
             name = f"train-{epoch:02d}-{i:03d}-{task}"
-            obj = record_group(remote, task, cfg["k"], True, cfg, seed, root, name, state["policy"])
+            try:
+                obj = record_group(remote, task, cfg["k"], True, cfg, seed, root, name, state["policy"])
+            except (EnvironmentError, subprocess.TimeoutExpired) as exc:
+                log("training environment error", task, str(exc)[:300])
+                append(root, {"event":"environment_error", "task":task, "epoch":epoch, "name":name,
+                              "reason":str(exc)[:400], "policy":state["policy"]})
+                continue
             event = {"epoch":epoch, "name":name, **{k:v for k,v in obj.items() if k != "trajectories"}}
             use = obj["resolution"] == "mixed" or not cfg["dynamic"]
             if use:
