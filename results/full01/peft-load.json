@@ -1,0 +1,1 @@
+{"policy": "d8807e472d0b8e59af08dd053b2f4bbddfe172d52acad81c1f898e1a5df7e249", "step": 12, "mean_absolute_logit_delta": 0.13726691901683807, "example": "{\"tool\": \"search\", \"arguments\": {\"query\": \"class Parser definition\"}}\n"}

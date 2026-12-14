@@ -1,0 +1,120 @@
+{
+  "total": {
+    "n": 204,
+    "solved": 27,
+    "turns": 1812,
+    "paths": 171,
+    "reads": 165,
+    "touched": 120,
+    "edited": 130,
+    "probes": 148,
+    "lost": 0,
+    "fixed": 71,
+    "f2p": 336,
+    "stable": 13011,
+    "p2p": 13788,
+    "missing": 414,
+    "generated": 87063,
+    "edits": 148,
+    "tests_requested": 159,
+    "tests_ran": 19,
+    "tests_passed": 12,
+    "invalid": 122,
+    "invalid_test_syntax": 29,
+    "errors": 478,
+    "edit_errors": 73,
+    "read_errors": 143,
+    "truncated": 33,
+    "failure": {
+      "partial_repair": 1,
+      "no_final_edit": 74,
+      "solved": 27,
+      "no_repair": 55,
+      "no_repair_and_regression": 38,
+      "missing_results": 9
+    },
+    "stop": {
+      "turns": 110,
+      "submit": 94
+    }
+  },
+  "by_round": {
+    "1": {
+      "n": 108,
+      "solved": 12,
+      "turns": 1004,
+      "paths": 87,
+      "reads": 85,
+      "touched": 57,
+      "edited": 61,
+      "probes": 68,
+      "lost": 0,
+      "fixed": 32,
+      "f2p": 174,
+      "stable": 6703,
+      "p2p": 7014,
+      "missing": 138,
+      "generated": 48667,
+      "edits": 68,
+      "tests_requested": 81,
+      "tests_ran": 7,
+      "tests_passed": 5,
+      "invalid": 82,
+      "invalid_test_syntax": 25,
+      "errors": 269,
+      "edit_errors": 21,
+      "read_errors": 92,
+      "truncated": 25,
+      "failure": {
+        "partial_repair": 1,
+        "no_final_edit": 47,
+        "solved": 12,
+        "no_repair": 25,
+        "no_repair_and_regression": 19,
+        "missing_results": 4
+      },
+      "stop": {
+        "turns": 74,
+        "submit": 34
+      }
+    },
+    "2": {
+      "n": 96,
+      "solved": 15,
+      "turns": 808,
+      "paths": 84,
+      "reads": 80,
+      "touched": 63,
+      "edited": 69,
+      "probes": 80,
+      "lost": 0,
+      "fixed": 39,
+      "f2p": 162,
+      "stable": 6308,
+      "p2p": 6774,
+      "missing": 276,
+      "generated": 38396,
+      "edits": 80,
+      "tests_requested": 78,
+      "tests_ran": 12,
+      "tests_passed": 7,
+      "invalid": 40,
+      "invalid_test_syntax": 4,
+      "errors": 209,
+      "edit_errors": 52,
+      "read_errors": 51,
+      "truncated": 8,
+      "failure": {
+        "solved": 15,
+        "no_final_edit": 27,
+        "no_repair": 30,
+        "no_repair_and_regression": 19,
+        "missing_results": 5
+      },
+      "stop": {
+        "submit": 60,
+        "turns": 36
+      }
+    }
+  }
+}
