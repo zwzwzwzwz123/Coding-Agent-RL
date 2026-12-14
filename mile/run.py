@@ -129,7 +129,34 @@ def append(root, event):
         os.fsync(stream.fileno())
 
 
-def train(remote, cfg, split, root, run):
+def training_rounds(cfg, split, root, first_pass=False):
+    """Use a common retry list for scale arms. Seeds retain the original split indices."""
+    tasks = split["train"][:cfg.get("max_train_tasks")]
+    if len(set(tasks)) != len(tasks):
+        raise ValueError("duplicate train task")
+    regular = list(enumerate(tasks))
+    if first_pass:
+        return [regular]
+    if not cfg.get("paired_retries"):
+        return [regular] * cfg["passes"]
+    if cfg["passes"] != 2:
+        raise ValueError("paired retries require two rounds")
+    plan = json.loads((ROOT / cfg["paired_retries"]).read_text())
+    retry = plan["tasks"]
+    if len(set(retry)) != len(retry) or not set(retry) <= set(tasks):
+        raise ValueError("invalid retry schedule")
+    if plan["train"] != tasks or plan["seed"] != cfg["seed"]:
+        raise ValueError("schedule is for another experiment")
+    snapshot = root/"retry-plan.manifest"
+    if snapshot.exists():
+        if json.loads(snapshot.read_text()) != plan:
+            raise ValueError("retry schedule changed after launch")
+    else:
+        save(snapshot, plan)
+    return [regular, [(tasks.index(task), task) for task in retry]]
+
+
+def train(remote, cfg, split, root, run, first_pass=False):
     path = root / "train.json"
     history = json.loads(path.read_text()) if path.exists() else []
     accepted = [r for r in history if "checkpoint" in r]
@@ -137,14 +164,15 @@ def train(remote, cfg, split, root, run):
     state = remote("reset", checkpoint=checkpoint, lr=cfg["lr"], resume=bool(checkpoint))
     if checkpoint and state["policy"] != accepted[-1]["audit"]["policy"]:
         raise RuntimeError("checkpoint mismatch")
-    tasks = split["train"][:cfg.get("max_train_tasks")]
-    for epoch in range(cfg["passes"]):
-        for i, task in enumerate(tasks):
+    rounds = training_rounds(cfg, split, root, first_pass)
+    for epoch, order in enumerate(rounds):
+        for i, task in order:
             if len(accepted) >= cfg["max_updates"]:
                 break
             if any(r["task"] == task and r["epoch"] == epoch for r in history):
                 continue
-            if epoch and any(r["task"] == task and r["resolution"] in ("easy", "passed_uniform") for r in history):
+            if epoch and not cfg.get("paired_retries") and any(
+                    r["task"] == task and r["resolution"] in ("easy", "passed_uniform") for r in history):
                 continue
             seed = cfg["seed"] + 10000 * epoch + 100 * i
             name = f"train-{epoch:02d}-{i:03d}-{task}"
@@ -204,10 +232,14 @@ def run_main():
     p.add_argument("--mode", choices=["train", "base", "post", "both", "all"], default="train")
     p.add_argument("--checkpoint")
     p.add_argument("--label")
+    p.add_argument("--first-pass", action="store_true",
+                   help="Complete the first paired training round, leaving the shared retry order open.")
     args = p.parse_args()
     if not re.fullmatch(r"[a-z0-9_-]+",args.run) or (args.label and not re.fullmatch(r"[a-z0-9_-]+",args.label)):
         p.error("Use lowercase run names")
     cfg = json.loads(args.config.read_text())
+    if args.first_pass and (args.mode != "train" or not cfg.get("paired_retries")):
+        p.error("--first-pass requires a paired training run")
     split = json.loads((ROOT / cfg["split"]).read_text())
     if set(split["train"]) & set(split["eval"]):
         raise ValueError("data overlap")
@@ -223,12 +255,19 @@ def run_main():
     files = sorted((ROOT/"mile").glob("*.py"))
     sources = {str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files}
     budget()
-    append(root, {"event":"start","mode":args.mode,"sources":sources})
+    launch = {"mode":args.mode}
+    if args.first_pass:
+        launch["first_pass"] = True
+    if args.checkpoint:
+        launch["checkpoint"] = args.checkpoint
+    if args.label:
+        launch["label"] = args.label
+    append(root, {"event":"start", **launch, "sources":sources})
     remote = Client(root)
     try:
         checkpoint = args.checkpoint
         if args.mode in ("all", "train"):
-            checkpoint = train(remote, cfg, split, root, args.run)
+            checkpoint = train(remote, cfg, split, root, args.run, args.first_pass)
         if args.mode in ("all", "base", "both"):
             evaluate(remote, cfg, split, root, "base", None)
         if args.mode in ("all", "post", "both"):
@@ -238,7 +277,7 @@ def run_main():
                     raise ValueError("no trained checkpoint")
                 checkpoint = accepted[-1]["checkpoint"]
             evaluate(remote, cfg, split, root, args.label or "post", checkpoint)
-        append(root, {"event":"completed","mode":args.mode,"status":remote("status")})
+        append(root, {"event":"completed", **launch, "status":remote("status")})
     finally:
         remote.close()
         lock.close()

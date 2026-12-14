@@ -52,7 +52,7 @@ def evidence(runs):
                 matching_mile_commit=exact[0], python_files=len(observed),
                 config_sha256=sha256(src/"config.json"), split_sha256=sha256(src/"split.json"),
                 worker_sha256=observed["mile/worker.py"]))
-        selected = [src/"events.jsonl", *sorted(src.glob("*.json"))]
+        selected = [src/"events.jsonl", *sorted(src.glob("*.json")), *sorted(src.glob("*.manifest"))]
         for phase in sorted(src.glob("*.json")):
             if phase.stem not in ("config","split"):
                 selected.extend(src/(r["name"]+".json.gz") for r in read(phase) if "environment_error" not in r)

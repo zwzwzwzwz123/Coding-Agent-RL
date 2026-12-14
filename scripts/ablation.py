@@ -52,7 +52,7 @@ def check_pair(full, other, partial=False):
                 same_output=int(same_output),rloo=p["rloo"],delta=s["credit"]["delta"],
                 format_term=s["credit"]["fmt"]*.25,backward=back,full=s["advantage"],noback=t["advantage"]))
     assert counts["nonzero_backward"] > 0
-    if a.get("stable_train_timings"):
+    if a.get("stable_train_timings") or a.get("stable_test_timings"):
         assert counts["input_matches"] == counts["steps"]
     assert first_full["audit"]["policy"]!=first_zero["audit"]["policy"]
     data = {"config_delta":{"lam":[a["lam"],b["lam"]]},"initial":x[0]["policy"],"seed":a["seed"],
