@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 from collections import Counter
 from audit import ROOT, dump, read, trace
 from compare import write_csv
@@ -32,6 +33,15 @@ def measure(run, row, initial):
     assert updated == int(row["resolution"]=="mixed")
     changes = [s for t in attempts for s in t["steps"] if "probe" in s]
     assert len(changes) == stats["edits"]
+    raw = read(ROOT/"data/raw"/(task+".json"))
+    targets = set(re.findall(r"^\+\+\+ b/(.+\.py)$", raw["patch"], re.M))
+    def read_target(s):
+        return s["tool"]=="read_file" and s["ok"] and any(
+            path in targets and kind == "read" for path, kind in s["exposures"])
+    def touched_target(s):
+        return bool(set(s["changed"]) & targets)
+    def any_step(test):
+        return sum(any(test(s) for s in t["steps"]) for t in attempts)
     return dict(task=task, repo=task.rsplit("-", 1)[0], source="original" if task in initial else "added",
                 epoch=row["epoch"], name=row["name"], result=row["resolution"], updated=updated,
                 attempts=len(attempts), generated=stats["generated"], trained=stats["generated"] * updated,
@@ -42,6 +52,12 @@ def measure(run, row, initial):
                 progress_without_update=int(not updated and not stats["solved"] and
                                             any(s["probe"]["fixed"] for s in changes)),
                 probes=len(changes),
+                read_reference_source=any_step(read_target),
+                touched_reference_source=any_step(touched_target),
+                edited_without_f2p_on_target=sum(path_status(t)=="no_f2p_progress"
+                    and any(touched_target(s) for s in t["steps"]) for t in attempts),
+                public_passed_but_unsolved=sum(not t["solved"] and any(
+                    s["observation"].startswith("pytest exit 0\n") for s in t["steps"]) for t in attempts),
                 missing_terminal=sum(bool(t["final"]["missing"]) for t in attempts),
                 incomplete_probes=sum(bool(s["probe"]["missing"]) for s in changes),
                 first_edit_late=sum(next((i>10 for i,s in enumerate(t["steps"],1)
