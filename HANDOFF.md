@@ -1,16 +1,23 @@
 # SWE-MILE 小模型复现交接
 
-**更新时间 2026-12-14 19:19（北京时间）｜pilot01 于 19:18 在 RTX 6000D 启动首组真实采样。实例计费中。**
+**更新时间 2026-12-14 19:55（北京时间）｜full01 第二遍进行中，第一遍完成 18 组、6 次更新，对照与扩展已排队。**
 
 服务器使用授权截至 2026-12-15 04:51（北京时间）。用户负责关机，预计 GPU 长时间闲置时通知用户。实例单价未知，禁止将凭据写入仓库。
 
 ## 最新进度
 
+- 2026-12-14 19:55 19:54:59 左右完成第一遍，108 条训练轨迹中 12 条过测，6 个有效组，12 个全败组。更新至 step-006（50b4d8b9921d）。本地已核验前 5 个检查点。运行中的 scripts/paired.sh wait 正在等待 full01 的独占锁释放，只有 full01 的 all 模式记录 completed 后才会继续，禁止再次排队。后续 noback01 训练和 post，extra01 加载两套最终检查点和原始模型，分别评估额外 10 个留出任务。主日志 logs/full01-all.log，队列日志 logs/paired-queue.log。若需恢复，先检查两个锁、日志和 events.jsonl。使用和原实验相同的 MILE_WORKER / MILE_STOP_AT，完整恢复命令为 bash scripts/paired.sh all。
+
+- 2026-12-14 19:47 SSH 已验证，step-003 哈希前缀 9d7c277db6dd。前 12 组在干净仓库回放 72 个终局与 51 个中间状态，均与在线结果一致。前 13 组 78 条中 77 条读到所有目标文件，48 条有最终改动，69 条可解析的 execute_bash 调用仅 5 条成功执行。后续改进仅用训练轨迹诊断，原始研究条件继续冻结。已下载主实验 step-001、002。
+
+- 正式实验代码 `b426398`，从相同原始模型起步。full01 使用 `configs/full.json`，noback01 使用 `configs/noback.json`，仅 λ 不同。K=6，最多两遍训练任务、12 次非均匀组更新，每组 2 个 PPO epoch，lr=8e-5。评估 K=4、温度 0.6，首个样本、四次平均和至少一次成功分开统计。评估集不得用于调参。
+- 本机 WSL 根目录控制器设置环境后执行 `python3 -u -m mile.run --run full01 --config configs/full.json --mode all`。控制器一次只运行一个，检查 `tail logs/full01-all.log; tail runs/full01/worker.log; cat runs/full01/train.json`。远端检查 `nvidia-smi; ls -l /root/autodl-tmp/mile/runs/full01`。训练按 train.json 和压缩轨迹续跑，勿并发或覆盖已保存权重。对照随后以同样方法启动 `--run noback01 --config configs/noback.json --mode train`，随后 `--mode post`。
+- 19:30 训练在 mpmath-713 上因相同快照两次验证结果不同而自动中断。已保留日志，未将不一致的组计为失败或纳入更新。该仓库 test_eig_dyn 使用 mp.rand()，初始状态另测 16 次未重现波动，不能断定唯一原因。仅该仓库在 pytest 入口固定全局随机种子 42，两个 mpmath 任务均重新通过三态检查。19:32:24 在 `fa790ce` 使用同一条命令从 step-002（1d17186a0a51）重载优化器和权重，复跑相同采样种子后通过一致性检查。原始启动及恢复日志均追加在 `logs/full01-all.log`。
+- 19:33 冻结独立的 `configs/split-extra.json`，新增 9 个训练仓库的开发任务和 10 个留出评估任务。与主划分无任务交叉，所有训练仓库与所有评估仓库互斥。该划分不参与主实验训练和调参，后续按预算用于扩大样本。
+- pilot01（`af0c358`，已结束）在真实 PyPika 任务上生成 4 条共 40 步，2 条通过，1 条修好后退化。19:22:22 完成一次在线更新，参数 L2 变化 0.133948，1,662 生成 token 参与，108,255 输入 token 屏蔽，重载误差 0。日志 `logs/pilot01-train.log`，轨迹 `runs/pilot01/*.json.gz`，本地检查点 `artifacts/pilot01/step-001`。正式运行前按失败轨迹适配允许的 pytest 输入格式和工具提示。
 - 已获 SSH 授权。云端目录 `/root/autodl-tmp/mile`，RTX 6000D 85,651 MiB，数据盘 50 GB，Python 3.12.3、torch 2.8.0+cu128、Transformers 5.8.0、PEFT 0.19.1、FLA 0.4.2。容器不允许 unshare，在本机 WSL 隔离执行仓库代码。通过 SSH 标准流传递模型可见内容和训练信号。
 - Qwen3.5-4B 后训练版来自公开 ModelScope，对照 HF `851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a` 校验。云端查 `tail logs/parts.log; du -sh models; nvidia-smi`。
 - 已调用官方 builder、filternorm、pytest 日志解析器和完整 milestone_reward。44 个候选中 30 个通过三态实测。固定 `configs/split-v1.json` 含 18 训练、12 评估，仓库互斥。详见 `logs/prepare-v3.log`、`data/qualification`。其余 14 个环境或参考验证不符，未纳入策略评估。
-- pilot01 调用 `python3 -u -m mile.run --run pilot01 --config configs/pilot.json --mode train`，本机日志 `logs/pilot01-train.log`、`runs/pilot01/worker.log`。K=4，最多 10 轮、8192 上下文、每轮 384 输出，LoRA r=8，4,915,200 个可训练参数。上游 RLOO 和动态筛选直接调用。若有混合终奖，执行 1 次更新、2 个 PPO epoch。
-- 全量权重两片 SHA-256 均已通过。受控轨迹含修复和回归，直接调用官方代码比对论文独立计算；4 个测试全部通过，见 `logs/credit-proof.json`、`logs/credit-test.log`。GPU 随机权重预检不计实验结果。
 
 ## 接手先查
 
