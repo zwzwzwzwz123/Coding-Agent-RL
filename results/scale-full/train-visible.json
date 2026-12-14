@@ -1,0 +1,127 @@
+{
+  "public_fields": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "problem_statement"
+  ],
+  "groups": 60,
+  "totals": {
+    "turns": 4437,
+    "edits": 387,
+    "public_runs": 280,
+    "exact": 4425,
+    "attempts": 360,
+    "other_public_variation": 12
+  },
+  "differences": [
+    {
+      "group": "train-00-015-sdv-dev__rdt-832",
+      "sample": 1,
+      "turn": 6,
+      "original_hash": "889f7ef7fd34ea0b29082945abfee8b3183507b45b32a7e9a1f034579fc8eaf7",
+      "replay_hash": "ee3c91eca44561f75e2201dc1028bc0cde45c6a71b599c79c12f778eb0c3405d",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-015-sdv-dev__rdt-832",
+      "sample": 2,
+      "turn": 5,
+      "original_hash": "f58d4feddf62fc129063f9516b1ed821074d0761a289a880231a0eca0c5af01a",
+      "replay_hash": "f4539f6895e08544396e9bf9e17cdffb628de327d0497554a2721b92b73cceb2",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-015-sdv-dev__rdt-832",
+      "sample": 2,
+      "turn": 8,
+      "original_hash": "13e2890306740b03fbb0ced2f8725667f47b018d197e005876f53fea6948d3b6",
+      "replay_hash": "d48baaa0652ec48d89c8d1b589fc08558ea95f391fc9e1c1c0de78abd80d7023",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-015-sdv-dev__rdt-832",
+      "sample": 3,
+      "turn": 6,
+      "original_hash": "b904576934bccade95f7ecd350c49616229ec8be9a3416f34bffa93aa6e6da59",
+      "replay_hash": "e034849e67ced8c2f4c5706a7dbf45300422250099213c021f7d39af7b7e4bbd",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-015-sdv-dev__rdt-832",
+      "sample": 4,
+      "turn": 7,
+      "original_hash": "f703647fb31eb4848daa1e78be0263a330380b334c3c8eb619a7bed9283507d7",
+      "replay_hash": "2d842e109237159156d8de7c78994f51060a4e2e67b458dfb59e221d7b9ef9b7",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-023-pypa__packaging-734",
+      "sample": 3,
+      "turn": 7,
+      "original_hash": "9a004d60b61bd3cfa038679628fd6e520e3a9a6f7267ae46fd6cf3499be7a8ab",
+      "replay_hash": "430d437714361a57007e736fa458696747e6fc5ebc7c84a1da5fbcb3e080b40e",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-030-pyomo__pyomo-3541",
+      "sample": 1,
+      "turn": 10,
+      "original_hash": "c3b7253768123605d3c6bb84e07ec7fa3f440be7455c5d5a9460e5b10f3703cd",
+      "replay_hash": "1d395b5b6d77f32665f4d15f82b61b46323f4b1b17a54f76ee65d305d7db992d",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-030-pyomo__pyomo-3541",
+      "sample": 2,
+      "turn": 13,
+      "original_hash": "c3b7253768123605d3c6bb84e07ec7fa3f440be7455c5d5a9460e5b10f3703cd",
+      "replay_hash": "6a741b817f2bb2b3ddca2e88865a5c35528f8f56270aeff9f52adfa2d4ddf75a",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-037-yt-project__unyt-72",
+      "sample": 2,
+      "turn": 5,
+      "original_hash": "30ae063b77b04eefd6c86608b4587c9823044bcb3542b2dd88119c786aedf3e3",
+      "replay_hash": "e223ceeae05ed53c618b4da9305738fa2a84dc83814b9dfc1371e7911ffd19a6",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-037-yt-project__unyt-72",
+      "sample": 3,
+      "turn": 11,
+      "original_hash": "30ae063b77b04eefd6c86608b4587c9823044bcb3542b2dd88119c786aedf3e3",
+      "replay_hash": "50d5d73b04716a1249a9108e5d613473d85d85f31ab6ed7407b178e408644e53",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-047-sdv-dev__rdt-661",
+      "sample": 2,
+      "turn": 7,
+      "original_hash": "8e6cdb41a185b89403c8bf7a68d3a39a2da9ec297256cce8201174445a9d2c9d",
+      "replay_hash": "b7c8901b76111bccddee1b27b295fbf305c5c298c22b775929c25baa2d681276",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-00-057-sdv-dev__rdt-609",
+      "sample": 6,
+      "turn": 11,
+      "original_hash": "8712f1e5729e29dcddadaf536732611db24131629726b61510f2d75c4600dd17",
+      "replay_hash": "6d663b574149060f3c3886e155d137c13024d481d835caf12c8e4ddd844645dd",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    }
+  ]
+}

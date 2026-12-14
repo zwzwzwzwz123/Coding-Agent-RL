@@ -1,0 +1,20 @@
+{
+  "attempts": 360,
+  "turns": 4437,
+  "solved": 38,
+  "unedited": 114,
+  "repeated_exact_actions": 447,
+  "no_edit_request_at_limit": 46,
+  "public_green_and_edited_unsolved": 101,
+  "invalid": 451,
+  "search_brace": 79,
+  "truncated": 11,
+  "edit_truncated": 10,
+  "zero_match": 199,
+  "probes": 387,
+  "missing_probes": 39,
+  "adjacent_turns": 4077,
+  "prefix_exact": 0,
+  "diverged_four_earlier": 4077,
+  "unique_updated_tasks": 14
+}
