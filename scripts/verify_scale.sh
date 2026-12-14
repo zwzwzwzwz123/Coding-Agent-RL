@@ -17,12 +17,16 @@ python3 scripts/training_diagnostics.py "${trained[@]}"
 python3 scripts/ablation.py scale-full scale-zero
 python3 scripts/effective_delta.py scale-full scale-zero
 python3 scripts/scale_eval.py summarize
+python3 scripts/scale_behavior.py verify
+python3 scripts/scale_behavior.py study
 if [[ -f runs/scale-aligned/aligned.json || -f results/scale-matched/summary.json ]]; then
     python3 scripts/scale_eval.py verify-matched
+    python3 scripts/scale_behavior.py matched
 fi
 if [[ -f results/scale-reserve/summary.json ]]; then
     python3 scripts/reserve_manifest.py
     python3 scripts/reserve.py --offline
+    python3 scripts/scale_behavior.py reserve
 fi
 all=()
 for root in runs/dev-{original,focused,guided} runs/scale-{full,zero,short,aligned,reserve} runs/scale-{full,zero}-dev{1,2}; do
