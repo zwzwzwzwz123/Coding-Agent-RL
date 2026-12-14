@@ -1,0 +1,22 @@
+{
+  "split": "configs/split-scale-dev.json",
+  "seed": 314159,
+  "eval_seed": 581231,
+  "turns": 15,
+  "context": 10240,
+  "max_new": 768,
+  "temperature": 1,
+  "eval_temperature": 0.6,
+  "k": 6,
+  "eval_k": 4,
+  "lr": 0.00005,
+  "kl": 0.001,
+  "epochs": 2,
+  "lam": 0.2,
+  "max_updates": 0,
+  "passes": 0,
+  "dynamic": true,
+  "stable_test_timings": true,
+  "scale_recheck": true,
+  "scaffold": "focused"
+}
