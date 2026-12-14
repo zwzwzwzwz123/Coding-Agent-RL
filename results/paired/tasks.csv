@@ -1,0 +1,13 @@
+task,base,base_attempts,full,full_attempts,noback,noback_attempts
+pallets__click-1615,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+pallets__click-1930,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+pallets__click-1481,1,0 0 1 0,1,0 0 1 0,0,0 0 0 0
+pallets__click-2217,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+pallets__click-2417,1,0 0 0 1,3,1 1 1 0,2,1 1 0 0
+pallets__click-1755,4,1 1 1 1,4,1 1 1 1,4,1 1 1 1
+pallets__click-2369,0,0 0 0 0,1,0 0 0 1,0,0 0 0 0
+pallets__jinja-1449,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+pallets__jinja-1702,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+pallets__jinja-1782,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+astanin__python-tabulate-362,1,0 1 0 0,1,0 1 0 0,0,0 0 0 0
+jsonpickle__jsonpickle-469,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
