@@ -1,0 +1,37 @@
+{
+  "public_fields": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "problem_statement"
+  ],
+  "groups": 9,
+  "totals": {
+    "turns": 472,
+    "edits": 35,
+    "public_runs": 22,
+    "exact": 470,
+    "attempts": 36,
+    "other_public_variation": 2
+  },
+  "differences": [
+    {
+      "group": "base-001-more-itertools__more-itertools-892",
+      "sample": 1,
+      "turn": 6,
+      "original_hash": "24fbda02630b97cf0d38715438160ce69367e73bff55033bf272e16dc976b8f5",
+      "replay_hash": "8356527d0a54f818b5057542a30354ed201354b4236b0a722d4df6a27cf67e01",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "base-001-more-itertools__more-itertools-892",
+      "sample": 3,
+      "turn": 8,
+      "original_hash": "24fbda02630b97cf0d38715438160ce69367e73bff55033bf272e16dc976b8f5",
+      "replay_hash": "8356527d0a54f818b5057542a30354ed201354b4236b0a722d4df6a27cf67e01",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    }
+  ]
+}

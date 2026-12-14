@@ -1,0 +1,344 @@
+{
+  "base-000-wtforms__wtforms-568.json.gz": [
+    {
+      "state": "54005d040874df86860b603ffdf6a7da39021cf4037521d065d1347150e0355f",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 20,
+      "missing": 0
+    },
+    {
+      "state": "448637a8344464eb65bc6a794dbb0bc0e988f80c416e48fcb0626daae27323bf",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 20,
+      "missing": 0
+    },
+    {
+      "state": "48773509722856f6d9735949d4300fc09f77f367f8bd95eba8f5e181fafa8ac7",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 20,
+      "missing": 0
+    },
+    {
+      "state": "54005d040874df86860b603ffdf6a7da39021cf4037521d065d1347150e0355f",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 20,
+      "missing": 0
+    }
+  ],
+  "base-001-more-itertools__more-itertools-892.json.gz": [
+    {
+      "state": "1c55803ca5669c0458d1427fb586b0fb111bf5b5942faa2ebd43d6b16141e70f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 533,
+      "missing": 0
+    },
+    {
+      "state": "80850d01ae12ad25dff0177b5a582d83a85b4ad08a84ce186222e5927af8a4d4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 533,
+      "missing": 0
+    },
+    {
+      "state": "8a5ae0bda4803a4d5a9fc8a4279c381b6f27fd2631753ce83cffc6b7ef117f0d",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 533,
+      "missing": 0
+    },
+    {
+      "state": "dca39622926985710898aa2c43c9eb2718078aced3f20716dc66c96f6e8ae95b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 533,
+      "missing": 0
+    }
+  ],
+  "base-002-python-attrs__attrs-1319.json.gz": [
+    {
+      "state": "5387cbd6af5cbc9d1386afc4c98568b0899a08276f7a460ed511b88b19ea27fd",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 2,
+      "stable": 260,
+      "missing": 0
+    },
+    {
+      "state": "d1c0c27569a3c55a9ec7464a6a428cb49e362354e112a2a6872236dcb9862fd8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 260,
+      "missing": 0
+    },
+    {
+      "state": "212fad9323e72ebd86bd07e8058bbc8ea2d467ccbd93925c1f222d99a9e6e34f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 0,
+      "missing": 262
+    },
+    {
+      "state": "1ea39c0d93768a8997db0f84c8e32991076115a219f1d7af3a268509ccce2b9f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 260,
+      "missing": 0
+    }
+  ],
+  "base-003-python-attrs__attrs-1372.json.gz": [
+    {
+      "state": "291ad58fd0a9b9f1798c7e55d281c91c08ea0d74f26e08781499485fcff70da7",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 31,
+      "missing": 0
+    },
+    {
+      "state": "291ad58fd0a9b9f1798c7e55d281c91c08ea0d74f26e08781499485fcff70da7",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 31,
+      "missing": 0
+    },
+    {
+      "state": "c39a5bb759a8d92a050ab3a0d0d900bbb2f60541b55a4b824d1d10a64f11988f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 33,
+      "missing": 0
+    },
+    {
+      "state": "c39a5bb759a8d92a050ab3a0d0d900bbb2f60541b55a4b824d1d10a64f11988f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 33,
+      "missing": 0
+    }
+  ],
+  "base-004-kayak__pypika-33.json.gz": [
+    {
+      "state": "511c09393704ab4a4e4bd45b7abc87bf16aba43bdf3c462720c4cdfac9b5dc3e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 27,
+      "missing": 0
+    },
+    {
+      "state": "0ae12894f45c02048cec7fa86f1ae95700066751e765e290a6dcccc04df1034a",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 27,
+      "missing": 0
+    },
+    {
+      "state": "0ae12894f45c02048cec7fa86f1ae95700066751e765e290a6dcccc04df1034a",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 27,
+      "missing": 0
+    },
+    {
+      "state": "0ae12894f45c02048cec7fa86f1ae95700066751e765e290a6dcccc04df1034a",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 27,
+      "missing": 0
+    }
+  ],
+  "base-005-kayak__pypika-236.json.gz": [
+    {
+      "state": "e67674a7bfbb6bf0c832cd6241c314f9f7615c434a7179af72670b7756c9fbd8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 61,
+      "missing": 0
+    },
+    {
+      "state": "e67674a7bfbb6bf0c832cd6241c314f9f7615c434a7179af72670b7756c9fbd8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 61,
+      "missing": 0
+    },
+    {
+      "state": "e67674a7bfbb6bf0c832cd6241c314f9f7615c434a7179af72670b7756c9fbd8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 61,
+      "missing": 0
+    },
+    {
+      "state": "e67674a7bfbb6bf0c832cd6241c314f9f7615c434a7179af72670b7756c9fbd8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 61,
+      "missing": 0
+    }
+  ],
+  "base-006-pycqa__pyflakes-374.json.gz": [
+    {
+      "state": "7a0102cd9321d7265bc7037774380cd58caddb5f84b5d93fb272b6a7e63b7fe4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 121,
+      "missing": 0
+    },
+    {
+      "state": "7a0102cd9321d7265bc7037774380cd58caddb5f84b5d93fb272b6a7e63b7fe4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 121,
+      "missing": 0
+    },
+    {
+      "state": "7a0102cd9321d7265bc7037774380cd58caddb5f84b5d93fb272b6a7e63b7fe4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 121,
+      "missing": 0
+    },
+    {
+      "state": "7a0102cd9321d7265bc7037774380cd58caddb5f84b5d93fb272b6a7e63b7fe4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 121,
+      "missing": 0
+    }
+  ],
+  "base-007-pycqa__pyflakes-754.json.gz": [
+    {
+      "state": "2d45d9da8435d68ed02c1631115503211a9f9a0dd7cf5002535f15c9075d8af8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 35,
+      "missing": 0
+    },
+    {
+      "state": "77d0e057e2309403dba61c59dbc1a8356d478e2c768633b05563ee4aa6afb3b4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 41,
+      "missing": 0
+    },
+    {
+      "state": "77d0e057e2309403dba61c59dbc1a8356d478e2c768633b05563ee4aa6afb3b4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 41,
+      "missing": 0
+    },
+    {
+      "state": "77d0e057e2309403dba61c59dbc1a8356d478e2c768633b05563ee4aa6afb3b4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 41,
+      "missing": 0
+    }
+  ],
+  "base-008-python-attrs__attrs-1320.json.gz": [
+    {
+      "state": "8b1d49dd3324c4e99b3db597f4f57d61079e89189ccbaa441fae224a1d3c4d39",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 152,
+      "missing": 0
+    },
+    {
+      "state": "cea0dd5f630c4f028863b29705ad4b72df93695becbff54d7325a589cd33250b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 152,
+      "missing": 0
+    },
+    {
+      "state": "e352049c9534719b5956f4d966f47618524dd0f0f1a8bd3ff303718098a52a1b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 151,
+      "missing": 0
+    },
+    {
+      "state": "8f9afc6dc0f5f9c5b8317b5a2cdf1ddeb02bbedd8aa7978492b30d05266369af",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 152,
+      "missing": 0
+    }
+  ]
+}
