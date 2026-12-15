@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from aggregate import compare_rows, reduce_panel, sign_test
 from compare import score, paired
-from optimization import inspect_update
+from optimization import inspect_update, credit_sign
 
 
 def make_row(task, passed):
@@ -69,3 +69,22 @@ def test_recompute_token_weighted_ppo_loss():
     first["loss"] = .0001  # Incorrect: equal weight for each action.
     with pytest.raises(AssertionError):
         inspect_update(group, audit, cfg)
+
+
+def test_credit_cancellation_is_distinct_from_reversal():
+    # Near-zero difference from the real Amaranth edit, a genuine PyPika
+    # reversal, then a synthetic cancellation of the post-credit advantage.
+    cases = [(64,-.032399999999999984,-.032400000000000005),
+             (25,.015243999999999949,.03524400000000001),
+             (2,1e-17,.01)]
+    assert cases[0][1] - cases[0][2] > 0
+    steps = [dict(output_ids=[0]*n,advantage=a,credit=dict(backward=b)) for n,a,b in cases]
+    tokens = sum(n for n,_,_ in cases)
+    loss = -sum(n*a for n,a,_ in cases)/tokens
+    audit = dict(epochs=[dict(epoch=1,grad_norm=.1,ratio_mean=1.,mean_abs_logp_delta=0.,
+                             clipped_fraction=0.,kl=0.,loss=loss)],trained_tokens=tokens,turns=3)
+    stats = inspect_update(dict(trajectories=[dict(steps=steps)]),audit,dict(lam=.2,kl=.001,epochs=1))
+    assert (stats["from_zero_tokens"],stats["flipped_tokens"],stats["to_zero_tokens"]) == (64,25,2)
+    assert credit_sign(1e-12) == credit_sign(-1e-12) == 0
+    with pytest.raises(ValueError):
+        credit_sign(float("nan"))

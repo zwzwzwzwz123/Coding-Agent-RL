@@ -9,6 +9,7 @@ import re
 import statistics
 from audit import ROOT, read, trace, dump
 from compare import write_csv
+from optimization import credit_sign
 
 
 def check_pair(full, other, partial=False):
@@ -45,8 +46,8 @@ def check_pair(full, other, partial=False):
             counts["input_matches"] += int(same_input)
             counts["output_matches"] += int(same_output)
             counts["steps"] += 1
-            counts["nonzero_backward"] += int(abs(back)>1e-12)
-            counts["changed_sign"] += int(s["advantage"]*t["advantage"] < 0)
+            counts["nonzero_backward"] += int(bool(credit_sign(back)))
+            counts["changed_sign"] += int(credit_sign(s["advantage"])*credit_sign(t["advantage"]) < 0)
             counts["observation_timing_differences"] += int(s["observation"] != t["observation"])
             rows.append(dict(sample=i,turn=j,tool=s["tool"],same_input=int(same_input),
                 same_output=int(same_output),rloo=p["rloo"],delta=s["credit"]["delta"],

@@ -1,2 +1,2 @@
-run,step,task,round,turns,tokens,affected_turns,affected_tokens,flipped_tokens,mean_abs_backward,mean_abs_advantage,actor_loss,kl_term,recorded_loss,abs_error,l2,peak_gib,reload_error,seconds
-pilot01,1,kayak__pypika-96,1,40,1662,22,599,0,0.008052605242429003,0.5312833567719044,0.015999875035683,0.0,0.01599986659347222,8.442210777670489e-09,0.13394822215754912,45.982,0.0,91.8339
+run,step,task,round,turns,tokens,affected_turns,affected_tokens,flipped_tokens,from_zero_tokens,to_zero_tokens,mean_abs_backward,mean_abs_advantage,actor_loss,kl_term,recorded_loss,abs_error,l2,peak_gib,reload_error,seconds
+pilot01,1,kayak__pypika-96,1,40,1662,22,599,0,0,0,0.008052605242429003,0.5312833567719044,0.015999875035683,0.0,0.01599986659347222,8.442210777670489e-09,0.13394822215754912,45.982,0.0,91.8339

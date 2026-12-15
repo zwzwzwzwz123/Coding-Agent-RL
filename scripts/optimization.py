@@ -9,6 +9,16 @@ from audit import ROOT, dump, read, trace
 from compare import write_csv
 
 
+ZERO_TOL = 1e-12
+
+
+def credit_sign(value):
+    """Treat round-off from cancelling the RLOO and immediate potentials as zero."""
+    if not math.isfinite(value):
+        raise ValueError("Non-finite credit")
+    return int(value > ZERO_TOL) - int(value < -ZERO_TOL)
+
+
 def inspect_update(group, audit, cfg):
     """Use the pre-step identity, without torch or the training loss implementation.
 
@@ -32,12 +42,15 @@ def inspect_update(group, audit, cfg):
     kl_term = cfg["kl"] * first["kl"]
     discrepancy = abs(actor + kl_term - first["loss"])
     assert discrepancy < 1e-6, (group["task"], discrepancy)
-    affected = [(n,a,b) for n,a,b in steps if abs(b) > 1e-12]
+    affected = [(n,a,b) for n,a,b in steps if credit_sign(b)]
+    transitions = [(n,credit_sign(a-b),credit_sign(a)) for n,a,b in affected]
     if cfg["lam"] == 0:
         assert not affected
     return dict(turns=len(steps), tokens=tokens, affected_turns=len(affected),
                 affected_tokens=sum(n for n,_,_ in affected),
-                flipped_tokens=sum(n for n,a,b in affected if a*(a-b) < 0),
+                flipped_tokens=sum(n for n,old,new in transitions if old*new < 0),
+                from_zero_tokens=sum(n for n,old,new in transitions if not old and new),
+                to_zero_tokens=sum(n for n,old,new in transitions if old and not new),
                 mean_abs_backward=math.fsum(n*abs(b) for n,_,b in steps)/tokens,
                 mean_abs_advantage=math.fsum(n*abs(a) for n,a,_ in steps)/tokens,
                 actor_loss=actor, kl_term=kl_term, recorded_loss=first["loss"],
@@ -64,7 +77,9 @@ def inspect_run(run):
         epochs.extend(dict(**row, **epoch) for epoch in a["epochs"])
     assert updates
     total = {k:sum(r[k] for r in updates) for k in
-             ("turns","tokens","affected_turns","affected_tokens","flipped_tokens")}
+             ("turns","tokens","affected_turns","affected_tokens","flipped_tokens",
+              "from_zero_tokens","to_zero_tokens")}
+    total["sign_zero_tolerance"] = ZERO_TOL
     for k in ("mean_abs_backward","mean_abs_advantage"):
         total[k] = math.fsum(r[k]*r["tokens"] for r in updates)/total["tokens"]
     total.update(updates=len(updates), optimizer_steps=len(epochs),
