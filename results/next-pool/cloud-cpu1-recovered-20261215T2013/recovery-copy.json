@@ -1,0 +1,33 @@
+{
+  "copied": 26,
+  "skipped": 0,
+  "copied_files": [
+    "code\\cloud_candidate_static_retry.py",
+    "code\\cloud_candidate_static.py",
+    "input\\manifest.json",
+    "input\\retry-manifest.json",
+    "locks\\static-cpu1.lock",
+    "locks\\static-retry.lock",
+    "logs\\cloud-cpu1-static-retry.log",
+    "logs\\cloud-cpu1-static.log",
+    "static-run-001\\summary.json",
+    "static-run-001\\archives\\github__issue-metrics-313.tar.gz",
+    "static-run-001\\archives\\igorbenav__fastcrud-190.tar.gz",
+    "static-run-001\\archives\\jlowin__fastmcp-129.tar.gz",
+    "static-run-001\\archives\\mne-tools__mne-bids-1362.tar.gz",
+    "static-run-001\\archives\\pmeal__openpnm-378.tar.gz",
+    "static-run-001\\archives\\pydap__pydap-481.tar.gz",
+    "static-run-001\\archives\\pypa__build-218.tar.gz",
+    "static-run-001\\tasks\\github__issue-metrics-313.json",
+    "static-run-001\\tasks\\igorbenav__fastcrud-190.json",
+    "static-run-001\\tasks\\jlowin__fastmcp-129.json",
+    "static-run-001\\tasks\\mne-tools__mne-bids-1362.json",
+    "static-run-001\\tasks\\pmeal__openpnm-378.json",
+    "static-run-001\\tasks\\pydap__pydap-481.json",
+    "static-run-001\\tasks\\pypa__build-218.json",
+    "static-run-001\\tasks\\sappelhoff__pyprep-156.json",
+    "static-run-002\\archives\\pmeal__openpnm-378.pf5jj0h0.part",
+    "static-run-002\\tasks\\sappelhoff__pyprep-156.json"
+  ],
+  "skipped_files": []
+}

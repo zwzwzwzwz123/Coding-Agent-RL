@@ -1,0 +1,128 @@
+{
+  "status": "archive-and-metadata-verified; no repository code or tests executed",
+  "task_id": "pydap__pydap-481",
+  "repo": "pydap/pydap",
+  "base_commit": "6cdd01733fdbdbea34cf1f42b73d0f754e34e0ab",
+  "manifest_row_sha256": "f0f7cf29ff0b1341b8425351b8caaa838e84f4b7589e4516174505b0adb97f9c",
+  "archive_sha256": "e623e79bdae7c7ef7be791f900d64b2fbeb0a78feada089df98040c6e08e64bb",
+  "archive_bytes": 13056909,
+  "official_test_command": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning src/pydap/tests/datasets.py src/pydap/tests/test_model.py",
+  "f2p_count": 3,
+  "p2p_count": 66,
+  "archive_root": "pydap-6cdd01733fdbdbea34cf1f42b73d0f754e34e0ab",
+  "archive_members": 206,
+  "unpacked_file_bytes": 18024816,
+  "metadata_files": [
+    {
+      "path": "ci/environment.yml",
+      "size": 261,
+      "sha256": "9068b82066f1fabc73de474866445be7a623d605ca4c9c651afb1876a5c6ab4e",
+      "matching_lines": [
+        "name: pydap_tests",
+        "dependencies:",
+        "- pytest>=3.6",
+        "- pytest-cov",
+        "- pytest-attrib",
+        "- WebTest"
+      ],
+      "matching_line_count": 6
+    },
+    {
+      "path": "docs/en/environment.yml",
+      "size": 151,
+      "sha256": "7cbb14cdbc3cb75896ecb30aba244caa63b54858d24811364777a35b0c999ff8",
+      "matching_lines": [
+        "dependencies:"
+      ],
+      "matching_line_count": 1
+    },
+    {
+      "path": "docs/en/requirements.txt",
+      "size": 30,
+      "sha256": "7d5df3a8e5bc43701c8cd393c26a713531d01fd290e3e5e6ebc7995aed999ba2",
+      "matching_lines": [
+        "jupyter-book",
+        "matplotlib",
+        "numpy"
+      ],
+      "matching_line_count": 3
+    },
+    {
+      "path": "docs/environment.yml",
+      "size": 151,
+      "sha256": "7cbb14cdbc3cb75896ecb30aba244caa63b54858d24811364777a35b0c999ff8",
+      "matching_lines": [
+        "dependencies:"
+      ],
+      "matching_line_count": 1
+    },
+    {
+      "path": "docs/es/environment.yml",
+      "size": 151,
+      "sha256": "7cbb14cdbc3cb75896ecb30aba244caa63b54858d24811364777a35b0c999ff8",
+      "matching_lines": [
+        "dependencies:"
+      ],
+      "matching_line_count": 1
+    },
+    {
+      "path": "docs/es/requirements.txt",
+      "size": 30,
+      "sha256": "7d5df3a8e5bc43701c8cd393c26a713531d01fd290e3e5e6ebc7995aed999ba2",
+      "matching_lines": [
+        "jupyter-book",
+        "matplotlib",
+        "numpy"
+      ],
+      "matching_line_count": 3
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 2464,
+      "sha256": "2ca662e76b3537293cd37204c474574c01c4c8aab43093d6eebe20e7fa37c2aa",
+      "matching_lines": [
+        "dependencies = [",
+        "requires-python = \">=3.10\"",
+        "[project.optional-dependencies]",
+        "[tool.pytest.ini_options]",
+        "testpaths = [\"/src/pydap/tests\"]"
+      ],
+      "matching_line_count": 5
+    },
+    {
+      "path": "pytest.ini",
+      "size": 332,
+      "sha256": "c1e775ecdfdb400d270f03556b03e7b894b984c6939dfdacd9b425d5b48ae8c5",
+      "matching_lines": [
+        "[pytest]",
+        "addopts = --doctest-modules --doctest-glob='*.rst'",
+        "doctest_optionflags= NORMALIZE_WHITESPACE IGNORE_EXCEPTION_DETAIL ALLOW_UNICODE ALLOW_BYTES"
+      ],
+      "matching_line_count": 3
+    },
+    {
+      "path": "setup.cfg",
+      "size": 395,
+      "sha256": "e5532c00da6b44293f511849883596db08b89ee93f497108c1ac3f86a7c8a0cc",
+      "matching_lines": [
+        "[nosetests]",
+        "match=^test",
+        "src/pydap/tests/test_responses_ascii.py,",
+        "src/pydap/tests/test_wsgi_ssf.py,",
+        "src/pydap/tests/test_D1.py"
+      ],
+      "matching_line_count": 5
+    },
+    {
+      "path": "setup.py",
+      "size": 138,
+      "sha256": "0cef9483885f106297a7ca8d0b178b8987966dc614991967bea121adb524048a",
+      "matching_lines": [
+        "# https://packaging.python.org/en/latest/guides/modernize-setup-py-project/"
+      ],
+      "matching_line_count": 1
+    }
+  ],
+  "wall_seconds": 490.0888,
+  "process_cpu_seconds": 0.7103
+}

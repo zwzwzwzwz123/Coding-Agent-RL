@@ -1,0 +1,106 @@
+{
+  "created": "2026-12-15T17:47:00+08:00",
+  "batch": "cloud-cpu1",
+  "seed": "swe-mile-cloud-cpu1-20261215-v2",
+  "candidate_pool_tasks": 36,
+  "candidate_pool_repositories": 32,
+  "filters": {
+    "patch_chars_le": 7500,
+    "issue_chars_le": 7000,
+    "p2p_le": 1000,
+    "f2p_le": 20,
+    "total_tests_le": 150,
+    "exclude_cohort": "retry-setup",
+    "distinct_repositories": 8,
+    "cohort_allocation": {
+      "prior_hard_or_conflict": 4,
+      "retained": 4
+    }
+  },
+  "selected": [
+    {
+      "task": "mne-tools__mne-bids-1362",
+      "repo": "mne-tools/mne-bids",
+      "cohort": "retained",
+      "f2p": 15,
+      "p2p": 48,
+      "patch_chars": 3697,
+      "changed_lines": 26,
+      "sample_hash": "03233dcf166cf506e4c9360d57d7f1f877ae41d157cba3200a73795873156e16"
+    },
+    {
+      "task": "github__issue-metrics-313",
+      "repo": "github/issue-metrics",
+      "cohort": "retained",
+      "f2p": 5,
+      "p2p": 8,
+      "patch_chars": 6687,
+      "changed_lines": 19,
+      "sample_hash": "420eca89ef1d04043188ab76f5ca31fbe477fb596f4bd7f993e841a5d6c6c675"
+    },
+    {
+      "task": "jlowin__fastmcp-129",
+      "repo": "jlowin/fastmcp",
+      "cohort": "retained",
+      "f2p": 1,
+      "p2p": 8,
+      "patch_chars": 4254,
+      "changed_lines": 44,
+      "sample_hash": "4894d27eb5876a9ef358fba45dbefeff89a2ff94db1943d4c14bf7e9f230de22"
+    },
+    {
+      "task": "pydap__pydap-481",
+      "repo": "pydap/pydap",
+      "cohort": "retained",
+      "f2p": 3,
+      "p2p": 66,
+      "patch_chars": 4633,
+      "changed_lines": 33,
+      "sample_hash": "4ecb94be065a8c1c286214c44ebbb87c03ab0242479d305d926d23c6bab5f0c8"
+    },
+    {
+      "task": "pypa__build-218",
+      "repo": "pypa/build",
+      "cohort": "prior-hard-or-conflict",
+      "f2p": 6,
+      "p2p": 43,
+      "patch_chars": 6964,
+      "changed_lines": 40,
+      "sample_hash": "01f5ae11a9a9d94d9bd9d6c364f8cf778511fc66dfb1714651343340785d5f3b"
+    },
+    {
+      "task": "pmeal__openpnm-378",
+      "repo": "pmeal/openpnm",
+      "cohort": "prior-hard-or-conflict",
+      "f2p": 2,
+      "p2p": 3,
+      "patch_chars": 4967,
+      "changed_lines": 37,
+      "sample_hash": "297e6adc9c0ede6b1d209f265f8ee5c3df39d40df36e8423524c13ca90b7ef18"
+    },
+    {
+      "task": "igorbenav__fastcrud-190",
+      "repo": "igorbenav/fastcrud",
+      "cohort": "prior-hard-or-conflict",
+      "f2p": 6,
+      "p2p": 26,
+      "patch_chars": 5101,
+      "changed_lines": 42,
+      "sample_hash": "35410f6da0be6a5e0b4ca8f9a3e73b4ec78382725fb4f5b396aa5f89c2b80a40"
+    },
+    {
+      "task": "sappelhoff__pyprep-156",
+      "repo": "sappelhoff/pyprep",
+      "cohort": "prior-hard-or-conflict",
+      "f2p": 2,
+      "p2p": 36,
+      "patch_chars": 4461,
+      "changed_lines": 19,
+      "sample_hash": "41ab1bbc93e168e25d3f6d2ff97c0264537cb596691f5c107e151113d0b5495a"
+    }
+  ],
+  "config_sha256": "f1400dde75fbe3726384a9719bc7a7c588f3890dd6a02dc865ab876740beba37",
+  "source_inventory_sha256": "d0e9c26eda35458e213e7459714e02185f1c34054a0aaf80e29fdad330ea42c6",
+  "a_plan_sha256": "2035a4d314e0a70c3db198f1a60314040e607f48d13ec38632307ad6f17594b4",
+  "b_plan_sha256": "684564505a74688f5eb8ecc2874b6758a45da92e7cc923cd6451d110f01c2dcc"
+}

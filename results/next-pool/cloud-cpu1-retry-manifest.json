@@ -1,0 +1,126 @@
+{
+  "status": "candidate-shard-only; static engineering retry",
+  "created_at": "2026-12-15T18:27:45+08:00",
+  "source_manifest_sha256": "bd846d6efe4b19303a0aaffa9a5bd99061186afc4942db0b7e16b176b91908ff",
+  "task_count": 2,
+  "repository_count": 2,
+  "tasks": [
+    {
+      "task_id": "sappelhoff__pyprep-156",
+      "repo": "sappelhoff/pyprep",
+      "base_commit": "06fb37bb5db7f8ab9f071475581e5e3a570a865f",
+      "archive_url": "https://codeload.github.com/sappelhoff/pyprep/tar.gz/06fb37bb5db7f8ab9f071475581e5e3a570a865f",
+      "source_row_sha256": "42b6d5bb3c5164589ab21589f9239b38aa97cc3cbc8fecaa05ea03e6b51a3475",
+      "issue_sha256": "6283cf706284cdf1e0b2485e20657a699e4126cd81f151fd503ac1d3a5f9e13f",
+      "reference_patch_sha256": "ed41177712e597e24aa8ea1f2faa5285f69881449f814de46adb69b2d646b7f8",
+      "test_patch_sha256": "50a1d49ee34149c3f95ff0cf4c7c4bea140a0c877369a93ca6064fa038c51d09",
+      "test_command": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/test_find_noisy_channels.py tests/test_reference.py",
+      "parsed_test_args": [
+        "--no-header",
+        "-rA",
+        "--tb=line",
+        "--color=no",
+        "-p",
+        "no:cacheprovider",
+        "-W",
+        "ignore::DeprecationWarning",
+        "tests/test_find_noisy_channels.py",
+        "tests/test_reference.py"
+      ],
+      "fail_to_pass": [
+        "tests/test_find_noisy_channels.py::test_bad_by_manual",
+        "tests/test_reference.py::test_basic_input"
+      ],
+      "pass_to_pass": [
+        "tests/test_find_noisy_channels.py::test_bad_by_nan",
+        "tests/test_find_noisy_channels.py::test_bad_by_flat",
+        "tests/test_find_noisy_channels.py::test_bad_by_deviation",
+        "tests/test_find_noisy_channels.py::test_bad_by_hf_noise",
+        "tests/test_find_noisy_channels.py::test_bad_by_dropout",
+        "tests/test_find_noisy_channels.py::test_bad_by_correlation",
+        "tests/test_find_noisy_channels.py::test_bad_by_SNR",
+        "tests/test_find_noisy_channels.py::test_find_bad_by_ransac",
+        "tests/test_find_noisy_channels.py::test_find_bad_by_ransac_err",
+        "tests/test_matprep_compare.py::test_compare_removeTrend",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_nan",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_flat",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_deviation",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_hf_noise",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_correlation",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_SNR",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_dropout",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_bad_by_ransac",
+        "tests/test_matprep_compare.py::TestCompareNoisyChannels::test_all_bads",
+        "tests/test_matprep_compare.py::TestCompareRobustReference::test_pre_interp_bads",
+        "tests/test_matprep_compare.py::TestCompareRobustReference::test_remaining_bads",
+        "tests/test_matprep_compare.py::TestCompareRobustReference::test_reference_signal",
+        "tests/test_matprep_compare.py::TestCompareRobustReference::test_full_signal",
+        "tests/test_prep_pipeline.py::test_prep_pipeline",
+        "tests/test_prep_pipeline.py::test_prep_pipeline_non_eeg",
+        "tests/test_prep_pipeline.py::test_prep_pipeline_filter_kwargs",
+        "tests/test_reference.py::test_clean_input",
+        "tests/test_reference.py::test_all_bad_input",
+        "tests/test_reference.py::test_remove_reference",
+        "tests/test_removeTrend.py::test_highpass",
+        "tests/test_removeTrend.py::test_detrend",
+        "tests/test_utils.py::test_mat_round",
+        "tests/test_utils.py::test_mat_quantile_iqr",
+        "tests/test_utils.py::test_get_random_subset",
+        "tests/test_utils.py::test_correlate_arrays",
+        "tests/test_utils.py::test_eeglab_create_highpass"
+      ],
+      "editable_patch_files": [
+        "CITATION.cff",
+        "docs/authors.rst",
+        "docs/changelog.rst",
+        "pyprep/find_noisy_channels.py",
+        "pyprep/reference.py"
+      ],
+      "cohort": "prior-hard-or-conflict",
+      "patch_chars": 4461,
+      "changed_lines": 19,
+      "issue_chars": 1508,
+      "source_filternorm": 0
+    },
+    {
+      "task_id": "pmeal__openpnm-378",
+      "repo": "pmeal/openpnm",
+      "base_commit": "80a915a201ffe7b98560e357dc6fd6ab7798d2b1",
+      "archive_url": "https://codeload.github.com/PMEAL/OpenPNM/tar.gz/80a915a201ffe7b98560e357dc6fd6ab7798d2b1",
+      "source_row_sha256": "faf7af863f4043adb5ed4ebf85874a25a152f323f769455d66088297e920e580",
+      "issue_sha256": "6875d34de83914f268df35b6ecff5c98054a2f8d5e9bd279f990ffce8d0ec0ca",
+      "reference_patch_sha256": "1797da7486cfce413d0b6873d843b47f5c6120bb9ceaed4583fcd80aeb7334bf",
+      "test_patch_sha256": "0d846b89e70b8924003fc3eedb5aad682026d3321b2a743f1f55d751e47e6f5b",
+      "test_command": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning test/integration/test_network_methods.py",
+      "parsed_test_args": [
+        "--no-header",
+        "-rA",
+        "--tb=line",
+        "--color=no",
+        "-p",
+        "no:cacheprovider",
+        "-W",
+        "ignore::DeprecationWarning",
+        "test/integration/test_network_methods.py"
+      ],
+      "fail_to_pass": [
+        "test/integration/test_network_methods.py::test_find_connected_pores",
+        "test/integration/test_network_methods.py::test_num_neighbors"
+      ],
+      "pass_to_pass": [
+        "test/integration/test_network_methods.py::test_find_neighbor_pores",
+        "test/integration/test_network_methods.py::test_find_neighbor_throats",
+        "test/integration/test_network_methods.py::test_find_interface_throats"
+      ],
+      "editable_patch_files": [
+        "OpenPNM/Base/__Core__.py",
+        "OpenPNM/Network/__GenericNetwork__.py"
+      ],
+      "cohort": "prior-hard-or-conflict",
+      "patch_chars": 4967,
+      "changed_lines": 37,
+      "issue_chars": 75,
+      "source_filternorm": 0
+    }
+  ]
+}

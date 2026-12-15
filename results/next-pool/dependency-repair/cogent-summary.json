@@ -1,0 +1,8 @@
+{
+  "group": "cogent",
+  "tasks": 1,
+  "eligible": 0,
+  "repos": 0,
+  "source_lock_sha256": "acf9f07dcccbffc9030842d5c060d03a310584dbc9ed17e20bbf7ced3d2b33d2",
+  "environment_lock_sha256": "12d55594979c27a52ccf679bd669e4b8ec0cbfa208f33bb15da014ad4d986873"
+}

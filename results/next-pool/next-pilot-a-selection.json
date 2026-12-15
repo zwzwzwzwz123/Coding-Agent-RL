@@ -1,0 +1,43 @@
+{
+  "run": "next-pilot-a",
+  "batch": "a",
+  "tasks": [
+    "neogeny__tatsu-276",
+    "dai-lab__copulas-93",
+    "amaranth-lang__amaranth-1146",
+    "pytest-dev__pyfakefs-991",
+    "delgan__loguru-1304",
+    "warner__python-ecdsa-191",
+    "slackapi__python-slack-sdk-1492",
+    "pyomo__pyomo-3017"
+  ],
+  "repos": [
+    "neogeny/tatsu",
+    "sdv-dev/copulas",
+    "amaranth-lang/amaranth",
+    "pytest-dev/pyfakefs",
+    "delgan/loguru",
+    "warner/python-ecdsa",
+    "slackapi/python-slack-sdk",
+    "pyomo/pyomo"
+  ],
+  "cohorts": {
+    "prior-easy": 5,
+    "retained": 3
+  },
+  "strict_qualification_sha256": {
+    "neogeny__tatsu-276": "bcc2492710f9698d9174d8c238f219bec3a70d393ce8f4765f892134dec16b14",
+    "dai-lab__copulas-93": "b2983547d9c953e73e6e63fd058321fe80201de38695e90524a9c687c5933170",
+    "amaranth-lang__amaranth-1146": "42566641e21bc9fd9bef79caee9828182b989723ca7a64cb02f9b1f9cb3fa49a",
+    "pytest-dev__pyfakefs-991": "bae07d15c8eb48d1e15e447e12b6a12cf8bb55b07933ca815af5a2c86f2551b1",
+    "delgan__loguru-1304": "210d7670898c9defcf546dc53764156e05d28437976661bf9eff02cfe24a1dc8",
+    "warner__python-ecdsa-191": "41387de209e9ee0d79d36868ad9b93cc656ac33701903be7c8cbee6b5140c7e3",
+    "slackapi__python-slack-sdk-1492": "38104109f82233a0686fa278ca650ad1e0362e31eed55c3ecd2d3ccae7bfde94",
+    "pyomo__pyomo-3017": "dd80b8bf4c323a7dfac6986bd788fbea9ec3e94fb870a0448c0232f2fc0ead28"
+  },
+  "config_sha256": "4fb5f41103baf2dbac4275e9f1713cc54ee55701a1d39c3945ed57776df5781d",
+  "split_sha256": "2dc4c13d3ada3dd55bf43e950639e4a4eecdfe5f1a121911901a9e0d47ebe084",
+  "selection_seed": 1150321,
+  "eval_k": 4,
+  "overlay": "data/next/a-pilot-overlay"
+}

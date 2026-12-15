@@ -1,0 +1,1218 @@
+{
+  "aligned-000-pallets__click-1615.json.gz": [
+    {
+      "state": "4669260b6a131d1468c5b2c1a60f2c60a66ba84b17c14ddfe94d90deb05d9504",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 13,
+      "missing": 0
+    },
+    {
+      "state": "4669260b6a131d1468c5b2c1a60f2c60a66ba84b17c14ddfe94d90deb05d9504",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 13,
+      "missing": 0
+    },
+    {
+      "state": "2fe4ba829fff4033c4abc8a6fa8daabbc82fa4daa5cc9dc7febdb65b8b7c1dd8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 13,
+      "missing": 0
+    },
+    {
+      "state": "4669260b6a131d1468c5b2c1a60f2c60a66ba84b17c14ddfe94d90deb05d9504",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 13,
+      "missing": 0
+    }
+  ],
+  "aligned-001-pallets__click-1930.json.gz": [
+    {
+      "state": "02d764e4e1df2c18cfbe28ed04371ccb4827b81c2e2efa54ed4f61aea26b4f6b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 33,
+      "missing": 0
+    },
+    {
+      "state": "06e68d1d6e17de94bca8a8f97b0fcbbd4f2b4609cf6751ff69a0b45b3cc427d8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 33,
+      "missing": 0
+    },
+    {
+      "state": "02d764e4e1df2c18cfbe28ed04371ccb4827b81c2e2efa54ed4f61aea26b4f6b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 33,
+      "missing": 0
+    },
+    {
+      "state": "23604ec57550fa7dd13bdb44aa0652807f62384c4926240df77c10b9afb75afb",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 33,
+      "missing": 0
+    }
+  ],
+  "aligned-002-pallets__click-1481.json.gz": [
+    {
+      "state": "7f81a1252ed674ffe12b15af64bb6864a8416c32b4fb3c908b3b83b6796c806e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 22,
+      "missing": 0
+    },
+    {
+      "state": "b51c320c5dded4c960caf3a63dd2317744d2f28f7c8802b6722b5e276230f626",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 22,
+      "missing": 0
+    },
+    {
+      "state": "a0b26cc6b5e8037872a148d084876a5894f6d71bfb4c0f5d9067a52d5d1671db",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 22,
+      "missing": 0
+    },
+    {
+      "state": "98063b2c8657dbf4365d4ea829d7d3f79acbd28729b64a7df00b02b2fd18c253",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 22,
+      "missing": 0
+    }
+  ],
+  "aligned-003-pallets__click-2217.json.gz": [
+    {
+      "state": "d91545e75d6327a765d49ba26b042f9ac653a97c07f190797ffdea2537d5d096",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 14,
+      "missing": 0
+    },
+    {
+      "state": "d91545e75d6327a765d49ba26b042f9ac653a97c07f190797ffdea2537d5d096",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 14,
+      "missing": 0
+    },
+    {
+      "state": "06de75ce77677cf3a98efb91cbbdac484ac29818c3eaa4c42482a39b7989f4fd",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 14,
+      "missing": 0
+    },
+    {
+      "state": "d91545e75d6327a765d49ba26b042f9ac653a97c07f190797ffdea2537d5d096",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 14,
+      "missing": 0
+    }
+  ],
+  "aligned-004-pallets__click-2417.json.gz": [
+    {
+      "state": "7af598c2bb39f71a858dcd33367f25710064b8e813621ce69af747885308588f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 3,
+      "missing": 0
+    },
+    {
+      "state": "d1bcbce157b85725ebf79d566d7b4dc5956b92516421047e8b5a86ef50ddae79",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 3,
+      "missing": 0
+    },
+    {
+      "state": "99f078c4e9dc9b87beeaa56d7ac3d3c025fd6acb3f4f5c12f7810ced351377ba",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 0,
+      "missing": 4
+    },
+    {
+      "state": "c7b93c391abf23647457a425548abb8b33bac9d0a4e5f6e1295c042ec2ce07e9",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 3,
+      "missing": 0
+    }
+  ],
+  "aligned-005-pallets__click-1755.json.gz": [
+    {
+      "state": "277815da939108c5b2b2c72e14a61703aa89ad3f84f7de134887519eb47ece1a",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 71,
+      "missing": 0
+    },
+    {
+      "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 71,
+      "missing": 0
+    },
+    {
+      "state": "4942ef546077770586cbb25a5c40210195e0ac0ffb996babd7a9e2f3d48deb13",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 71,
+      "missing": 0
+    },
+    {
+      "state": "c0216ec5de869ee228a069476ee6d0399bb9a2cdf291259ec42e9e4d882dc3aa",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 71,
+      "missing": 0
+    }
+  ],
+  "aligned-006-pallets__click-2369.json.gz": [
+    {
+      "state": "bb6435900e05a494187d8176f82660df5c98cf8076524870f65c16b2c6d3b16c",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 39,
+      "missing": 0
+    },
+    {
+      "state": "09b778c82b5da4569c58807708d2856836529b1ff3db9c4cf5fd88b94a8584f6",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 39,
+      "missing": 0
+    },
+    {
+      "state": "9225295402cf2b40df9d63189cd485d48ab117791ebc53934d134e964869d3d1",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 32,
+      "missing": 0
+    },
+    {
+      "state": "7db3ac8cf9518ff55abd36ff850d15692b1abf3557e852a74a11e3ef61ab5bde",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 32,
+      "missing": 0
+    }
+  ],
+  "aligned-007-pallets__jinja-1449.json.gz": [
+    {
+      "state": "7c7318971a645d323fca88155b9c495082a6aec5b1fcb1b93cf2858981bd54f5",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 51,
+      "missing": 0
+    },
+    {
+      "state": "109214ddb1d1bb3ed99a894ac448e967d23b94640495c67987b1c4bbde5a6d7d",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 52,
+      "missing": 0
+    },
+    {
+      "state": "bcb4aba9a1f035497154230abd2e18e0793155629602518e7a75249420ad3cec",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 52,
+      "missing": 0
+    },
+    {
+      "state": "795d00adea5a345783552351c7aae1c2796a72bcbacdd07c7cef605d1322a7be",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 52,
+      "missing": 0
+    }
+  ],
+  "aligned-008-pallets__jinja-1702.json.gz": [
+    {
+      "state": "68103a8834590340ae1aaf270924c7365bad30205077ca654817443e88a49f75",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 21,
+      "missing": 0
+    },
+    {
+      "state": "68103a8834590340ae1aaf270924c7365bad30205077ca654817443e88a49f75",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 21,
+      "missing": 0
+    },
+    {
+      "state": "68103a8834590340ae1aaf270924c7365bad30205077ca654817443e88a49f75",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 21,
+      "missing": 0
+    },
+    {
+      "state": "c15dc8c75094bb9ee74cf44120915f0d045f32213494ecdc8cd1eb9ecb22e120",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 8,
+      "missing": 0
+    }
+  ],
+  "aligned-009-pallets__jinja-1782.json.gz": [
+    {
+      "state": "a95e767b8f3bcf1414a8a38305c6f24a8c65bca6b528f2103367c09a3b4b6319",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 48,
+      "missing": 0
+    },
+    {
+      "state": "6ad885c52e8a0b8875594ba592853e31c5f6f2a4a2e1856138ff4443776efe15",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 48,
+      "missing": 0
+    },
+    {
+      "state": "394460552c20e3f08233574724786fe851d8a4909034627b4fb8b18fc191a00f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 48,
+      "missing": 0
+    },
+    {
+      "state": "13ea22b00f2455afa525199d5ce9a0bb13d2723c61cf43cfbce15cb3231570d1",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 48,
+      "missing": 0
+    }
+  ],
+  "aligned-010-astanin__python-tabulate-362.json.gz": [
+    {
+      "state": "27557824441caaa2d7045bd10afaa5e884ebe8b5bcbba5668f772d5cc49bdbd9",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    },
+    {
+      "state": "d98525a218695042d6c8be28db43c29cfacc771a44d28f34097bbb5269502a53",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    },
+    {
+      "state": "4455cd1868888fc649a4fd9f8bdb5f00b31c8645a9a8dc241fe2c431d61f3303",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    },
+    {
+      "state": "204eb8874ba8f3167493c4d751da12cc1aaa27760119d0c711068e275f296e22",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    }
+  ],
+  "aligned-011-jsonpickle__jsonpickle-469.json.gz": [
+    {
+      "state": "75f2ec16d925f7b57fbae69a499e352c37501f8518c0429a2cdd8d55236678e7",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 16,
+      "missing": 0
+    },
+    {
+      "state": "00ca7b9b2e765e18f765bca6df8edf34d381c857929c879d379cb3bb62c0d6f0",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 16,
+      "missing": 0
+    },
+    {
+      "state": "0e995b542d421c5ddf0f1028a3f0fe59cafcc8f9d58d451c4c6d8a65a171d2ea",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 16,
+      "missing": 0
+    },
+    {
+      "state": "a262332ea8242732ea0c6569201779d7cecf2480e12cfec40cf3cf656e90f293",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 16,
+      "missing": 0
+    }
+  ],
+  "aligned-012-codezonediitj__pydatastructs-211.json.gz": [
+    {
+      "state": "8d70223849ba66a7a282dae2d9e849a5259929ff926d6c92188cb140386bfd93",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "4f30ded97958773296b77d9c0007d22d3c546652422af1db0378ccebe1ad3832",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "afbb9498a2f8a90954587a0043dfe3f91bf842b7d9c6fc190c69651fbd1720c5",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "f335f879d62ddda12584113164ad83dd89d68325c30d306cf8f5af568bfbba41",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    }
+  ],
+  "aligned-013-iterative__shtab-182.json.gz": [
+    {
+      "state": "889aa75a06bf8c69fa7fd1ae83b2eba0b37422848b0d83f1b5ac3b43d4f3908a",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 40,
+      "missing": 0
+    },
+    {
+      "state": "4177dc1d561f9da8ef7545fcc9e3d15d1a84318e5f5da27840ed647c87733bbe",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 50,
+      "missing": 0
+    },
+    {
+      "state": "4177dc1d561f9da8ef7545fcc9e3d15d1a84318e5f5da27840ed647c87733bbe",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 50,
+      "missing": 0
+    },
+    {
+      "state": "11895acfed3d41918cca284094f4cec146d7f689d4158f23068bd9c980ae1edd",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 47,
+      "missing": 0
+    }
+  ],
+  "aligned-014-keon__algorithms-402.json.gz": [
+    {
+      "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 9,
+      "missing": 0
+    },
+    {
+      "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 9,
+      "missing": 0
+    },
+    {
+      "state": "3c35bbe5fecc8723e15e2dcce795ead759056a80689e62e76f8693fdaf9ca7b9",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 9,
+      "missing": 0
+    },
+    {
+      "state": "061d75073fcdcec61ad2c716d0dad6f5dad161be2e2c1216bf865f1b891a3999",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 9,
+      "missing": 0
+    }
+  ],
+  "aligned-015-pylons__waitress-249.json.gz": [
+    {
+      "state": "9a64196cd3b022cb35a27a4756a1295a17acbde34b053f86f9dfc75cc5168a57",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 2,
+      "stable": 121,
+      "missing": 0
+    },
+    {
+      "state": "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 2,
+      "stable": 121,
+      "missing": 0
+    },
+    {
+      "state": "92fcd7ed8280bff911e049fadf7a56195dec9295b1336cbf7aab492c2436a58c",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 121,
+      "missing": 0
+    },
+    {
+      "state": "a37b286ab91d2cd5b72135fee13323ac5fa2b9c077cebe688fde094d72078feb",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 2,
+      "stable": 121,
+      "missing": 0
+    }
+  ],
+  "aligned-016-pallets__jinja-1852.json.gz": [
+    {
+      "state": "81bcd7ada77719bbf267dae6c07f9e3ed2ea3120a05e463d2752caa22777582b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "81bcd7ada77719bbf267dae6c07f9e3ed2ea3120a05e463d2752caa22777582b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "39afacb6e5858153aac37b0c1ab6d63ce2c62c35faca3b9474e7d398cbea4ee1",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "ea62e63574761c4ba120970f973e0db23c097b9cb9e6394aa8e096ed7ef8bdd4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    }
+  ],
+  "aligned-017-pallets__jinja-1665.json.gz": [
+    {
+      "state": "3bbdca8b3459a526f4d33405919b1a3f8b0b5f4de3c105273357414a19e46062",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 53,
+      "missing": 0
+    },
+    {
+      "state": "363a4ce012d17f208b791dcfb6aa8430af25c218583438171ace05faf54a6417",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 52,
+      "missing": 0
+    },
+    {
+      "state": "2a8422c7f82b14dab3f33c73098d0c85f75eb17a4a8b5d1fe707d8dd44cfe4a3",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 53,
+      "missing": 0
+    },
+    {
+      "state": "3bbdca8b3459a526f4d33405919b1a3f8b0b5f4de3c105273357414a19e46062",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 53,
+      "missing": 0
+    }
+  ],
+  "aligned-018-pallets__click-1617.json.gz": [
+    {
+      "state": "54109230931144e1d364ecd91838f19d99062dc82866680ddcd0a42142eab0bb",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 45,
+      "missing": 0
+    },
+    {
+      "state": "ec4e7ded72280f46468b55487c2f09002118331ee90fa872e62e4bdfe3a90f2c",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 44,
+      "missing": 0
+    },
+    {
+      "state": "3f7581006cdb7d06f8ad76045b23f3a72c714020feb199c489ca34df6119c52a",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 44,
+      "missing": 0
+    },
+    {
+      "state": "ccf43944458c147e5cdaef9b90d57b1e1ca3e67a31b3b493ca1f3bf621cd4183",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 45,
+      "missing": 0
+    }
+  ],
+  "aligned-019-pallets__click-1915.json.gz": [
+    {
+      "state": "c5c6675acedd87d57347c4576a12f555197042fbe28b7a3c491750ff953fcfda",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 15,
+      "missing": 0
+    },
+    {
+      "state": "0d07617824112bbeb7befc5670c7b991ba7a92b00dfab453f60070c3fe4d78f3",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 15,
+      "missing": 0
+    },
+    {
+      "state": "23f0ac32c39bc5b8383b5ce7291ac1b0de43865d556ce8e144eca7f0d272febc",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 6,
+      "missing": 0
+    },
+    {
+      "state": "0a69c6fa3fc272d3523d3cf5b9a6a3d9f730ea5432cc9480bfaada6cc58f00e5",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 15,
+      "missing": 0
+    }
+  ],
+  "aligned-020-pallets__click-2696.json.gz": [
+    {
+      "state": "35d255facb3f963bfbd0c36b91049607eee261319effc47e0ed1ec8e04796fc7",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 115,
+      "missing": 0
+    },
+    {
+      "state": "b1b107b04a2a6a577fcadd971b1cc682f3648897d1dbacfdd45383f8acc3d4ed",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 113,
+      "missing": 0
+    },
+    {
+      "state": "3f6486147fc81d2b40a002691ea751e82056741ad047cdc22d056e809e49f829",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 115,
+      "missing": 0
+    },
+    {
+      "state": "22dda454ad726007f62d07b5d63a92407d2f57654dcd4ff696847e5feb60199e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 71,
+      "missing": 0
+    }
+  ],
+  "aligned-021-pallets__click-2788.json.gz": [
+    {
+      "state": "e6f8b6c8d1ad86aab8c2227ff55b57c6475ae10075269dff75c9171f72702f28",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 8,
+      "missing": 0
+    },
+    {
+      "state": "00bc329d11d59a66040c067a9508fe5c761aeb440e3f89da9edb5b066bcb81dd",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 36,
+      "missing": 0
+    },
+    {
+      "state": "206976f9519a2182cb59632ad0aff3d7235e0dda11e3afe52280dbae259a2e8f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 36,
+      "missing": 0
+    },
+    {
+      "state": "00bc329d11d59a66040c067a9508fe5c761aeb440e3f89da9edb5b066bcb81dd",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 36,
+      "missing": 0
+    }
+  ],
+  "aligned-022-textualize__rich-3067.json.gz": [
+    {
+      "state": "bf9b10b7c1517d586e467915d4cb1f90f699970e038d2bdbe0c7e234dec2712b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 62,
+      "missing": 0
+    },
+    {
+      "state": "a4acb4b71ebbaeb6100f64e473196a4b7769bb8a08533c7d3bae4a3737473b29",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 62,
+      "missing": 0
+    },
+    {
+      "state": "f9f582390edc4a623e4079e6248b8e34be5e4d4992c1a14a7fffc9d8e848c442",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 62,
+      "missing": 0
+    },
+    {
+      "state": "46b15bbf661add1c34f38e6f530eb1f7c6d80ca786193e19dd8d8b1d870919ed",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 62,
+      "missing": 0
+    }
+  ],
+  "aligned-023-theacodes__nox-363.json.gz": [
+    {
+      "state": "8db04b536700a81c8eef3a05737a8928371873aeaf4c5c859f641fc5aa53370e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 74,
+      "missing": 0
+    },
+    {
+      "state": "e4aaf9a11cb399f6829d70994fb54cdf06956c3b516dbc61878074c5c5535c68",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 74,
+      "missing": 0
+    },
+    {
+      "state": "4a1ba4e92c5bd360d4f4bf013d7c54e6c894e3a4614ab2e918a2ca660eda7d73",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 67,
+      "missing": 0
+    },
+    {
+      "state": "607c72d048989c5971539796d3b20e434840d5bcece362ea89f0f8942617067d",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 3,
+      "stable": 74,
+      "missing": 0
+    }
+  ],
+  "aligned-024-stac-utils__pystac-1003.json.gz": [
+    {
+      "state": "5e7c79f79f7dda10e75e8e3aef870581358eb0db7bf96195802d25e14eb6ed5b",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 6,
+      "missing": 0
+    },
+    {
+      "state": "7567d3a73fd657d49ce955004f71d9ff6823baae32ba2deb604b27c1b6a0a004",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 6,
+      "missing": 0
+    },
+    {
+      "state": "3df6d7b19cbafb00ed6fe144d344aa86585536e5258610430354a3a14c9bb2cd",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 6,
+      "missing": 0
+    },
+    {
+      "state": "662282d9ba2cb97971705c98406f753c5a076754698087604980f5b82572799c",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 6,
+      "missing": 0
+    }
+  ],
+  "aligned-025-textualize__rich-2031.json.gz": [
+    {
+      "state": "9832ca2e6e2ee6c6e908fbc82eeb23770ca8a627000122653a5225fbcb2b4398",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 39,
+      "missing": 0
+    },
+    {
+      "state": "1a94bf73ea9c849053f86cd5cb2a11122ce5488cd33874efe1d4e5f4ccab16a4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 39,
+      "missing": 0
+    },
+    {
+      "state": "684abde436aab57569d6ea1d0632851a4dcfbb7922a4e37c4d438b81a821f76b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 39,
+      "missing": 0
+    },
+    {
+      "state": "3386e563b311da1ee0ff79b0cb812f0e3b4e8458aca621fb22d8337060eddbb7",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 39,
+      "missing": 0
+    }
+  ],
+  "aligned-026-pytest-dev__pluggy-251.json.gz": [
+    {
+      "state": "6c9922bcb9b8a374acbe3b714559785316880590f754fe24698b8b6b94c68016",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 17,
+      "missing": 0
+    },
+    {
+      "state": "cde8fbf817cebae1f6ee15b6fee9750597cc212d3bd12a3d57512d8eb55a2362",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 0,
+      "missing": 19
+    },
+    {
+      "state": "97faf323811dbd6e7838873b39354cd71990b77f2cdc88c94656dfadfa2d2c60",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 17,
+      "missing": 0
+    },
+    {
+      "state": "942497fc3d5eeb653c68cf70d968403374a4a95ad9dad0dd8dda6842184c0a3f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 17,
+      "missing": 0
+    }
+  ],
+  "aligned-027-joke2k__faker-2203.json.gz": [
+    {
+      "state": "3a90aeb710cadad90a0b2d66edf63da44e60ca41dcdf8368e778ea839b2b72be",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 3,
+      "missing": 0
+    },
+    {
+      "state": "fe4bc38b17e07cb2d7e41599b456a52c7f280464ee3f0d5ba508abdc73d9b0cd",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "9204a634c801a51d7c8cde518b676bc44cd6a42ae50b989113f75cce906578bf",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 2,
+      "missing": 0
+    },
+    {
+      "state": "374b1b38b2097d9f40bab2b49cd7de722757a42c8e60f89c0e84c3b2e48d6f1c",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    }
+  ],
+  "aligned-028-matthewwithanm__python-markdownify-230.json.gz": [
+    {
+      "state": "d1af4c5500c1d7704388b4a23d4c5f897df46f9dce49e4da4f61b5a41ac8fea0",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 46,
+      "missing": 0
+    },
+    {
+      "state": "9b73155592ee003e118c2d46f34b47af9ebb6bb10751453808bc677823c55fb5",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 49,
+      "missing": 0
+    },
+    {
+      "state": "a801b4b1d106cda25546339ac8d305a8a6a03044e7210327675651c4cd9745f8",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 49,
+      "missing": 0
+    },
+    {
+      "state": "84beda877510cc982ae3521d6bffd39d22f2ff178277993f11aa99c2537221e4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 47,
+      "missing": 0
+    }
+  ],
+  "aligned-029-stac-utils__pystac-1018.json.gz": [
+    {
+      "state": "43eb2a71e786b86d10d0f8a1327e4eaf349884aeece26d37c67a4098c7e7d394",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 30,
+      "missing": 0
+    },
+    {
+      "state": "c6640da6557f7e3615c5f529e5b8b1c5240b062cc79805611be73d904b3dfedf",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 0,
+      "missing": 31
+    },
+    {
+      "state": "a2194b945df3eeda9a9b9b7fe27ec040a1d0f909670418d8bfe22ec92a0eefa4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 30,
+      "missing": 0
+    },
+    {
+      "state": "6462a51953b35e2fdc0f5b669be3953b0a8f6bfaa03fff64392423b51a60a98f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 30,
+      "missing": 0
+    }
+  ],
+  "aligned-030-pyfilesystem__pyfilesystem2-473.json.gz": [
+    {
+      "state": "1c38bd9a32200b0ddd343ef3454a0969ca4208ced93684b46356355cf1d632b1",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "5f498640da3bcd012b1db9ba176b53228793b9d727080029d99a309e115f35b9",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "e14d943b9e7deb0fdc41d3f63e0904f9342f9e76a04a5a0c36adfbc483d79415",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "b815c1c5bb64cfa0bb90603ea8e33434a7ce89a26ece32bdc5d74d9ea4841432",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    }
+  ],
+  "aligned-031-pyfilesystem__pyfilesystem2-396.json.gz": [
+    {
+      "state": "7f5da0c534277c6e77e31ab38c96123f4808ed0e5025f1ba6c4f7b9cfe3f19c5",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 4,
+      "missing": 0
+    },
+    {
+      "state": "4e38586395dc7551b5812ad015dae78aa93396059e087cf6a10aec214bf4028e",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 4,
+      "missing": 0
+    },
+    {
+      "state": "e56413ee0ce8b1ba75f6c249b511f45d9785266271d450e77fa90f45527228ba",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 4,
+      "missing": 0
+    },
+    {
+      "state": "e13478bcd34283ebe96302686ec070899254635af096401e275b519d24d4ef81",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 4,
+      "missing": 0
+    }
+  ]
+}

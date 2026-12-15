@@ -1,0 +1,9 @@
+{
+  "status": "static-stage-error; not a task or environment qualification result",
+  "task_id": "sappelhoff__pyprep-156",
+  "repo": "sappelhoff/pyprep",
+  "base_commit": "06fb37bb5db7f8ab9f071475581e5e3a570a865f",
+  "error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(28761 bytes read, 53159 more expected)', IncompleteRead(28761 bytes read, 53159 more expected))",
+  "partial_download_bytes": 16613376,
+  "wall_seconds": 1970.9788
+}

@@ -1,0 +1,118 @@
+{
+  "attempt": 2,
+  "started": "2026-12-15T09:18:16.086504+00:00",
+  "finished": "2026-12-15T09:19:41.189313+00:00",
+  "design": {
+    "group": "train-00-000-kayak__pypika-96",
+    "seed": 314159,
+    "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "turns": 66,
+    "tokens": 1868,
+    "affected_turns": 37,
+    "affected_tokens": 839,
+    "lag5_turns": 18,
+    "lag5_tokens": 351,
+    "input_sha256": "9aa1fa2406e53c9c37e36d60b85d5d455c87c9085eb80244f6e55dfc53d717ba",
+    "worker_sha256": "d0955405ed703555a20b77b4b9f3e1049589d24912270b9760aee1e1e377452a",
+    "probe_sha256": "45af234ff481f11c07d7d578a0baaa50837626604865cf56733371c6fa4f8b58",
+    "min_excluded_distance": 5
+  },
+  "result": {
+    "metrics": {
+      "full": {
+        "norm": 0.16768772196874912,
+        "loss": -0.08474241276879893
+      },
+      "noback": {
+        "norm": 0.16644997904071532,
+        "loss": -0.07268201625193978,
+        "distance": 0.007308201819997061,
+        "relative_to_full": 0.04358221182919429,
+        "cosine": 0.9990706771881791
+      },
+      "near_only": {
+        "norm": 0.16633461021000243,
+        "loss": -0.08101792327214104,
+        "distance": 0.005988827599568893,
+        "relative_to_full": 0.035714168749248036,
+        "cosine": 0.9993898821733938
+      },
+      "duplicate": {
+        "norm": 0.16759410207120082,
+        "loss": -0.08474241276879893,
+        "distance": 0.002310026719595514,
+        "relative_to_full": 0.013775765407714339,
+        "cosine": 0.9999052170754185
+      }
+    },
+    "updated": false,
+    "status": {
+      "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+      "step": 0,
+      "base": "models/Qwen3.5-4B",
+      "trainable": 4915200,
+      "gpu": "NVIDIA RTX 6000D",
+      "torch": "2.8.0+cu128",
+      "peak_gib": 34.282
+    },
+    "seconds": 80.64057546015829,
+    "worker_sha256": "d0955405ed703555a20b77b4b9f3e1049589d24912270b9760aee1e1e377452a",
+    "input_sha256": "9aa1fa2406e53c9c37e36d60b85d5d455c87c9085eb80244f6e55dfc53d717ba"
+  },
+  "audit": {
+    "residuals": {
+      "full": {
+        "loss": 0.0,
+        "grad_norm": -0.00013249325647060606,
+        "relative_grad_norm": 0.0007894952124378828
+      },
+      "noback": {
+        "loss": 0.0,
+        "grad_norm": -0.00019739558925904732,
+        "relative_grad_norm": 0.0011845106452912722
+      }
+    },
+    "strict_original_tolerance_pass": {
+      "full": false,
+      "noback": false
+    },
+    "optimizer_updated": false,
+    "status": {
+      "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+      "step": 0,
+      "base": "models/Qwen3.5-4B",
+      "trainable": 4915200,
+      "gpu": "NVIDIA RTX 6000D",
+      "torch": "2.8.0+cu128",
+      "peak_gib": 34.282
+    },
+    "metrics": {
+      "full": {
+        "norm": 0.16768772196874912,
+        "loss": -0.08474241276879893
+      },
+      "noback": {
+        "norm": 0.16644997904071532,
+        "loss": -0.07268201625193978,
+        "distance": 0.007308201819997061,
+        "relative_to_full": 0.04358221182919429,
+        "cosine": 0.9990706771881791
+      },
+      "near_only": {
+        "norm": 0.16633461021000243,
+        "loss": -0.08101792327214104,
+        "distance": 0.005988827599568893,
+        "relative_to_full": 0.035714168749248036,
+        "cosine": 0.9993898821733938
+      },
+      "duplicate": {
+        "norm": 0.16759410207120082,
+        "loss": -0.08474241276879893,
+        "distance": 0.002310026719595514,
+        "relative_to_full": 0.013775765407714339,
+        "cosine": 0.9999052170754185
+      }
+    }
+  },
+  "original_gradient_json_sha256": "e254f5c5ed9c9c8c290afd100bd89fc6fd8773a9fceadeaff9c78b36e167b535"
+}

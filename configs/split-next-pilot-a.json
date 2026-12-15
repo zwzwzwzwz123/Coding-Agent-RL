@@ -1,0 +1,13 @@
+{
+  "train": [],
+  "eval": [
+    "neogeny__tatsu-276",
+    "dai-lab__copulas-93",
+    "amaranth-lang__amaranth-1146",
+    "pytest-dev__pyfakefs-991",
+    "delgan__loguru-1304",
+    "warner__python-ecdsa-191",
+    "slackapi__python-slack-sdk-1492",
+    "pyomo__pyomo-3017"
+  ]
+}

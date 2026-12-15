@@ -1,0 +1,8 @@
+{
+  "turns": 1569,
+  "max_prompt": 9222,
+  "max_reply": 718,
+  "groups": 32,
+  "prompt_tokens": 4540075,
+  "generated_tokens": 71748
+}

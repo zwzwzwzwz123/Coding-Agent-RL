@@ -1,0 +1,19 @@
+{
+  "batch": "a",
+  "screened": 73,
+  "strict_qualified": 14,
+  "classifications": {
+    "tri-state-contract-failure": 14,
+    "missing-dependency": 32,
+    "strict-qualified": 14,
+    "collection-or-import-failure": 7,
+    "unresolved-test-execution-failure": 4,
+    "sandbox-or-permission-failure": 2
+  },
+  "exclusions": {
+    "base-p2p": 8,
+    "gold-return-code": 5,
+    "base-execution": 45,
+    "base-missing": 1
+  }
+}

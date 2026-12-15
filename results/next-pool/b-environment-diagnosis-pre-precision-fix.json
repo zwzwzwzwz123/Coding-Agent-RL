@@ -1,0 +1,20 @@
+{
+  "batch": "b",
+  "screened": 56,
+  "strict_qualified": 1,
+  "classifications": {
+    "missing-dependency": 43,
+    "archive-acquisition-failure": 3,
+    "collection-or-import-failure": 6,
+    "tri-state-contract-failure": 2,
+    "strict-qualified": 1,
+    "unresolved-test-execution-failure": 1
+  },
+  "exclusions": {
+    "base-execution": 50,
+    "ChunkedEncodingError": 2,
+    "HTTPError": 1,
+    "base-missing": 1,
+    "base-p2p": 1
+  }
+}

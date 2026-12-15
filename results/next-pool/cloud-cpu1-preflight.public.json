@@ -1,0 +1,34 @@
+{
+  "time": "2026-12-15T17:55:00+08:00",
+  "ssh": {
+    "windows_openssh": "verified",
+    "wsl_linux_openssh": "failed because NTFS-mounted key appears mode 0777 to Linux OpenSSH",
+    "key_modified": false,
+    "effective_worker": "Windows OpenSSH invoked from WSL, authenticated successfully"
+  },
+  "runtime": {
+    "project_python": "3.12.3",
+    "system_python3": false,
+    "venv_packages": {
+      "requests": true,
+      "pyarrow": false,
+      "pytest": false
+    },
+    "system_bwrap": false,
+    "docker": false,
+    "podman": false
+  },
+  "isolation": {
+    "unshare_user_network": "Operation not permitted",
+    "unshare_network": "Operation not permitted",
+    "unshare_mount": "Operation not permitted",
+    "chroot": "available, but does not provide the required network namespace and is not used for task execution"
+  },
+  "strict_test_qualification": "blocked; no repository code or task tests executed remotely",
+  "allowed_incremental_work": "pinned archive integrity checks and dependency/test declaration extraction only",
+  "gpu_before_frozen_eval": "0% utilization, 0 MiB",
+  "frozen_eval_now": "active on same host, scale-short full λ=0.2 arm",
+  "decision": "Do not install unpinned/global packages or execute candidate tests without equivalent isolation.",
+  "redacted_field": "remote",
+  "original_sha256": "621a69ed0487289caeddf9510fc2330c4aa6bae6dd0cc61074f3d63f1db84542"
+}

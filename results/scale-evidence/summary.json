@@ -1,0 +1,32 @@
+{
+  "attempts": 1936,
+  "turns": 22272,
+  "generated": 1205769,
+  "probes": 1175,
+  "updates": 49,
+  "optimizer_steps": 98,
+  "trained_tokens": 190369,
+  "masked_tokens": 8512840,
+  "sample_env_s": 37513.862,
+  "update_s": 3967.196,
+  "env_errors": 0,
+  "missing_attempts": 77,
+  "train_attempts": 1008,
+  "eval_attempts": 928,
+  "train_environment_errors": 0,
+  "interrupted_launches": 6,
+  "run_elapsed_s": 69000,
+  "completed_launch_seconds": 38587,
+  "runs": [
+    "dev-original",
+    "dev-focused",
+    "dev-guided",
+    "scale-full",
+    "scale-zero",
+    "scale-short",
+    "scale-aligned",
+    "scale-reserve",
+    "scale-full-dev1",
+    "scale-zero-dev1"
+  ]
+}

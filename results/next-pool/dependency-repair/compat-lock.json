@@ -1,0 +1,55 @@
+{
+  "group": "compat",
+  "tasks": {
+    "qiskit-community__ecosystem-159": {
+      "repo": "qiskit-community/ecosystem",
+      "original_reason": "base-execution",
+      "original_first_sha256": "2c78f9e1bc9970834859051585eca4af0384bf0e1a5645f6df87e02e752f02f4",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "relevant_files": [
+        "ecosystem/daos/jsondao.py"
+      ]
+    },
+    "rigetticomputing__pyquil-383": {
+      "repo": "rigetticomputing/pyquil",
+      "original_reason": "base-execution",
+      "original_first_sha256": "31603dffccea0829a4ec9052118aba5e91defec6fba70a970ef58406d0a0f108",
+      "archive_sha256": "511703332f93f3278ca19923f9315e3ed6f13920a76bd2672e101ca0eb196b44",
+      "relevant_files": [
+        "pyquil/quil.py"
+      ]
+    }
+  },
+  "packages": [
+    {
+      "spec": "tinydb==4.5.1",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "tinydb==4.5.1",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "antlr4-python3-runtime==4.7",
+      "task": "rigetticomputing__pyquil-383",
+      "file": "requirements.txt",
+      "line": "antlr4-python3-runtime==4.7; python_version >= '3'",
+      "archive_path": "pyquil-d128b084eae58c481036dd423938afb819b7bc4c/requirements.txt",
+      "archive_sha256": "511703332f93f3278ca19923f9315e3ed6f13920a76bd2672e101ca0eb196b44",
+      "file_sha256": "1e6563e1e678ad2d5c0f421e8738d90100d5dccd6796ec530aeae1191054ee3d"
+    },
+    {
+      "spec": "chardet==3.0.4",
+      "task": "rigetticomputing__pyquil-383",
+      "file": "requirements.txt",
+      "line": "chardet==3.0.4",
+      "archive_path": "pyquil-d128b084eae58c481036dd423938afb819b7bc4c/requirements.txt",
+      "archive_sha256": "511703332f93f3278ca19923f9315e3ed6f13920a76bd2672e101ca0eb196b44",
+      "file_sha256": "1e6563e1e678ad2d5c0f421e8738d90100d5dccd6796ec530aeae1191054ee3d"
+    }
+  ],
+  "base_dependencies_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "base_environment": "/home/zouwei/.local/share/swe-mile-next",
+  "repair_environment": "/home/zouwei/.local/share/swe-mile-next-repair-compat"
+}

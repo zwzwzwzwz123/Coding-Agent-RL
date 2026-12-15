@@ -1,0 +1,92 @@
+{
+  "status": "static archive/dependency-declaration stage only; no CPU test qualification performed",
+  "manifest_sha256": "bd846d6efe4b19303a0aaffa9a5bd99061186afc4942db0b7e16b176b91908ff",
+  "tasks": 8,
+  "archives_verified": 6,
+  "static_errors": 2,
+  "wall_seconds": 1632.0941,
+  "process_cpu_seconds": 2.1104,
+  "tasks_per_hour": 17.646,
+  "tasks_detail": [
+    {
+      "task_id": "mne-tools__mne-bids-1362",
+      "repo": "mne-tools/mne-bids",
+      "status": "archive-and-metadata-verified; no repository code or tests executed",
+      "archive_bytes": 1248706,
+      "archive_sha256": "15ca2b50d1b766ddb7bb5021df2472e3fb992810a019f124b3dc51880d266252",
+      "wall_seconds": 37.2653,
+      "process_cpu_seconds": 0.0944,
+      "error": null
+    },
+    {
+      "task_id": "jlowin__fastmcp-129",
+      "repo": "jlowin/fastmcp",
+      "status": "archive-and-metadata-verified; no repository code or tests executed",
+      "archive_bytes": 846572,
+      "archive_sha256": "98f8dca14ca6ef486e4200248c9bb6c3fce759197faa474f182b91df115ba5f3",
+      "wall_seconds": 41.4138,
+      "process_cpu_seconds": 0.1238,
+      "error": null
+    },
+    {
+      "task_id": "github__issue-metrics-313",
+      "repo": "github/issue-metrics",
+      "status": "archive-and-metadata-verified; no repository code or tests executed",
+      "archive_bytes": 159981,
+      "archive_sha256": "2a7848f2739d33781fe517a8f47438077a3bc3fc381a13a86947235e49e48a52",
+      "wall_seconds": 5.4324,
+      "process_cpu_seconds": 0.0649,
+      "error": null
+    },
+    {
+      "task_id": "pydap__pydap-481",
+      "repo": "pydap/pydap",
+      "status": "archive-and-metadata-verified; no repository code or tests executed",
+      "archive_bytes": 13056909,
+      "archive_sha256": "e623e79bdae7c7ef7be791f900d64b2fbeb0a78feada089df98040c6e08e64bb",
+      "wall_seconds": 490.0888,
+      "process_cpu_seconds": 0.7103,
+      "error": null
+    },
+    {
+      "task_id": "sappelhoff__pyprep-156",
+      "repo": "sappelhoff/pyprep",
+      "status": "static-stage-error; not a task or environment qualification result",
+      "archive_bytes": null,
+      "archive_sha256": null,
+      "wall_seconds": 1003.7463,
+      "process_cpu_seconds": 0.8266,
+      "error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(54791 bytes read, 27129 more expected)', IncompleteRead(54791 bytes read, 27129 more expected))"
+    },
+    {
+      "task_id": "pmeal__openpnm-378",
+      "repo": "pmeal/openpnm",
+      "status": "static-stage-error; not a task or environment qualification result",
+      "archive_bytes": null,
+      "archive_sha256": null,
+      "wall_seconds": 35.6447,
+      "process_cpu_seconds": 0.1171,
+      "error": "ValueError: unexpected archive root: ('OpenPNM-80a915a201ffe7b98560e357dc6fd6ab7798d2b1',)"
+    },
+    {
+      "task_id": "pypa__build-218",
+      "repo": "pypa/build",
+      "status": "archive-and-metadata-verified; no repository code or tests executed",
+      "archive_bytes": 22652,
+      "archive_sha256": "6627d2749464737aaba3cd50a1f49c11757d8e0034f54ca1c34b17b42f5abee9",
+      "wall_seconds": 1.2705,
+      "process_cpu_seconds": 0.0475,
+      "error": null
+    },
+    {
+      "task_id": "igorbenav__fastcrud-190",
+      "repo": "igorbenav/fastcrud",
+      "status": "archive-and-metadata-verified; no repository code or tests executed",
+      "archive_bytes": 420311,
+      "archive_sha256": "316a9aaa869e0b0484a7c6abb91ab0d865e70d5c9f6b9cdffe035ff064920976",
+      "wall_seconds": 17.2064,
+      "process_cpu_seconds": 0.1072,
+      "error": null
+    }
+  ]
+}

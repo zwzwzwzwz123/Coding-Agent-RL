@@ -1,0 +1,119 @@
+{
+  "metrics": {
+    "base": {
+      "tasks": 10,
+      "attempts": 80,
+      "k": 8,
+      "solved_attempts": 11,
+      "avg_rate": 0.1375,
+      "solved_any": 4,
+      "any_rate": 0.4
+    },
+    "full": {
+      "tasks": 10,
+      "attempts": 80,
+      "k": 8,
+      "solved_attempts": 12,
+      "avg_rate": 0.15,
+      "solved_any": 4,
+      "any_rate": 0.4
+    },
+    "noback": {
+      "tasks": 10,
+      "attempts": 80,
+      "k": 8,
+      "solved_attempts": 12,
+      "avg_rate": 0.15,
+      "solved_any": 4,
+      "any_rate": 0.4
+    }
+  },
+  "paired": {
+    "full_minus_base": {
+      "delta_avg": 0.0125,
+      "paired_interval": [
+        -0.0875,
+        0.1
+      ],
+      "more": 3,
+      "less": 1,
+      "tied": 6,
+      "gain_any": [],
+      "lost_any": [],
+      "sign_test_two_sided": 0.625,
+      "num_repos": 7,
+      "repo_macro_delta": -0.017857142857142856,
+      "leave_one_repo_out": {
+        "textualize__rich": 0.0,
+        "theacodes__nox": 0.05555555555555555,
+        "stac-utils__pystac": -0.015625,
+        "pytest-dev__pluggy": 0.013888888888888888,
+        "joke2k__faker": 0.013888888888888888,
+        "matthewwithanm__python-markdownify": 0.013888888888888888,
+        "pyfilesystem__pyfilesystem2": 0.0
+      },
+      "repo_cluster_interval": [
+        -0.109375,
+        0.07954545454545454
+      ]
+    },
+    "noback_minus_base": {
+      "delta_avg": 0.0125,
+      "paired_interval": [
+        -0.0375,
+        0.075
+      ],
+      "more": 1,
+      "less": 1,
+      "tied": 8,
+      "gain_any": [],
+      "lost_any": [],
+      "sign_test_two_sided": 1.0,
+      "num_repos": 7,
+      "repo_macro_delta": 0.0,
+      "leave_one_repo_out": {
+        "textualize__rich": 0.015625,
+        "theacodes__nox": 0.027777777777777776,
+        "stac-utils__pystac": 0.015625,
+        "pytest-dev__pluggy": 0.013888888888888888,
+        "joke2k__faker": 0.013888888888888888,
+        "matthewwithanm__python-markdownify": 0.013888888888888888,
+        "pyfilesystem__pyfilesystem2": -0.015625
+      },
+      "repo_cluster_interval": [
+        -0.041666666666666664,
+        0.0625
+      ]
+    },
+    "full_minus_noback": {
+      "delta_avg": 0.0,
+      "paired_interval": [
+        -0.075,
+        0.075
+      ],
+      "more": 2,
+      "less": 2,
+      "tied": 6,
+      "gain_any": [],
+      "lost_any": [],
+      "sign_test_two_sided": 1.0,
+      "num_repos": 7,
+      "repo_macro_delta": -0.017857142857142856,
+      "leave_one_repo_out": {
+        "textualize__rich": -0.015625,
+        "theacodes__nox": 0.027777777777777776,
+        "stac-utils__pystac": -0.03125,
+        "pytest-dev__pluggy": 0.0,
+        "joke2k__faker": 0.0,
+        "matthewwithanm__python-markdownify": 0.0,
+        "pyfilesystem__pyfilesystem2": 0.015625
+      },
+      "repo_cluster_interval": [
+        -0.08333333333333333,
+        0.06818181818181818
+      ]
+    }
+  },
+  "attempts_per_task": 8,
+  "tasks": 10
+}

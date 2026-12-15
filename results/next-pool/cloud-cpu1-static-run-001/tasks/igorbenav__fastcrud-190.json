@@ -1,0 +1,46 @@
+{
+  "status": "archive-and-metadata-verified; no repository code or tests executed",
+  "task_id": "igorbenav__fastcrud-190",
+  "repo": "igorbenav/fastcrud",
+  "base_commit": "7b9a4d113c75068558b63476128eb16036cdfdcf",
+  "manifest_row_sha256": "e6f7b24d6951d56d5ed7e27d73cca8fd5e9f52617ef2ce0b100cb99f0738bcc9",
+  "archive_sha256": "316a9aaa869e0b0484a7c6abb91ab0d865e70d5c9f6b9cdffe035ff064920976",
+  "archive_bytes": 420311,
+  "official_test_command": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/sqlalchemy/core/test_uuid.py tests/sqlalchemy/crud/test_update.py tests/sqlmodel/core/test_uuid.py tests/sqlmodel/crud/test_update.py",
+  "f2p_count": 6,
+  "p2p_count": 26,
+  "archive_root": "fastcrud-7b9a4d113c75068558b63476128eb16036cdfdcf",
+  "archive_members": 152,
+  "unpacked_file_bytes": 1042702,
+  "metadata_files": [
+    {
+      "path": "pyproject.toml",
+      "size": 1647,
+      "sha256": "e831a10bab3844ab29a044c18de43688babec913768b4c786a743448540dbd1a",
+      "matching_lines": [
+        "[tool.poetry.dependencies]",
+        "[tool.poetry.dev-dependencies]",
+        "pytest = \"^7.4.4\"",
+        "pytest-asyncio = \"^0.23.3\"",
+        "testcontainers = \"^4.7.1\"",
+        "[tool.pytest.ini_options]",
+        "\"dialect(name): mark test to run only on specific SQL dialect\","
+      ],
+      "matching_line_count": 7
+    },
+    {
+      "path": "tox.ini",
+      "size": 144,
+      "sha256": "9b2592ad8d6590755e64f8e842c97037ce69759a6d6573098eb7334668c1fd98",
+      "matching_lines": [
+        "[testenv]",
+        "pytest",
+        "pytest-asyncio",
+        "commands = pytest"
+      ],
+      "matching_line_count": 4
+    }
+  ],
+  "wall_seconds": 17.2064,
+  "process_cpu_seconds": 0.1072
+}

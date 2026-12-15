@@ -1,0 +1,152 @@
+{
+  "initial": {
+    "scale-full": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "asottile__add-trailing-comma-178",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "mpmath__mpmath-854",
+      "pyomo__pyomo-2504",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ],
+    "scale-zero": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1135",
+      "amaranth-lang__amaranth-1434",
+      "kayak__pypika-112",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "mpmath__mpmath-713",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ],
+    "intersection": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1434",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ],
+    "union": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1135",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "asottile__add-trailing-comma-178",
+      "kayak__pypika-112",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "mpmath__mpmath-713",
+      "mpmath__mpmath-854",
+      "pyomo__pyomo-2504",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ]
+  },
+  "after_retries": {
+    "scale-full": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1135",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "asottile__add-trailing-comma-178",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "mpmath__mpmath-854",
+      "pyomo__pyomo-2504",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ],
+    "scale-zero": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1135",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "kayak__pypika-112",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "mpmath__mpmath-713",
+      "pyomo__pyomo-2504",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ],
+    "intersection": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1135",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "pyomo__pyomo-2504",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ],
+    "union": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1135",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "asottile__add-trailing-comma-178",
+      "kayak__pypika-112",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "more-itertools__more-itertools-412",
+      "mpmath__mpmath-713",
+      "mpmath__mpmath-854",
+      "pyomo__pyomo-2504",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-776",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137",
+      "wtforms__wtforms-808"
+    ]
+  },
+  "retry_new_full": [
+    "amaranth-lang__amaranth-1135"
+  ],
+  "retry_new_zero": [
+    "amaranth-lang__amaranth-806",
+    "pyomo__pyomo-2504"
+  ],
+  "retry_new_already_seen_opposite": {
+    "scale-full": [
+      "amaranth-lang__amaranth-1135"
+    ],
+    "scale-zero": [
+      "amaranth-lang__amaranth-806",
+      "pyomo__pyomo-2504"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "batch": "b",
+  "screened": 65,
+  "first_pass_eligible": 1,
+  "strict_qualified": 1,
+  "sensitivity_candidates": 0,
+  "awaiting_independent_recheck": 0,
+  "classifications": {
+    "missing-dependency": 51,
+    "archive-acquisition-failure": 4,
+    "collection-or-import-failure": 6,
+    "tri-state-contract-failure": 2,
+    "strict-qualified": 1,
+    "unresolved-test-execution-failure": 1
+  },
+  "exclusions": {
+    "base-execution": 58,
+    "ChunkedEncodingError": 3,
+    "HTTPError": 1,
+    "base-missing": 1,
+    "base-p2p": 1
+  }
+}

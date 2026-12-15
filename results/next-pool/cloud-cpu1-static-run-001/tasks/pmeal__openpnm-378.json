@@ -1,0 +1,10 @@
+{
+  "status": "static-stage-error; not a task or environment qualification result",
+  "task_id": "pmeal__openpnm-378",
+  "repo": "pmeal/openpnm",
+  "base_commit": "80a915a201ffe7b98560e357dc6fd6ab7798d2b1",
+  "error": "ValueError: unexpected archive root: ('OpenPNM-80a915a201ffe7b98560e357dc6fd6ab7798d2b1',)",
+  "partial_download_bytes": 934768,
+  "wall_seconds": 35.6447,
+  "process_cpu_seconds": 0.1171
+}

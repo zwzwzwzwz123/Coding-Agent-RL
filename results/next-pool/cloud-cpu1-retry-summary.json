@@ -1,0 +1,24 @@
+{
+  "status": "static retry stopped after stalled transport; no CPU test qualification",
+  "manifest": "results/next-pool/cloud-cpu1-retry-manifest.json",
+  "remote_log": "results/next-pool/cloud-cpu1-static-retry-remote.log",
+  "tasks": 2,
+  "archive_verified": 0,
+  "task_results": [
+    {
+      "status": "static-stage-error",
+      "error": "ChunkedEncodingError after 16,613,376 partial bytes and 1,970.9788s",
+      "task": "sappelhoff__pyprep-156"
+    },
+    {
+      "status": "stopped-before-result",
+      "error": "download stalled; 640 KiB partial file when retry was stopped",
+      "task": "pmeal__openpnm-378"
+    }
+  ],
+  "strict_qualified": 0,
+  "sensitivity_candidates": 0,
+  "effective_training_signal": 0,
+  "model_sampling": 0,
+  "stopped_reason": "retry transport stalled for over 30 minutes after first task error; GPU evaluation had finished and user was notified of idle GPU"
+}

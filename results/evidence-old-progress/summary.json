@@ -1,0 +1,27 @@
+{
+  "attempts": 1048,
+  "turns": 9272,
+  "generated": 427931,
+  "probes": 425,
+  "updates": 32,
+  "optimizer_steps": 64,
+  "trained_tokens": 80162,
+  "masked_tokens": 2651024,
+  "sample_env_s": 11798.482,
+  "update_s": 1293.24,
+  "env_errors": 0,
+  "missing_attempts": 43,
+  "train_attempts": 640,
+  "eval_attempts": 408,
+  "train_environment_errors": 1,
+  "interrupted_launches": 1,
+  "run_elapsed_s": 13208,
+  "completed_launch_seconds": 12700,
+  "runs": [
+    "pilot01",
+    "full01",
+    "noback01",
+    "extra01",
+    "guided01"
+  ]
+}

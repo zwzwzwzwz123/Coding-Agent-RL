@@ -1,0 +1,8 @@
+{
+  "group": "qiskit-coloredlogs",
+  "tasks": 1,
+  "eligible": 0,
+  "repos": 0,
+  "source_lock_sha256": "4a04304a2f34c163d1b5d8ad0986199856060902e968604679b08e4b50b23544",
+  "environment_lock_sha256": "3a1e898551ca0aae608aa802af58dd60621cda08d15fa926edafab1bdb86e7e7"
+}

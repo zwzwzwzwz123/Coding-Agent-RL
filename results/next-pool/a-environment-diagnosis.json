@@ -1,0 +1,27 @@
+{
+  "batch": "a",
+  "screened": 73,
+  "first_pass_eligible": 14,
+  "strict_qualified": 12,
+  "sensitivity_candidates": 4,
+  "awaiting_independent_recheck": 0,
+  "classifications": {
+    "baseline-p2p-failure": 8,
+    "sensitivity-only": 4,
+    "missing-dependency": 32,
+    "strict-qualified": 12,
+    "collection-or-import-failure": 7,
+    "unresolved-test-execution-failure": 4,
+    "baseline-target-results-missing": 1,
+    "sandbox-or-permission-failure": 2,
+    "reference-command-return-code": 1,
+    "slow-tests-excluded": 2
+  },
+  "exclusions": {
+    "base-p2p": 8,
+    "gold-return-code": 5,
+    "base-execution": 45,
+    "base-missing": 1,
+    "slow-tests": 2
+  }
+}

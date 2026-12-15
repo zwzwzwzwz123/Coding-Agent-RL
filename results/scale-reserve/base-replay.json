@@ -1,0 +1,344 @@
+{
+  "base-000-brazilian-utils__brutils-python-89.json.gz": [
+    {
+      "state": "42964a37f4496904843e37cb50bcb9a7c6678885e97a8e1a1ebcea6af7f5002e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 8,
+      "missing": 0
+    },
+    {
+      "state": "42964a37f4496904843e37cb50bcb9a7c6678885e97a8e1a1ebcea6af7f5002e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 8,
+      "missing": 0
+    },
+    {
+      "state": "9ae91fcfe1e5c8fb2406e7da80ef06f989e7951b57c117660bd9654a1b0e9e4b",
+      "probes": [],
+      "solved": true,
+      "matched": true,
+      "fixed": 1,
+      "stable": 8,
+      "missing": 0
+    },
+    {
+      "state": "fa3a5857270f8639da115959e5a88a837ff9e2bbf8cbb4b6b261307d09c0d743",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 8,
+      "missing": 0
+    }
+  ],
+  "base-001-crossgl__crosstl-95.json.gz": [
+    {
+      "state": "5b7045de7e171f415e1a58564bd99ba740958edbd888f3745e50c1165ffea81b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    },
+    {
+      "state": "5b7045de7e171f415e1a58564bd99ba740958edbd888f3745e50c1165ffea81b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    },
+    {
+      "state": "5b7045de7e171f415e1a58564bd99ba740958edbd888f3745e50c1165ffea81b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    },
+    {
+      "state": "5b7045de7e171f415e1a58564bd99ba740958edbd888f3745e50c1165ffea81b",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 10,
+      "missing": 0
+    }
+  ],
+  "base-002-digitalocean__pynetbox-138.json.gz": [
+    {
+      "state": "dda67130cbe045736eb961f10f8cb484ca38274782f0c92d9bc88c68e87ccc8a",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "7cbb274fa45802000db2a0373695e77196915be49a44ad9e22a9bbad6c11d010",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "1932f590cd3c7178e6fb26eca615bab208a3db140035ac11d5816a51786560f4",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 5,
+      "missing": 0
+    },
+    {
+      "state": "9630e559bfc872e9a721fffad59458ede5cf9576244505aa506fe621b2dd5a59",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 2,
+      "missing": 0
+    }
+  ],
+  "base-003-glotzerlab__signac-185.json.gz": [
+    {
+      "state": "86a25e9d4b466125a6e6bb5ab5d4f05ac3de3e2aea5dc7ec92c9f2e874e712dd",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "11426e46460752e3ab610a12bc025d5f74d5b2390a0645ccd5a45bb64f5bf227",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "86a25e9d4b466125a6e6bb5ab5d4f05ac3de3e2aea5dc7ec92c9f2e874e712dd",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "fa072cfa57e727496c17e91dcef310504e692014a5ba825050b25c5a45d719eb",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    }
+  ],
+  "base-004-pymodbus-dev__pymodbus-1533.json.gz": [
+    {
+      "state": "5e1bd2427020277618d38332ebf6a6c2fca9d63eed1885deab5b22e40263ed10",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 9,
+      "missing": 0
+    },
+    {
+      "state": "16ad9383aca8f50a165197d442f1d3825e52249d713843b881272974f79e5b1f",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 0,
+      "missing": 10
+    },
+    {
+      "state": "5e1bd2427020277618d38332ebf6a6c2fca9d63eed1885deab5b22e40263ed10",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 9,
+      "missing": 0
+    },
+    {
+      "state": "5e1bd2427020277618d38332ebf6a6c2fca9d63eed1885deab5b22e40263ed10",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 9,
+      "missing": 0
+    }
+  ],
+  "base-005-pymodbus-dev__pymodbus-1547.json.gz": [
+    {
+      "state": "ee770409c0d19a47eedd75a666cf0b3167e330dd85d9a41d818e0fa07771d28e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "ee770409c0d19a47eedd75a666cf0b3167e330dd85d9a41d818e0fa07771d28e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "ee770409c0d19a47eedd75a666cf0b3167e330dd85d9a41d818e0fa07771d28e",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    },
+    {
+      "state": "d320e58a525e8a1e0e5ed9f90d1fcd5641f919c0dfbfe8c7fac2a17a6feb2f28",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 1,
+      "missing": 0
+    }
+  ],
+  "base-006-python-semver__python-semver-261.json.gz": [
+    {
+      "state": "2951816c6ca1770eff7d1f5d5d9a06edf2b8b6a5904499a579ade14859cdb872",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 259,
+      "missing": 0
+    },
+    {
+      "state": "12d13743072dd8580ae534931f24c9da15c299ac0a1dbb61382fe35e4904991c",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 259,
+      "missing": 0
+    },
+    {
+      "state": "12d13743072dd8580ae534931f24c9da15c299ac0a1dbb61382fe35e4904991c",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 259,
+      "missing": 0
+    },
+    {
+      "state": "436b6d9c2bb57a7bd2f0ddd17e7fe70350bfe39a68385317a9fe8d03a79800e5",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 1,
+      "stable": 260,
+      "missing": 0
+    }
+  ],
+  "base-007-tornadoweb__tornado-3489.json.gz": [
+    {
+      "state": "0f6a1355c852b309abad34b3cc94afcfab38e604df4b76e6c19b47cf501748fa",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 49,
+      "missing": 0
+    },
+    {
+      "state": "0f6a1355c852b309abad34b3cc94afcfab38e604df4b76e6c19b47cf501748fa",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 49,
+      "missing": 0
+    },
+    {
+      "state": "0f6a1355c852b309abad34b3cc94afcfab38e604df4b76e6c19b47cf501748fa",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 49,
+      "missing": 0
+    },
+    {
+      "state": "0f6a1355c852b309abad34b3cc94afcfab38e604df4b76e6c19b47cf501748fa",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 49,
+      "missing": 0
+    }
+  ],
+  "base-008-tornadoweb__tornado-3521.json.gz": [
+    {
+      "state": "c7672ffb37c84ad6339efeb692ac02aa0aaef65abc25c0d95ef334c9a4307e02",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 132,
+      "missing": 0
+    },
+    {
+      "state": "b89adbf35bce7c6a655e9ddbcdfa718ee6d5849df956da5d72b8389bbfad42aa",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 132,
+      "missing": 0
+    },
+    {
+      "state": "36efa212dd359c00c3327803b901e769addf4738a215bf1033bd567aa7936553",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 132,
+      "missing": 0
+    },
+    {
+      "state": "d5dbdff206fa2b1d39679792f83916b4a6082d9fea67f58aed2c0b3b3e7b18af",
+      "probes": [],
+      "solved": false,
+      "matched": true,
+      "fixed": 0,
+      "stable": 132,
+      "missing": 0
+    }
+  ]
+}

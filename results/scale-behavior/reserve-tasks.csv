@@ -1,0 +1,10 @@
+task,covered,base,full,noback
+brazilian-utils__brutils-python-89,1,1,1,1
+crossgl__crosstl-95,1,0,0,0
+digitalocean__pynetbox-138,1,0,1,0
+glotzerlab__signac-185,1,0,0,0
+pymodbus-dev__pymodbus-1533,1,0,0,0
+pymodbus-dev__pymodbus-1547,0,,,
+python-semver__python-semver-261,1,0,0,0
+tornadoweb__tornado-3489,0,,,
+tornadoweb__tornado-3521,0,,,

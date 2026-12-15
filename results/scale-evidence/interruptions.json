@@ -1,0 +1,56 @@
+[
+  {
+    "run": "scale-aligned",
+    "start": "2026-12-15T12:04:21+08:00",
+    "next_start": "2026-12-15T12:06:29+08:00",
+    "mode": "post",
+    "environment_error": false,
+    "task": null,
+    "reason": null
+  },
+  {
+    "run": "scale-aligned",
+    "start": "2026-12-15T12:06:29+08:00",
+    "next_start": "2026-12-15T12:09:58+08:00",
+    "mode": "post",
+    "environment_error": false,
+    "task": null,
+    "reason": null
+  },
+  {
+    "run": "scale-aligned",
+    "start": "2026-12-15T12:09:58+08:00",
+    "next_start": "2026-12-15T12:11:57+08:00",
+    "mode": "post",
+    "environment_error": false,
+    "task": null,
+    "reason": null
+  },
+  {
+    "run": "scale-aligned",
+    "start": "2026-12-15T12:11:57+08:00",
+    "next_start": "2026-12-15T12:38:29+08:00",
+    "mode": "post",
+    "environment_error": false,
+    "task": null,
+    "reason": null
+  },
+  {
+    "run": "scale-aligned",
+    "start": "2026-12-15T12:38:29+08:00",
+    "next_start": "2026-12-15T12:46:06+08:00",
+    "mode": "post",
+    "environment_error": false,
+    "task": null,
+    "reason": null
+  },
+  {
+    "run": "scale-aligned",
+    "start": "2026-12-15T12:46:06+08:00",
+    "next_start": "2026-12-15T14:02:31+08:00",
+    "mode": "post",
+    "environment_error": false,
+    "task": null,
+    "reason": null
+  }
+]

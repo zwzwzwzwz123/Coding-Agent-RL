@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-12-15T21:04:00+08:00",
+  "status": "screening stopped for archival; no task results altered",
+  "target_tasks": 227,
+  "first_pass_records": 137,
+  "strict_qualified": 4,
+  "sensitivity_candidates": 0,
+  "awaiting_recheck": 0,
+  "unprocessed": 90,
+  "strict_task_ids": [
+    "mondeja__mkdocs-include-markdown-plugin-46",
+    "pyomo__pyomo-2852",
+    "pytest-dev__pyfakefs-978",
+    "robotpy__cxxheaderparser-30"
+  ],
+  "strict_evidence": [
+    {
+      "task": "mondeja__mkdocs-include-markdown-plugin-46",
+      "mean_seconds": 0.2154,
+      "archive_sha256": "25db6808da86b9360c7f4a8e8575ecb0b67a541c0b48d04e8a1e3ebd5753f629",
+      "first_record_sha256": "49588f0796de534f8903dd8c6c1f87afa677a9aabe11fc30dea0f1dc2aeeaa83",
+      "recheck_record_sha256": "caa14e5a84d8f62c96fafaf08dd5f58b6a1ac84ae6db2ddda99980474d057a2e"
+    },
+    {
+      "task": "pyomo__pyomo-2852",
+      "mean_seconds": 0.8997,
+      "archive_sha256": "3bc2fba83656e9b9e4d5dc2cd1ce4ce56dd688b173aeeecba9022b445eee6dc8",
+      "first_record_sha256": "ec4caae5dd00972ba29b845f4ba652c1429dd8bddc91c9b6762d0760a8404c44",
+      "recheck_record_sha256": "cfba0863e4a0be1c5882096b57620a9c72fc659f29c0c4c391a0fb7a3628091b"
+    },
+    {
+      "task": "pytest-dev__pyfakefs-978",
+      "mean_seconds": 2.168,
+      "archive_sha256": "bd655f7659f8ce4f5370872e78226ef8965b57e4d0797529b2b3f646be558a4a",
+      "first_record_sha256": "0d27f1d52ef1e3239f3433ca0cede2c08b55d508f0e1b39158e4510605028c9c",
+      "recheck_record_sha256": "07977f9c3e66913e047c4e7d31d404acc3d68ee0bc8d2433dc55fce302b59809"
+    },
+    {
+      "task": "robotpy__cxxheaderparser-30",
+      "mean_seconds": 0.1895,
+      "archive_sha256": "d9915913c9c5cb5ba24e608252d6d647c206a89fab091b888601015df775250e",
+      "first_record_sha256": "d8d6ce870fb5c5c2833110be438f4901547f1f08854b36db4d67c227580d8842",
+      "recheck_record_sha256": "9b553be5bdf246c10be5668f3b3e044ed335e60733b7d9076081e242c8c1a82b"
+    }
+  ],
+  "first_pass_failure_classifications": {
+    "missing-dependency": 109,
+    "archive-acquisition-failure": 7,
+    "tri-state-contract-failure": 5,
+    "collection-or-import-failure": 10,
+    "strict-qualified": 4,
+    "unresolved-test-execution-failure": 2
+  },
+  "model_sampled_tasks": 0,
+  "effective_training_signal_tasks": 0,
+  "group_update_tasks": 0,
+  "note": "First-pass eligible records were combined with independent rechecks, matching archive hashes and relevant files, complete base/gold/reset phases, and the <=8 second mean test-time criterion. No base-model rollout was run."
+}

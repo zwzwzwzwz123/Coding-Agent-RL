@@ -1,0 +1,59 @@
+{
+  "design": {
+    "group": "train-00-000-kayak__pypika-96",
+    "seed": 314159,
+    "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "turns": 66,
+    "tokens": 1868,
+    "affected_turns": 37,
+    "affected_tokens": 839,
+    "lag5_turns": 18,
+    "lag5_tokens": 351,
+    "input_sha256": "9aa1fa2406e53c9c37e36d60b85d5d455c87c9085eb80244f6e55dfc53d717ba",
+    "worker_sha256": "d0955405ed703555a20b77b4b9f3e1049589d24912270b9760aee1e1e377452a",
+    "probe_sha256": "45af234ff481f11c07d7d578a0baaa50837626604865cf56733371c6fa4f8b58",
+    "min_excluded_distance": 5
+  },
+  "result": {
+    "metrics": {
+      "full": {
+        "norm": 0.16788645872262536,
+        "loss": -0.08474241276879893
+      },
+      "noback": {
+        "norm": 0.16629134991421307,
+        "loss": -0.07268201625193978,
+        "distance": 0.0069533468009779715,
+        "relative_to_full": 0.04141696033070771,
+        "cosine": 0.9991796591521656
+      },
+      "near_only": {
+        "norm": 0.1665137451135765,
+        "loss": -0.08101792327214104,
+        "distance": 0.005321748889625681,
+        "relative_to_full": 0.031698499867806734,
+        "cosine": 0.9995271635219177
+      },
+      "duplicate": {
+        "norm": 0.16816546350558492,
+        "loss": -0.08474241276879893,
+        "distance": 0.002235645357189538,
+        "relative_to_full": 0.013316412617191319,
+        "cosine": 0.9999128622878537
+      }
+    },
+    "updated": false,
+    "status": {
+      "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+      "step": 0,
+      "base": "models/Qwen3.5-4B",
+      "trainable": 4915200,
+      "gpu": "NVIDIA RTX 6000D",
+      "torch": "2.8.0+cu128",
+      "peak_gib": 34.282
+    },
+    "seconds": 82.10248192679137,
+    "worker_sha256": "d0955405ed703555a20b77b4b9f3e1049589d24912270b9760aee1e1e377452a",
+    "input_sha256": "9aa1fa2406e53c9c37e36d60b85d5d455c87c9085eb80244f6e55dfc53d717ba"
+  }
+}

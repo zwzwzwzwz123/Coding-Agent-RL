@@ -1,0 +1,20 @@
+task,panel,base,full,noback
+textualize__rich-3067,new,0 0 0 0,0 1 0 1,0 0 1 0
+theacodes__nox-363,new,1 0 1 0,0 0 0 1,0 1 0 1
+stac-utils__pystac-1003,new,0 0 1 1,1 1 1 1,0 1 0 0
+textualize__rich-2031,new,0 0 0 0,0 0 0 0,0 0 0 0
+pytest-dev__pluggy-251,new,0 0 0 0,0 0 0 0,0 0 0 0
+joke2k__faker-2203,new,0 0 0 0,0 0 0 0,0 0 0 0
+matthewwithanm__python-markdownify-230,new,0 0 0 0,0 0 0 0,0 0 0 0
+stac-utils__pystac-1018,new,0 0 0 0,0 0 0 0,0 0 0 0
+pyfilesystem__pyfilesystem2-473,new,0 0 0 0,0 0 0 0,0 0 0 0
+pyfilesystem__pyfilesystem2-396,new,1 1 0 0,0 1 0 0,1 1 0 1
+brazilian-utils__brutils-python-89,reserve,0 0 1 0,0 0 1 0,0 0 0 1
+crossgl__crosstl-95,reserve,0 0 0 0,0 0 0 0,0 0 0 0
+digitalocean__pynetbox-138,reserve,0 0 0 0,0 0 1 0,0 0 0 0
+glotzerlab__signac-185,reserve,0 0 0 0,0 0 0 0,0 0 0 0
+pymodbus-dev__pymodbus-1533,reserve,0 0 0 0,0 0 0 0,0 0 0 0
+pymodbus-dev__pymodbus-1547,reserve,0 0 0 0,0 0 0 0,0 0 0 0
+python-semver__python-semver-261,reserve,0 0 0 0,0 0 0 0,0 0 0 0
+tornadoweb__tornado-3489,reserve,0 0 0 0,0 0 0 0,0 0 0 0
+tornadoweb__tornado-3521,reserve,0 0 0 0,0 0 0 0,0 0 0 0

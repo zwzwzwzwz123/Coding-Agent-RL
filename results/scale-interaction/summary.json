@@ -1,0 +1,313 @@
+{
+  "keys": [
+    "base",
+    "full",
+    "noback"
+  ],
+  "contrasts": {
+    "full_minus_base": {
+      "delta_avg": 0.0234375,
+      "paired_interval": [
+        -0.046875,
+        0.09375
+      ],
+      "more": 7,
+      "less": 5,
+      "tied": 20,
+      "sign_test_two_sided": 0.7744140625,
+      "num_repos": 15,
+      "repo_macro_delta": 0.08378787878787879,
+      "leave_one_repo_out": {
+        "pallets__click": 0.07142857142857142,
+        "pallets__jinja": 0.037037037037037035,
+        "astanin__python-tabulate": 0.016129032258064516,
+        "jsonpickle__jsonpickle": 0.024193548387096774,
+        "codezonediitj__pydatastructs": 0.024193548387096774,
+        "iterative__shtab": 0.024193548387096774,
+        "keon__algorithms": 0.008064516129032258,
+        "pylons__waitress": 0.016129032258064516,
+        "textualize__rich": 0.008333333333333333,
+        "theacodes__nox": 0.024193548387096774,
+        "stac-utils__pystac": 0.016666666666666666,
+        "pytest-dev__pluggy": 0.024193548387096774,
+        "joke2k__faker": 0.024193548387096774,
+        "matthewwithanm__python-markdownify": 0.024193548387096774,
+        "pyfilesystem__pyfilesystem2": 0.025
+      },
+      "common": 32,
+      "intended": 32,
+      "repo_cluster_interval": [
+        -0.031818181818181815,
+        0.140625
+      ],
+      "short_delta": 0.0234375,
+      "long_delta": 0.046875
+    },
+    "noback_minus_base": {
+      "delta_avg": 0.1015625,
+      "paired_interval": [
+        0.0234375,
+        0.1875
+      ],
+      "more": 9,
+      "less": 2,
+      "tied": 21,
+      "sign_test_two_sided": 0.0654296875,
+      "num_repos": 15,
+      "repo_macro_delta": 0.1343939393939394,
+      "leave_one_repo_out": {
+        "pallets__click": 0.10714285714285714,
+        "pallets__jinja": 0.1111111111111111,
+        "astanin__python-tabulate": 0.10483870967741936,
+        "jsonpickle__jsonpickle": 0.10483870967741936,
+        "codezonediitj__pydatastructs": 0.10483870967741936,
+        "iterative__shtab": 0.10483870967741936,
+        "keon__algorithms": 0.08870967741935484,
+        "pylons__waitress": 0.07258064516129033,
+        "textualize__rich": 0.10833333333333334,
+        "theacodes__nox": 0.0967741935483871,
+        "stac-utils__pystac": 0.11666666666666667,
+        "pytest-dev__pluggy": 0.10483870967741936,
+        "joke2k__faker": 0.10483870967741936,
+        "matthewwithanm__python-markdownify": 0.10483870967741936,
+        "pyfilesystem__pyfilesystem2": 0.09166666666666666
+      },
+      "common": 32,
+      "intended": 32,
+      "repo_cluster_interval": [
+        0.03048780487804878,
+        0.21052631578947367
+      ],
+      "short_delta": -0.0078125,
+      "long_delta": 0.09375
+    },
+    "full_minus_noback": {
+      "delta_avg": -0.078125,
+      "paired_interval": [
+        -0.1796875,
+        0.015625
+      ],
+      "more": 4,
+      "less": 9,
+      "tied": 19,
+      "sign_test_two_sided": 0.266845703125,
+      "num_repos": 15,
+      "repo_macro_delta": -0.050606060606060606,
+      "leave_one_repo_out": {
+        "pallets__click": -0.03571428571428571,
+        "pallets__jinja": -0.07407407407407407,
+        "astanin__python-tabulate": -0.08870967741935484,
+        "jsonpickle__jsonpickle": -0.08064516129032258,
+        "codezonediitj__pydatastructs": -0.08064516129032258,
+        "iterative__shtab": -0.08064516129032258,
+        "keon__algorithms": -0.08064516129032258,
+        "pylons__waitress": -0.056451612903225805,
+        "textualize__rich": -0.1,
+        "theacodes__nox": -0.07258064516129033,
+        "stac-utils__pystac": -0.1,
+        "pytest-dev__pluggy": -0.08064516129032258,
+        "joke2k__faker": -0.08064516129032258,
+        "matthewwithanm__python-markdownify": -0.08064516129032258,
+        "pyfilesystem__pyfilesystem2": -0.06666666666666667
+      },
+      "common": 32,
+      "intended": 32,
+      "repo_cluster_interval": [
+        -0.15833333333333333,
+        0.05555555555555555
+      ],
+      "short_delta": 0.03125,
+      "long_delta": -0.046875
+    }
+  },
+  "short": {
+    "intended": 32,
+    "common": 32,
+    "metrics": {
+      "base": {
+        "tasks": 32,
+        "attempts": 128,
+        "k": 4,
+        "solved_first": 5,
+        "first_rate": 0.15625,
+        "solved_attempts": 15,
+        "avg_rate": 0.1171875,
+        "solved_any": 9,
+        "any_rate": 0.28125,
+        "failure_imputed_rate": 0.1171875,
+        "environment_errors": 0,
+        "generated": 43074,
+        "turns": 1148,
+        "rollout_seconds": 1187.3
+      },
+      "full": {
+        "tasks": 32,
+        "attempts": 128,
+        "k": 4,
+        "solved_first": 5,
+        "first_rate": 0.15625,
+        "solved_attempts": 18,
+        "avg_rate": 0.140625,
+        "solved_any": 10,
+        "any_rate": 0.3125,
+        "failure_imputed_rate": 0.140625,
+        "environment_errors": 0,
+        "generated": 60013,
+        "turns": 1080,
+        "rollout_seconds": 1713.089
+      },
+      "noback": {
+        "tasks": 32,
+        "attempts": 128,
+        "k": 4,
+        "solved_first": 2,
+        "first_rate": 0.0625,
+        "solved_attempts": 14,
+        "avg_rate": 0.109375,
+        "solved_any": 10,
+        "any_rate": 0.3125,
+        "failure_imputed_rate": 0.109375,
+        "environment_errors": 0,
+        "generated": 59725,
+        "turns": 1169,
+        "rollout_seconds": 1753.828
+      }
+    },
+    "paired": {
+      "full_minus_base": {
+        "delta_avg": 0.0234375,
+        "paired_interval": [
+          -0.046875,
+          0.1015625
+        ],
+        "more": 6,
+        "less": 5,
+        "tied": 21,
+        "gain_any": [
+          "pallets__jinja-1852",
+          "pallets__click-1915",
+          "stac-utils__pystac-1003"
+        ],
+        "lost_any": [
+          "astanin__python-tabulate-362",
+          "pallets__click-2788"
+        ],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 15,
+        "repo_macro_delta": -0.03727272727272727,
+        "leave_one_repo_out": {
+          "pallets__click": -0.011904761904761904,
+          "pallets__jinja": 0.009259259259259259,
+          "astanin__python-tabulate": 0.04032258064516129,
+          "jsonpickle__jsonpickle": 0.024193548387096774,
+          "codezonediitj__pydatastructs": 0.024193548387096774,
+          "iterative__shtab": 0.024193548387096774,
+          "keon__algorithms": 0.03225806451612903,
+          "pylons__waitress": 0.016129032258064516,
+          "textualize__rich": 0.025,
+          "theacodes__nox": 0.03225806451612903,
+          "stac-utils__pystac": 0.016666666666666666,
+          "pytest-dev__pluggy": 0.024193548387096774,
+          "joke2k__faker": 0.024193548387096774,
+          "matthewwithanm__python-markdownify": 0.024193548387096774,
+          "pyfilesystem__pyfilesystem2": 0.03333333333333333
+        },
+        "repo_cluster_interval": [
+          -0.08333333333333333,
+          0.07222222222222222
+        ]
+      },
+      "noback_minus_base": {
+        "delta_avg": -0.0078125,
+        "paired_interval": [
+          -0.0625,
+          0.046875
+        ],
+        "more": 5,
+        "less": 5,
+        "tied": 22,
+        "gain_any": [
+          "pallets__click-1930",
+          "pallets__click-1481",
+          "pallets__click-1915",
+          "textualize__rich-3067"
+        ],
+        "lost_any": [
+          "keon__algorithms-402",
+          "pylons__waitress-249",
+          "pallets__click-2788"
+        ],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 15,
+        "repo_macro_delta": -0.062121212121212126,
+        "leave_one_repo_out": {
+          "pallets__click": -0.047619047619047616,
+          "pallets__jinja": -0.009259259259259259,
+          "astanin__python-tabulate": -0.008064516129032258,
+          "jsonpickle__jsonpickle": -0.008064516129032258,
+          "codezonediitj__pydatastructs": -0.008064516129032258,
+          "iterative__shtab": -0.008064516129032258,
+          "keon__algorithms": 0.008064516129032258,
+          "pylons__waitress": 0.0,
+          "textualize__rich": -0.016666666666666666,
+          "theacodes__nox": 0.0,
+          "stac-utils__pystac": -0.008333333333333333,
+          "pytest-dev__pluggy": -0.008064516129032258,
+          "joke2k__faker": -0.008064516129032258,
+          "matthewwithanm__python-markdownify": -0.008064516129032258,
+          "pyfilesystem__pyfilesystem2": 0.0
+        },
+        "repo_cluster_interval": [
+          -0.10416666666666667,
+          0.03879310344827586
+        ]
+      },
+      "full_minus_noback": {
+        "delta_avg": 0.03125,
+        "paired_interval": [
+          -0.0390625,
+          0.1015625
+        ],
+        "more": 7,
+        "less": 4,
+        "tied": 21,
+        "gain_any": [
+          "keon__algorithms-402",
+          "pylons__waitress-249",
+          "pallets__jinja-1852",
+          "stac-utils__pystac-1003"
+        ],
+        "lost_any": [
+          "pallets__click-1930",
+          "pallets__click-1481",
+          "astanin__python-tabulate-362",
+          "textualize__rich-3067"
+        ],
+        "sign_test_two_sided": 0.548828125,
+        "num_repos": 15,
+        "repo_macro_delta": 0.02484848484848485,
+        "leave_one_repo_out": {
+          "pallets__click": 0.03571428571428571,
+          "pallets__jinja": 0.018518518518518517,
+          "astanin__python-tabulate": 0.04838709677419355,
+          "jsonpickle__jsonpickle": 0.03225806451612903,
+          "codezonediitj__pydatastructs": 0.03225806451612903,
+          "iterative__shtab": 0.03225806451612903,
+          "keon__algorithms": 0.024193548387096774,
+          "pylons__waitress": 0.016129032258064516,
+          "textualize__rich": 0.041666666666666664,
+          "theacodes__nox": 0.03225806451612903,
+          "stac-utils__pystac": 0.025,
+          "pytest-dev__pluggy": 0.03225806451612903,
+          "joke2k__faker": 0.03225806451612903,
+          "matthewwithanm__python-markdownify": 0.03225806451612903,
+          "pyfilesystem__pyfilesystem2": 0.03333333333333333
+        },
+        "repo_cluster_interval": [
+          -0.038461538461538464,
+          0.09523809523809523
+        ]
+      }
+    }
+  }
+}

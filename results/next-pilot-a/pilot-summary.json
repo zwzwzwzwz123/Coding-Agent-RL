@@ -1,0 +1,18 @@
+{
+  "run": "next-pilot-a",
+  "intended_tasks": 8,
+  "stable_tasks": 7,
+  "repos": 7,
+  "groups_with_terminal_reward_difference": 2,
+  "tasks_with_partial_f2p": 0,
+  "tasks_with_any_f2p_progress": 3,
+  "tasks_reading_reference_files": 7,
+  "tasks_modifying_reference_files": 4,
+  "tasks_reading_and_modifying_reference_files": 4,
+  "mean_seconds_per_task": 63.380857142857145,
+  "cohort": {
+    "prior-easy": 4,
+    "retained": 3
+  },
+  "selection_sha256": "4fb5f41103baf2dbac4275e9f1713cc54ee55701a1d39c3945ed57776df5781d"
+}

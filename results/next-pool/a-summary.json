@@ -1,0 +1,35 @@
+{
+  "tasks": 73,
+  "repos": 38,
+  "seen": {
+    "retained": 28,
+    "prior-easy": 45
+  },
+  "kept": {
+    "prior-easy": 9,
+    "retained": 3
+  },
+  "eligible": [
+    "neogeny__tatsu-276",
+    "pyomo__pyomo-3017",
+    "pytest-dev__pyfakefs-1052",
+    "delgan__loguru-1304",
+    "warner__python-ecdsa-191",
+    "slackapi__python-slack-sdk-1492",
+    "amaranth-lang__amaranth-804",
+    "slackapi__python-slack-sdk-1083",
+    "dai-lab__copulas-93",
+    "pytest-dev__pyfakefs-975",
+    "amaranth-lang__amaranth-1146",
+    "pytest-dev__pyfakefs-991"
+  ],
+  "qualified_repos": 8,
+  "excluded": {
+    "base-execution": 45,
+    "gold-return-code": 5,
+    "slow-tests": 2,
+    "base-missing": 1,
+    "base-p2p": 8
+  },
+  "dependencies": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+}

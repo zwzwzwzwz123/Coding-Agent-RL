@@ -1,0 +1,49 @@
+{
+  "status": "archive-and-metadata-verified; no repository code or tests executed",
+  "task_id": "github__issue-metrics-313",
+  "repo": "github/issue-metrics",
+  "base_commit": "418d42bfa05709b7190b546e8cbe3d69883f1c47",
+  "manifest_row_sha256": "291fb8bedec123623a2cb21f04fa41e4a66df66fed07941308c6ef753cc6e4c1",
+  "archive_sha256": "2a7848f2739d33781fe517a8f47438077a3bc3fc381a13a86947235e49e48a52",
+  "archive_bytes": 159981,
+  "official_test_command": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning test_config.py test_markdown_writer.py",
+  "f2p_count": 5,
+  "p2p_count": 8,
+  "archive_root": "issue-metrics-418d42bfa05709b7190b546e8cbe3d69883f1c47",
+  "archive_members": 75,
+  "unpacked_file_bytes": 366595,
+  "metadata_files": [
+    {
+      "path": "requirements-test.txt",
+      "size": 172,
+      "sha256": "ec4b20c3bca9243e7e28bfe56905680bd9de921a5c230ac015ac323b6fa1c44d",
+      "matching_lines": [
+        "black==24.4.2",
+        "flake8==7.0.0",
+        "mypy==1.10.0",
+        "mypy-extensions==1.0.0",
+        "pylint==3.2.3",
+        "pytest==8.2.2",
+        "pytest-cov==5.0.0",
+        "types-pytz==2024.1.0.20240417",
+        "types-requests==2.32.0.20240602"
+      ],
+      "matching_line_count": 9
+    },
+    {
+      "path": "requirements.txt",
+      "size": 83,
+      "sha256": "cd5cba8bd60eb8b089e4f81654c6daccad939268d82c1a6f18ad57f220097e32",
+      "matching_lines": [
+        "github3.py==4.0.1",
+        "numpy==1.26.4",
+        "python-dotenv==1.0.1",
+        "pytz==2024.1",
+        "requests==2.32.3"
+      ],
+      "matching_line_count": 5
+    }
+  ],
+  "wall_seconds": 5.4324,
+  "process_cpu_seconds": 0.0649
+}

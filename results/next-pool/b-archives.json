@@ -1,0 +1,1140 @@
+{
+  "plan": "684564505a74688f5eb8ecc2874b6758a45da92e7cc923cd6451d110f01c2dcc",
+  "rows": [
+    {
+      "id": "vitalik__django-ninja-1185",
+      "repo": "vitalik/django-ninja",
+      "base_commit": "c6d44b62a180fcf8ddfd73d67e0274a77b9d30ae"
+    },
+    {
+      "id": "ecmwf__earthkit-data-111",
+      "repo": "ecmwf/earthkit-data",
+      "base_commit": "31eb9a5b8b6d5ea4d93980aaa035dad7dfdc9da3"
+    },
+    {
+      "id": "getmoto__moto-6802",
+      "repo": "getmoto/moto",
+      "base_commit": "03cc7856158f86e2aede55ac9f764657fd69138e"
+    },
+    {
+      "id": "pymc-devs__pymc-7809",
+      "repo": "pymc-devs/pymc",
+      "base_commit": "360cb6edde9ccba306c0e046d9576c936fa4e571"
+    },
+    {
+      "id": "berriai__litellm-8512",
+      "repo": "BerriAI/litellm",
+      "base_commit": "1d22052f47e0a376dfc212afdb9ace176c7524c1"
+    },
+    {
+      "id": "kozea__weasyprint-2494",
+      "repo": "Kozea/WeasyPrint",
+      "base_commit": "121e6b37f9ea8eb24ea1061b517cb1c783a8b588"
+    },
+    {
+      "id": "useblocks__sphinx-needs-1102",
+      "repo": "useblocks/sphinx-needs",
+      "base_commit": "050bec750ff2c5acf881415fa2b5efb5fcce8414"
+    },
+    {
+      "id": "opensistemas-hub__osbrain-281",
+      "repo": "opensistemas-hub/osbrain",
+      "base_commit": "bcc4d0a2916dcdc6fcc775c40c2f04d28381c18f"
+    },
+    {
+      "id": "gammapy__gammapy-5389",
+      "repo": "gammapy/gammapy",
+      "base_commit": "82b841cef2ffa1171051e3d616156d53a4ac4e27"
+    },
+    {
+      "id": "moggers87__salmon-63",
+      "repo": "moggers87/salmon",
+      "base_commit": "e1d4ff52716dc52d926f68884977a3a4026ecc01"
+    },
+    {
+      "id": "ctfd__ctfd-432",
+      "repo": "CTFd/CTFd",
+      "base_commit": "b4f29e1450b7beeed96b0230301c5c988de16a4e"
+    },
+    {
+      "id": "enthought__traits-541",
+      "repo": "enthought/traits",
+      "base_commit": "94308a28e4cb1e071cfc1e107c8e19081089f88c"
+    },
+    {
+      "id": "cs-si__eodag-751",
+      "repo": "CS-SI/eodag",
+      "base_commit": "92a537f7811a06f336712de6b8c07a9b80cf6de6"
+    },
+    {
+      "id": "codeforphilly__chime-175",
+      "repo": "CodeForPhilly/chime",
+      "base_commit": "f5ff79694b1f3dc229255dd4a3135e99f6d44500"
+    },
+    {
+      "id": "openmdao__openmdao-2952",
+      "repo": "OpenMDAO/OpenMDAO",
+      "base_commit": "e8292c356d7a386a33ab9feba74585830eb9276b"
+    },
+    {
+      "id": "jazzband__django-axes-1033",
+      "repo": "jazzband/django-axes",
+      "base_commit": "d3fc47b05b8d9cd552a744f051537e3fe68eb3f4"
+    },
+    {
+      "id": "pyqtgraph__pyqtgraph-2481",
+      "repo": "pyqtgraph/pyqtgraph",
+      "base_commit": "b2e6c729e6f89ca42b704c8f4f24ea32b6492906"
+    },
+    {
+      "id": "oceanparcels__parcels-617",
+      "repo": "OceanParcels/parcels",
+      "base_commit": "762f0215ba0cea90531b5c72c8c037b056330ab0"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-4023",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "0bf508f3474e5f4b4a5ace8a1412bc450fb0bae0"
+    },
+    {
+      "id": "modin-project__modin-7491",
+      "repo": "modin-project/modin",
+      "base_commit": "33e2377e786c1a60adc84a945d53ccbbd6068c3b"
+    },
+    {
+      "id": "scrapy__scrapy-1767",
+      "repo": "scrapy/scrapy",
+      "base_commit": "e328a9b9dfa4fbc79c59ed4f45f757e998301c31"
+    },
+    {
+      "id": "qiskit__qiskit-terra-5818",
+      "repo": "Qiskit/qiskit-terra",
+      "base_commit": "8045a4e300548eaa9550b8448c61d8b0f1586a2b"
+    },
+    {
+      "id": "tobikodata__sqlmesh-2903",
+      "repo": "TobikoData/sqlmesh",
+      "base_commit": "485b3524642163e0d508e532dff57f690e49b612"
+    },
+    {
+      "id": "aws-quickstart__taskcat-667",
+      "repo": "aws-quickstart/taskcat",
+      "base_commit": "2072dd5182afe7a260cb7d6e2af132ee09490fb5"
+    },
+    {
+      "id": "keras-team__keras-20689",
+      "repo": "keras-team/keras",
+      "base_commit": "f54c127a5da4c905588813e79e219c780cebfb4a"
+    },
+    {
+      "id": "napalm-automation__napalm-2152",
+      "repo": "napalm-automation/napalm",
+      "base_commit": "d0d2a3e70d21d0556de71ab0462bd71a1450f820"
+    },
+    {
+      "id": "quantum-tii__qibo-410",
+      "repo": "Quantum-TII/qibo",
+      "base_commit": "463ceebc39597ccc61e9e737b3c435a6f2d78eb6"
+    },
+    {
+      "id": "zalando__patroni-1991",
+      "repo": "zalando/patroni",
+      "base_commit": "77382e75dc0574419d97ace4c9f8941c2b036e2c"
+    },
+    {
+      "id": "py-pdf__pypdf2-787",
+      "repo": "py-pdf/PyPDF2",
+      "base_commit": "e7fe70764c8617ec77f9ebf82b4046d1c283832f"
+    },
+    {
+      "id": "pyomo__pyomo-2852",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "47432184dbacc4f82c313c0fd276c79b782202bd"
+    },
+    {
+      "id": "axelrod-python__axelrod-792",
+      "repo": "Axelrod-Python/Axelrod",
+      "base_commit": "a3bc8d7c6d2b580ae84b9172949f7235b1456b42"
+    },
+    {
+      "id": "matchms__matchms-809",
+      "repo": "matchms/matchms",
+      "base_commit": "0b1707bd866f56404e4056df678af12a4bc20141"
+    },
+    {
+      "id": "theupdateframework__python-tuf-2632",
+      "repo": "theupdateframework/python-tuf",
+      "base_commit": "1b0c9f7d444e037d1e9b5635b993c46053442e1b"
+    },
+    {
+      "id": "neurodatawithoutborders__pynwb-700",
+      "repo": "NeurodataWithoutBorders/pynwb",
+      "base_commit": "1dd5baba01c141579be8d5ba3b832a81f327c642"
+    },
+    {
+      "id": "innobi__pantab-196",
+      "repo": "innobi/pantab",
+      "base_commit": "5adfe051e0f974082e90497c945835e1cabde61f"
+    },
+    {
+      "id": "aeye-lab__pymovements-614",
+      "repo": "aeye-lab/pymovements",
+      "base_commit": "c8d4f36a718b088115491a3972424d9ac48f2410"
+    },
+    {
+      "id": "hoburg__gpkit-791",
+      "repo": "hoburg/gpkit",
+      "base_commit": "b69d8561417958d0035f728715a9338ee2057ae4"
+    },
+    {
+      "id": "celery__celery-9331",
+      "repo": "celery/celery",
+      "base_commit": "b3cd4988467b14c61d42eaae691ad2ab04923eff"
+    },
+    {
+      "id": "oscal-compass__compliance-trestle-1573",
+      "repo": "oscal-compass/compliance-trestle",
+      "base_commit": "3d54f07cad319cf6986dcc4c0abbbeec38b9bad7"
+    },
+    {
+      "id": "corteva__rioxarray-559",
+      "repo": "corteva/rioxarray",
+      "base_commit": "83cb348eb609d1766a82bbb99e8c3e5c1a2b1e25"
+    },
+    {
+      "id": "openmined__pysyft-2612",
+      "repo": "OpenMined/PySyft",
+      "base_commit": "6feeb9357b83615f5acc9cde6d05ff4a61263eaa"
+    },
+    {
+      "id": "cta-observatory__ctapipe-2738",
+      "repo": "cta-observatory/ctapipe",
+      "base_commit": "ba264d9685e58b748c65d1d89c66ae0365588103"
+    },
+    {
+      "id": "xknx__xknx-1190",
+      "repo": "XKNX/xknx",
+      "base_commit": "88fc1ead4cdb10bdacee6824905540365588bf9d"
+    },
+    {
+      "id": "pyccel__pyccel-2095",
+      "repo": "pyccel/pyccel",
+      "base_commit": "ef002f8364ad63b33cf27b586db74fcf8a877f3c"
+    },
+    {
+      "id": "alteryx__evalml-1467",
+      "repo": "alteryx/evalml",
+      "base_commit": "e10cb029580f94bb9a1e07d6e49d6036afe02e27"
+    },
+    {
+      "id": "tdameritrade__stumpy-288",
+      "repo": "TDAmeritrade/stumpy",
+      "base_commit": "4adf60adba3782043a007c01c5785496548ea308"
+    },
+    {
+      "id": "pyfar__pyfar-123",
+      "repo": "pyfar/pyfar",
+      "base_commit": "1a2767c6fa603420724db34314a124093e8f1061"
+    },
+    {
+      "id": "mila-udem__fuel-192",
+      "repo": "mila-udem/fuel",
+      "base_commit": "3112e2ac2078657d82a8aeb3e536774185a160c4"
+    },
+    {
+      "id": "kubernetes-client__python-2050",
+      "repo": "kubernetes-client/python",
+      "base_commit": "2f546b9dcbf92cbeb123d15e23bcc4e343ef0db6"
+    },
+    {
+      "id": "djrobstep__sqlakeyset-98",
+      "repo": "djrobstep/sqlakeyset",
+      "base_commit": "c747baea8e0861e6e0808ae1ac2be566444198f5"
+    },
+    {
+      "id": "sissbruecker__linkding-984",
+      "repo": "sissbruecker/linkding",
+      "base_commit": "c5a300a4357d40d202f92dd08894ea520f2ade3f"
+    },
+    {
+      "id": "tox-dev__sphinx-autodoc-typehints-287",
+      "repo": "tox-dev/sphinx-autodoc-typehints",
+      "base_commit": "abc497f1c006b42ed13ce838d1ba35166505b0a2"
+    },
+    {
+      "id": "statsmodels__statsmodels-9311",
+      "repo": "statsmodels/statsmodels",
+      "base_commit": "fba5c05dcab9b5e8ec80115ae510874c80689d17"
+    },
+    {
+      "id": "elastic__curator-559",
+      "repo": "elastic/curator",
+      "base_commit": "8ef488c2d5e0350533f418f8bab771cdc2681798"
+    },
+    {
+      "id": "aristanetworks__anta-1113",
+      "repo": "aristanetworks/anta",
+      "base_commit": "2ba75e4f6f12a0b3b932b3f0786aacbeba031285"
+    },
+    {
+      "id": "kinto__kinto-2027",
+      "repo": "Kinto/kinto",
+      "base_commit": "6f538a1b089762c21c8f05d1fd05f2af6646c826"
+    },
+    {
+      "id": "pybamm-team__pybamm-919",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "dca1f307ac10568467e87659a5df1ae66a1c30a8"
+    },
+    {
+      "id": "pennylaneai__pennylane-5857",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "cc954890bfd49b5173bddcd3015069d52b619412"
+    },
+    {
+      "id": "pythainlp__pythainlp-399",
+      "repo": "PyThaiNLP/pythainlp",
+      "base_commit": "b50968d9f3100ba701648f15b6a94a80783c75a3"
+    },
+    {
+      "id": "aio-libs__aiohttp-7869",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "3a21134a0e3e8a163faa7436383e92da08415f13"
+    },
+    {
+      "id": "google__google-api-python-client-467",
+      "repo": "google/google-api-python-client",
+      "base_commit": "64367419343fbfb44c964ed5f21b613907882fe3"
+    },
+    {
+      "id": "asdf-format__asdf-1907",
+      "repo": "asdf-format/asdf",
+      "base_commit": "74fdcd96540049e4824b4da2bbe3ffdf42d23cfc"
+    },
+    {
+      "id": "bluesky__bluesky-1798",
+      "repo": "bluesky/bluesky",
+      "base_commit": "997eb2289420da244ba243b65816611403931273"
+    },
+    {
+      "id": "mozilla-services__cliquet-418",
+      "repo": "mozilla-services/cliquet",
+      "base_commit": "093b1ca18c29e7ca5a1b8398b3551849bcbbed01"
+    },
+    {
+      "id": "agnostiqhq__covalent-1837",
+      "repo": "AgnostiqHQ/covalent",
+      "base_commit": "1995292b2d75c4335cf2afc7fb8a421ad8157ee0"
+    },
+    {
+      "id": "jupyter-incubator__sparkmagic-572",
+      "repo": "jupyter-incubator/sparkmagic",
+      "base_commit": "505bb1172606d6486fa69655d1072f95874edcac"
+    },
+    {
+      "id": "cuthbertlab__music21-1475",
+      "repo": "cuthbertLab/music21",
+      "base_commit": "d77f4059a6943aa43b0dea388faa2bf2b8257c6c"
+    },
+    {
+      "id": "biocore__biom-format-929",
+      "repo": "biocore/biom-format",
+      "base_commit": "9e3e72e02a80159855c16d443495db3498bf1e0b"
+    },
+    {
+      "id": "vyperlang__vyper-3030",
+      "repo": "vyperlang/vyper",
+      "base_commit": "2db84a90cdff9da08ed937d13763ddc1c93f2660"
+    },
+    {
+      "id": "iamconsortium__pyam-261",
+      "repo": "IAMconsortium/pyam",
+      "base_commit": "d5a3a9f46a087e92d28754ba91d9ae48c5db638a"
+    },
+    {
+      "id": "pyro-ppl__numpyro-1918",
+      "repo": "pyro-ppl/numpyro",
+      "base_commit": "07e4c9bc4524cc0a741ba8f8ad41339d34a0288d"
+    },
+    {
+      "id": "boto__botocore-572",
+      "repo": "boto/botocore",
+      "base_commit": "b3f366f6283720d37211d1cc232bcaedca09a27c"
+    },
+    {
+      "id": "geopandas__geopandas-3591",
+      "repo": "geopandas/geopandas",
+      "base_commit": "c36eba059f6170715b63a9aa065817c64025d263"
+    },
+    {
+      "id": "tartiflette__tartiflette-310",
+      "repo": "tartiflette/tartiflette",
+      "base_commit": "9f9c16b2c8bca613d5cb5272cb0ee9306c38a129"
+    },
+    {
+      "id": "warpnet__salt-lint-231",
+      "repo": "warpnet/salt-lint",
+      "base_commit": "ab17ad972c36ceb3d91ccae0bdabebadb040e324"
+    },
+    {
+      "id": "pytask-dev__pytask-289",
+      "repo": "pytask-dev/pytask",
+      "base_commit": "3d11837fa6a5991b09691b55c6cb0f081ec1fa64"
+    },
+    {
+      "id": "sanic-org__sanic-ext-97",
+      "repo": "sanic-org/sanic-ext",
+      "base_commit": "295debb0387af6f123d0cdde47d61aa027843d1c"
+    },
+    {
+      "id": "cdent__gabbi-342",
+      "repo": "cdent/gabbi",
+      "base_commit": "6617540b160db1ee1b4ab6a5b4acc83ef8049606"
+    },
+    {
+      "id": "sfdo-tooling__cumulusci-3363",
+      "repo": "SFDO-Tooling/CumulusCI",
+      "base_commit": "6a1695079cfaea319c943d6cc421627fa88d9e8d"
+    },
+    {
+      "id": "dataversioncontrol__dvc-562",
+      "repo": "dataversioncontrol/dvc",
+      "base_commit": "3be58a805974c26aa7e1ecea9697dba787339090"
+    },
+    {
+      "id": "astropy__ccdproc-901",
+      "repo": "astropy/ccdproc",
+      "base_commit": "e793d77023ddfb62c4a1e7ca822e5a03a10b1776"
+    },
+    {
+      "id": "googlecloudplatform__cloud-sql-python-connector-1221",
+      "repo": "GoogleCloudPlatform/cloud-sql-python-connector",
+      "base_commit": "dde235b0207b861e2a262964f35e7141885384ed"
+    },
+    {
+      "id": "opennmt__opennmt-tf-527",
+      "repo": "OpenNMT/OpenNMT-tf",
+      "base_commit": "acfb1f47de8e7e3f063ad88763a1050ab1274038"
+    },
+    {
+      "id": "hdmf-dev__hdmf-765",
+      "repo": "hdmf-dev/hdmf",
+      "base_commit": "25807f366bb2586fda0ca2a35606e1e563f74773"
+    },
+    {
+      "id": "enthought__envisage-353",
+      "repo": "enthought/envisage",
+      "base_commit": "b0657deca08a47f19d9536a540b58d995d7dc0a8"
+    },
+    {
+      "id": "martinfleis__momepy-148",
+      "repo": "martinfleis/momepy",
+      "base_commit": "9561dbd717601a678a8d8c6dbc0c25eb4cf3cd5d"
+    },
+    {
+      "id": "kennethreitz__pipenv-976",
+      "repo": "kennethreitz/pipenv",
+      "base_commit": "b1be8f7290c1816c851fa4506d4613be719cc0a8"
+    },
+    {
+      "id": "qiime2__qiime2-484",
+      "repo": "qiime2/qiime2",
+      "base_commit": "8e12ba718411dd1816516079c9b8133035e788be"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-3186",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "09fc14039576fa2891b565bc1c4aff3d361d3489"
+    },
+    {
+      "id": "silx-kit__silx-4242",
+      "repo": "silx-kit/silx",
+      "base_commit": "e7edc65cec0ac0a8b22f5489e05d4cb6c86fc1cf"
+    },
+    {
+      "id": "natcap__pygeoprocessing-408",
+      "repo": "natcap/pygeoprocessing",
+      "base_commit": "717323c2ae033edf1585f01de918eddacf36172f"
+    },
+    {
+      "id": "jnothman__upsetplot-55",
+      "repo": "jnothman/UpSetPlot",
+      "base_commit": "825c8fa74283b18af11eed70938459fbfb248fcc"
+    },
+    {
+      "id": "crewaiinc__crewai-2570",
+      "repo": "crewAIInc/crewAI",
+      "base_commit": "0cd524af86e3e6b3abdd6b5157196c8efc9b4f4f"
+    },
+    {
+      "id": "mirumee__ariadne-codegen-203",
+      "repo": "mirumee/ariadne-codegen",
+      "base_commit": "eefcc70e351e6b36ddd0c722a930b31a0377bb69"
+    },
+    {
+      "id": "opencybersecurityalliance__stix-shifter-1306",
+      "repo": "opencybersecurityalliance/stix-shifter",
+      "base_commit": "a9e5b43db5e70a766f1814c95001c68f8b82073e"
+    },
+    {
+      "id": "jax-ml__jax-25957",
+      "repo": "jax-ml/jax",
+      "base_commit": "a4a657bc432a1825af505a892e9ff0cb49a969e1"
+    },
+    {
+      "id": "pdm-project__pdm-1628",
+      "repo": "pdm-project/pdm",
+      "base_commit": "c00d71270cc3b0cafda071c6637f885c42eaeb0c"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-582",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "e7a8de9822da1edd8a2432e8d562982e27f00255"
+    },
+    {
+      "id": "brian-team__brian2-1556",
+      "repo": "brian-team/brian2",
+      "base_commit": "c900aed33f3196ab04faddd37801d23bac87a6e2"
+    },
+    {
+      "id": "simpeg__simpeg-1334",
+      "repo": "simpeg/simpeg",
+      "base_commit": "aa7c3297edec312e0e74c1c5b75399e7b8f9a3c7"
+    },
+    {
+      "id": "neoteroi__blacksheep-475",
+      "repo": "Neoteroi/BlackSheep",
+      "base_commit": "bec8e147e6f98999523ffde4e55a4475245a0677"
+    },
+    {
+      "id": "qiskit__qiskit-ibm-runtime-452",
+      "repo": "Qiskit/qiskit-ibm-runtime",
+      "base_commit": "410f324f3f3f75a97e8c3b17462878b1895ec698"
+    },
+    {
+      "id": "mwouts__jupytext-386",
+      "repo": "mwouts/jupytext",
+      "base_commit": "4c78df062e27fde71d453555aa883456b5c00a2d"
+    },
+    {
+      "id": "natcap__invest-1530",
+      "repo": "natcap/invest",
+      "base_commit": "9a706487a1f8a8a9334435842f3c75f50fa7c590"
+    },
+    {
+      "id": "pytest-dev__pyfakefs-978",
+      "repo": "pytest-dev/pyfakefs",
+      "base_commit": "9e628896e6b4db37b86a5e8e8fe3431d8bddadb8"
+    },
+    {
+      "id": "joshuadavidthomas__django-bird-219",
+      "repo": "joshuadavidthomas/django-bird",
+      "base_commit": "6641de58a71e94689fb96c09a3aca25aab8efc25"
+    },
+    {
+      "id": "jcrist__msgspec-571",
+      "repo": "jcrist/msgspec",
+      "base_commit": "9f5f50ba546da655e21ef6126100bfbda83c1cee"
+    },
+    {
+      "id": "astropy__specutils-1118",
+      "repo": "astropy/specutils",
+      "base_commit": "fb5bd083f0ab6f2572e989a1c7c0b8f04219904a"
+    },
+    {
+      "id": "yt-project__yt-4638",
+      "repo": "yt-project/yt",
+      "base_commit": "781d43399db2546c44e68ef13ffe6a3b409946df"
+    },
+    {
+      "id": "biotite-dev__biotite-795",
+      "repo": "biotite-dev/biotite",
+      "base_commit": "53770139237370ffd438c11bac551f38fd11e98c"
+    },
+    {
+      "id": "stfc__psyclone-1900",
+      "repo": "stfc/PSyclone",
+      "base_commit": "5170f072ae6cfbdb30dd8d658130d37f84857516"
+    },
+    {
+      "id": "census-instrumentation__opencensus-python-165",
+      "repo": "census-instrumentation/opencensus-python",
+      "base_commit": "ca282ca5de928f705b39b319e94eae772c31605b"
+    },
+    {
+      "id": "vaexio__vaex-388",
+      "repo": "vaexio/vaex",
+      "base_commit": "f717ee5c0427a626af9da7d0fbdbfe610492d4ba"
+    },
+    {
+      "id": "benchopt__benchopt-723",
+      "repo": "benchopt/benchopt",
+      "base_commit": "5fc3e3fd7629e85bca437c27066e4811985f5370"
+    },
+    {
+      "id": "opensearch-project__opensearch-py-394",
+      "repo": "opensearch-project/opensearch-py",
+      "base_commit": "3fcddc98c7730a5dfdfe9798f3e18a1536e3c692"
+    },
+    {
+      "id": "qutip__qutip-2694",
+      "repo": "qutip/qutip",
+      "base_commit": "b821b1aa8c98a00f58014e7ec02cc9cbef701ce4"
+    },
+    {
+      "id": "qiskit-community__ffsim-318",
+      "repo": "qiskit-community/ffsim",
+      "base_commit": "7c04f9fd1a2cdb28230f981a96fb22efea14537c"
+    },
+    {
+      "id": "cornellius-gp__gpytorch-484",
+      "repo": "cornellius-gp/gpytorch",
+      "base_commit": "898d53c42ac1364089bc5f4c58e467c74e40d024"
+    },
+    {
+      "id": "owkin__pydeseq2-127",
+      "repo": "owkin/PyDESeq2",
+      "base_commit": "e8398354b45211d3ce75331ec8b1498c5884cf9f"
+    },
+    {
+      "id": "caikit__caikit-233",
+      "repo": "caikit/caikit",
+      "base_commit": "55b15c037d396b79c8508a6b936a1473d409d4f5"
+    },
+    {
+      "id": "googleapis__python-bigquery-2218",
+      "repo": "googleapis/python-bigquery",
+      "base_commit": "7c9e7fde1d710641c27247fa5f5271c86a9be2b1"
+    },
+    {
+      "id": "meltano__sdk-3091",
+      "repo": "meltano/sdk",
+      "base_commit": "ae326fe394ec15d528ec2f1e396b8bb3dd5e99a2"
+    },
+    {
+      "id": "ambv__black-339",
+      "repo": "ambv/black",
+      "base_commit": "99743d2d09287889b8192742ae6c5133020af8b3"
+    },
+    {
+      "id": "pypa__pipx-1284",
+      "repo": "pypa/pipx",
+      "base_commit": "f3b4abc1087b63724369fbcf5baa5220fdb60900"
+    },
+    {
+      "id": "automl__configspace-388",
+      "repo": "automl/ConfigSpace",
+      "base_commit": "34734ee85bb7f8485605fdff46d0ca5312276837"
+    },
+    {
+      "id": "stellar__django-polaris-654",
+      "repo": "stellar/django-polaris",
+      "base_commit": "e43c4f8a64d39660a15b7fd432af51e175251a59"
+    },
+    {
+      "id": "mirumee__ariadne-24",
+      "repo": "mirumee/ariadne",
+      "base_commit": "4024bc25fd29df74dfc54a6049b89b9928bb597f"
+    },
+    {
+      "id": "twisted__pydoctor-307",
+      "repo": "twisted/pydoctor",
+      "base_commit": "a558d15a4504249a24c8cc0515505e0f2ae43ebc"
+    },
+    {
+      "id": "marketsquare__robotframework-robocop-1374",
+      "repo": "MarketSquare/robotframework-robocop",
+      "base_commit": "271e73253a70710cc80374128efa9eabb549b5f2"
+    },
+    {
+      "id": "chezou__tabula-py-135",
+      "repo": "chezou/tabula-py",
+      "base_commit": "3e6d403f280c2ee852df091ac6fcad3570c5041a"
+    },
+    {
+      "id": "radioastronomysoftwaregroup__pyuvdata-701",
+      "repo": "RadioAstronomySoftwareGroup/pyuvdata",
+      "base_commit": "f0034d04201c2d64e82a35e8ec83f20e6d9adbfa"
+    },
+    {
+      "id": "cloudreach__sceptre-460",
+      "repo": "cloudreach/sceptre",
+      "base_commit": "67efdb65b7ec7fc7a966c48874ef8a00c2318e9e"
+    },
+    {
+      "id": "mondeja__mkdocs-include-markdown-plugin-46",
+      "repo": "mondeja/mkdocs-include-markdown-plugin",
+      "base_commit": "96c9958b6da1d27fb836a39ff4c48486b0ae9856"
+    },
+    {
+      "id": "3yourmind__django-migration-linter-186",
+      "repo": "3YOURMIND/django-migration-linter",
+      "base_commit": "aef3db3e4198d06c38bc4b0874e72ed657891eea"
+    },
+    {
+      "id": "robotframework__seleniumlibrary-1431",
+      "repo": "robotframework/SeleniumLibrary",
+      "base_commit": "405786bd59f0c02c8d3595b2c8b52b926b41596c"
+    },
+    {
+      "id": "tensorflow__datasets-242",
+      "repo": "tensorflow/datasets",
+      "base_commit": "73214118229499562fe76c47513a7d1bb642eced"
+    },
+    {
+      "id": "pyvrp__pyvrp-682",
+      "repo": "PyVRP/PyVRP",
+      "base_commit": "14ad5256ab0f9579dd7261610b4e127eb482af5a"
+    },
+    {
+      "id": "robotpy__cxxheaderparser-30",
+      "repo": "robotpy/cxxheaderparser",
+      "base_commit": "88dab86a9e1374ebb982dce355bdb6608fdcb2cb"
+    },
+    {
+      "id": "stingraysoftware__stingray-858",
+      "repo": "StingraySoftware/stingray",
+      "base_commit": "137d17d9934705d01c50cf767f7f76415b970d44"
+    },
+    {
+      "id": "pymc-devs__pytensor-1179",
+      "repo": "pymc-devs/pytensor",
+      "base_commit": "2f1d25a96e100380e87aebcf5f2ea7b678493ebd"
+    },
+    {
+      "id": "getsentry__responses-530",
+      "repo": "getsentry/responses",
+      "base_commit": "7e47e7f8e63268d6a0d0386faebbf6205be51392"
+    },
+    {
+      "id": "hikari-py__hikari-1627",
+      "repo": "hikari-py/hikari",
+      "base_commit": "ad4fd43526710864fa9dce55939924510189ae98"
+    },
+    {
+      "id": "plasmapy__plasmapy-517",
+      "repo": "PlasmaPy/PlasmaPy",
+      "base_commit": "0a5eb2eb13d06b2cc9b758a82bcf888197c105af"
+    },
+    {
+      "id": "koaning__scikit-lego-736",
+      "repo": "koaning/scikit-lego",
+      "base_commit": "7f2cc5cd7fd38100761dc88f23178fa37cb34c38"
+    },
+    {
+      "id": "softlayer__softlayer-python-741",
+      "repo": "softlayer/softlayer-python",
+      "base_commit": "ba1410e7a9ea59b57cdc2b01c74993fca9c29870"
+    },
+    {
+      "id": "nipy__nibabel-750",
+      "repo": "nipy/nibabel",
+      "base_commit": "e7e3668e52eda7869bafd43f0cda462800ee37f0"
+    },
+    {
+      "id": "zopefoundation__restrictedpython-272",
+      "repo": "zopefoundation/RestrictedPython",
+      "base_commit": "67f3c1bcb4fad913505d2c34ce7a6835869ff77b"
+    },
+    {
+      "id": "conda__conda-8184",
+      "repo": "conda/conda",
+      "base_commit": "8eeb1bba428cceb56c6dae120c51e35b3332b854"
+    },
+    {
+      "id": "ethereum__web3.py-3690",
+      "repo": "ethereum/web3.py",
+      "base_commit": "a08787d08a8f30a099ea1daf1a5e6575dff07681"
+    },
+    {
+      "id": "rstudio__vetiver-python-201",
+      "repo": "rstudio/vetiver-python",
+      "base_commit": "6a88d238d735a87be13ff4be024fc7978ce40655"
+    },
+    {
+      "id": "liampauling__flumine-479",
+      "repo": "liampauling/flumine",
+      "base_commit": "720eb8168a18bbea62042d3fd0a67a0550b19e9e"
+    },
+    {
+      "id": "pyjanitor-devs__pyjanitor-991",
+      "repo": "pyjanitor-devs/pyjanitor",
+      "base_commit": "2207c0bddbf7e23f56e87892de0405787b11621e"
+    },
+    {
+      "id": "drivendataorg__cloudpathlib-185",
+      "repo": "drivendataorg/cloudpathlib",
+      "base_commit": "3901746362b5a489f47d7192f9aed50c284369d5"
+    },
+    {
+      "id": "dwavesystems__dimod-1409",
+      "repo": "dwavesystems/dimod",
+      "base_commit": "7c34d7a769ae2cb7054e1f1aca57ff2ad78f0ea5"
+    },
+    {
+      "id": "google__jax-21774",
+      "repo": "google/jax",
+      "base_commit": "833c7ba78992da5477a1fce0bd95c9bbb4502d49"
+    },
+    {
+      "id": "xgcm__xgcm-515",
+      "repo": "xgcm/xgcm",
+      "base_commit": "9d9fb9fd3548b48fffa47034759e3a7ac1b484b7"
+    },
+    {
+      "id": "nipype__pydra-629",
+      "repo": "nipype/pydra",
+      "base_commit": "2be03da8488d39cb5bb1fbe11e959c2982641e54"
+    },
+    {
+      "id": "pypsa__linopy-438",
+      "repo": "PyPSA/linopy",
+      "base_commit": "a57d24be104dfcdbf316ee68f9b89d06ca30795f"
+    },
+    {
+      "id": "dr-leo__pandasdmx-98",
+      "repo": "dr-leo/pandaSDMX",
+      "base_commit": "611bb4c9432976d8db0fa3eaf3e7a05c7d18de7d"
+    },
+    {
+      "id": "highcharts-for-python__highcharts-core-203",
+      "repo": "highcharts-for-python/highcharts-core",
+      "base_commit": "5878633d14ec1d9e094dc6a4ae283b0875a15e41"
+    },
+    {
+      "id": "collective__icalendar-880",
+      "repo": "collective/icalendar",
+      "base_commit": "6547ea283b14965d74e4facaadac63e98d24ae4d"
+    },
+    {
+      "id": "mandarons__icloud-drive-docker-118",
+      "repo": "mandarons/icloud-drive-docker",
+      "base_commit": "9374bad0eba38d86e0791efc22b5e99024ad9b6d"
+    },
+    {
+      "id": "tweag__fawltydeps-492",
+      "repo": "tweag/FawltyDeps",
+      "base_commit": "4ea2c224d428c4f2d6c72a96cebed2c9b5fd8c9f"
+    },
+    {
+      "id": "duartegroup__autode-213",
+      "repo": "duartegroup/autodE",
+      "base_commit": "e2b90c0750b2913f2a0df4d274ce58f232894bac"
+    },
+    {
+      "id": "rigetticomputing__pyquil-156",
+      "repo": "rigetticomputing/pyquil",
+      "base_commit": "b871e5de5bac62bf5fde62c96d6e5b20078c9e35"
+    },
+    {
+      "id": "xonsh__xonsh-4715",
+      "repo": "xonsh/xonsh",
+      "base_commit": "f0d77b28e86292e3404c883541d15ff51207bfa3"
+    },
+    {
+      "id": "yelp__bravado-core-240",
+      "repo": "Yelp/bravado-core",
+      "base_commit": "0bdda91f9160ac232fe02e8eb5bc89f4253c3685"
+    },
+    {
+      "id": "s-knibbs__dataclasses-jsonschema-22",
+      "repo": "s-knibbs/dataclasses-jsonschema",
+      "base_commit": "748eb8542c5dfa4ff9307bb1c7670fdc5e18ad8e"
+    },
+    {
+      "id": "copier-org__copier-1998",
+      "repo": "copier-org/copier",
+      "base_commit": "6eaa0d7e0959c81479b214eaf73aa55d14d0364d"
+    },
+    {
+      "id": "frictionlessdata__datapackage-py-260",
+      "repo": "frictionlessdata/datapackage-py",
+      "base_commit": "c62a5bbe5a573ea6dc4b72fe10ddebb38d399602"
+    },
+    {
+      "id": "aeon-toolkit__aeon-808",
+      "repo": "aeon-toolkit/aeon",
+      "base_commit": "4e189c029c227632473857f2ff4ffb9e1f2773be"
+    },
+    {
+      "id": "researchobject__ro-crate-py-193",
+      "repo": "ResearchObject/ro-crate-py",
+      "base_commit": "1419ddc3b6a95a24577ac5a5ee3635204021608b"
+    },
+    {
+      "id": "amaranth-lang__amaranth-1436",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "d4ec897bee1ee74283b6033fc43153e10382b2c0"
+    },
+    {
+      "id": "jupyter__qtconsole-611",
+      "repo": "jupyter/qtconsole",
+      "base_commit": "56e5a5ec5cfccf5afd098fe8bb5b2c558a1dc8f9"
+    },
+    {
+      "id": "googlecloudplatform__google-auth-library-python-188",
+      "repo": "GoogleCloudPlatform/google-auth-library-python",
+      "base_commit": "6a3f0ec79bf4ea115190d7006ca71a61f3d5f2df"
+    },
+    {
+      "id": "nengo__nengo-1550",
+      "repo": "nengo/nengo",
+      "base_commit": "35db7e6861a22b8fc8dd3101a3d622e74ff09946"
+    },
+    {
+      "id": "databricks__dbt-databricks-995",
+      "repo": "databricks/dbt-databricks",
+      "base_commit": "9e89d6ba3c6f894131df86fdd42ec93e9e71a3ad"
+    },
+    {
+      "id": "pandas-dev__pandas-59398",
+      "repo": "pandas-dev/pandas",
+      "base_commit": "ecc451d6ff0934ac88ead3875d092d0841ecc0c1"
+    },
+    {
+      "id": "stac-utils__pystac-client-338",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "00e4c98ea3900ed0babccecb1fd7c29d89fb25a2"
+    },
+    {
+      "id": "encode__django-rest-framework-8979",
+      "repo": "encode/django-rest-framework",
+      "base_commit": "d252d22343b9c9688db77b59aa72dabd540bd252"
+    },
+    {
+      "id": "networkx__networkx-3366",
+      "repo": "networkx/networkx",
+      "base_commit": "8095ad5a2f244d7bfe465996157cbe7d1b6bb402"
+    },
+    {
+      "id": "core-gatech-group__serpent-tools-154",
+      "repo": "CORE-GATECH-GROUP/serpent-tools",
+      "base_commit": "911894d67eb9677c4430a1aee91e9d1461ffc44b"
+    },
+    {
+      "id": "sinaptik-ai__pandas-ai-1071",
+      "repo": "Sinaptik-AI/pandas-ai",
+      "base_commit": "9c39fd72db3453a60454c2c79b4a45ed4235a642"
+    },
+    {
+      "id": "pvlib__pvlib-python-253",
+      "repo": "pvlib/pvlib-python",
+      "base_commit": "0b918f1d1f71e3904e5ff05c5acbe753fe5bedcc"
+    },
+    {
+      "id": "virtuslab__git-machete-463",
+      "repo": "VirtusLab/git-machete",
+      "base_commit": "d5093f1a6f16a6f834fe71ddae9e4e63a2b18a03"
+    },
+    {
+      "id": "alteryx__featuretools-2722",
+      "repo": "alteryx/featuretools",
+      "base_commit": "8001f77abae83ccdd5e629c6287b2b797e73cc04"
+    },
+    {
+      "id": "sdv-dev__rdt-872",
+      "repo": "sdv-dev/RDT",
+      "base_commit": "8cccc819ab554d9ec6870b96dba195159c2a16be"
+    },
+    {
+      "id": "d0c-s4vage__lookatme-153",
+      "repo": "d0c-s4vage/lookatme",
+      "base_commit": "b79262fb249b70e4f29cfea0785c27b814b52b80"
+    },
+    {
+      "id": "ably__ably-python-474",
+      "repo": "ably/ably-python",
+      "base_commit": "9eae66dd720b0efeae7097ad00c12c42348f1f0b"
+    },
+    {
+      "id": "neogeny__tatsu-275",
+      "repo": "neogeny/TatSu",
+      "base_commit": "a7e62870858a68a07b4043c4f31ac491e503eb37"
+    },
+    {
+      "id": "django__channels-1651",
+      "repo": "django/channels",
+      "base_commit": "cfa8fba6915c53ab251362d885963be3c238795c"
+    },
+    {
+      "id": "yt-project__unyt-109",
+      "repo": "yt-project/unyt",
+      "base_commit": "0e465e494ddff446324547c2756ee51313dae7ff"
+    },
+    {
+      "id": "audreyr__cookiecutter-967",
+      "repo": "audreyr/cookiecutter",
+      "base_commit": "ba5ba8c78e97f5dc7fb4e16c588d7be037e6e5e7"
+    },
+    {
+      "id": "zauberzeug__nicegui-1854",
+      "repo": "zauberzeug/nicegui",
+      "base_commit": "41d7c037c2821ff4f3524528e7b3d83c34576892"
+    },
+    {
+      "id": "azure__walinuxagent-551",
+      "repo": "Azure/WALinuxAgent",
+      "base_commit": "b77eb0f4be3e1a5deca5ee0b7d49f7c9f5c8512f"
+    },
+    {
+      "id": "cogent3__cogent3-1937",
+      "repo": "cogent3/cogent3",
+      "base_commit": "36a17e6d458f656fea1c2a36a47198fad477f0a4"
+    },
+    {
+      "id": "gtalarico__pyairtable-268",
+      "repo": "gtalarico/pyairtable",
+      "base_commit": "c08963e441d2cf54828e32ca4fc6ce4f802a903d"
+    },
+    {
+      "id": "dbt-labs__dbt-redshift-836",
+      "repo": "dbt-labs/dbt-redshift",
+      "base_commit": "a83553b7f160f46f3c6840eb98a17a86525a7e08"
+    },
+    {
+      "id": "marshmallow-code__apispec-904",
+      "repo": "marshmallow-code/apispec",
+      "base_commit": "171e2f6a5f834172e483722155666b614509fec2"
+    },
+    {
+      "id": "dask-contrib__dask-expr-872",
+      "repo": "dask-contrib/dask-expr",
+      "base_commit": "a64f0b7ca59c14d4cefe604b2ac1313a56b98909"
+    },
+    {
+      "id": "onnx__sklearn-onnx-1163",
+      "repo": "onnx/sklearn-onnx",
+      "base_commit": "22a6a564deca3c08c0887de1a3cc0d47fe1a5658"
+    },
+    {
+      "id": "quora__pyanalyze-564",
+      "repo": "quora/pyanalyze",
+      "base_commit": "a35629a8d821c5d1ce43efc26105c16b265efa99"
+    },
+    {
+      "id": "pytest-dev__pytest-xdist-851",
+      "repo": "pytest-dev/pytest-xdist",
+      "base_commit": "c6bcd204eabeacc75de6ff75339bb731d55ae0cc"
+    },
+    {
+      "id": "alteryx__woodwork-1206",
+      "repo": "alteryx/woodwork",
+      "base_commit": "7c6f6b08ee59d89d85be1b34c5d20992acbf4f5f"
+    },
+    {
+      "id": "facelessuser__pymdown-extensions-2003",
+      "repo": "facelessuser/pymdown-extensions",
+      "base_commit": "07e4b90f7d90f2b6c61ed464dee64409a538f3f0"
+    },
+    {
+      "id": "aiogram__aiogram-1665",
+      "repo": "aiogram/aiogram",
+      "base_commit": "02683b8c3736b87f7af6ab86d4e1f56932309b0e"
+    },
+    {
+      "id": "ncar__geocat-comp-571",
+      "repo": "NCAR/geocat-comp",
+      "base_commit": "9ccf3e0cb4575c11f41288cdc95a0a8f6f3875ac"
+    },
+    {
+      "id": "ploomber__jupysql-361",
+      "repo": "ploomber/jupysql",
+      "base_commit": "d721d56d0975d3a6e78dce366a0c5bfa1deeead1"
+    },
+    {
+      "id": "idsia__sacred-868",
+      "repo": "IDSIA/sacred",
+      "base_commit": "ff189c55dabe17e5f5bf2e7df44512e1a5926fe8"
+    },
+    {
+      "id": "irrdnet__irrd-894",
+      "repo": "irrdnet/irrd",
+      "base_commit": "b6a5f567cf4c9ef2d4d669700cb67f6147f56df3"
+    },
+    {
+      "id": "pycqa__bandit-1094",
+      "repo": "PyCQA/bandit",
+      "base_commit": "7129108b1910897a5f36dea052d10cf721392a56"
+    },
+    {
+      "id": "scitools__iris-6416",
+      "repo": "SciTools/iris",
+      "base_commit": "d300d41f6862ac9e18d55ddc97ee0da09352aa50"
+    },
+    {
+      "id": "brettcannon__gidgethub-46",
+      "repo": "brettcannon/gidgethub",
+      "base_commit": "5313f72077095eefe08b402bf07898d584476595"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2224",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "209e4e674276aa589fa51ee629ac3b193124e95c"
+    },
+    {
+      "id": "zoofio__flexx-236",
+      "repo": "zoofIO/flexx",
+      "base_commit": "abb20f9ce7192be9a8f49d91015b11576220720f"
+    },
+    {
+      "id": "unleash__unleash-client-python-285",
+      "repo": "Unleash/unleash-client-python",
+      "base_commit": "2ddb217b0e417e11212abf00e09b48a4fb9a4438"
+    },
+    {
+      "id": "reata__sqllineage-235",
+      "repo": "reata/sqllineage",
+      "base_commit": "32ac2c0a19be5362b3e2fccc27e57aed4d973bc8"
+    },
+    {
+      "id": "http-apis__hydrus-556",
+      "repo": "HTTP-APIs/hydrus",
+      "base_commit": "93fd7a2bb3a5da207706c01ea1f654c3340bce38"
+    },
+    {
+      "id": "relekang__python-semantic-release-502",
+      "repo": "relekang/python-semantic-release",
+      "base_commit": "ffae2dc68f7f4bc13c5fd015acd43b457e568ada"
+    },
+    {
+      "id": "unidata__siphon-855",
+      "repo": "Unidata/siphon",
+      "base_commit": "e820e0fae5aa5f0d60464b0766366f6b3f2500da"
+    },
+    {
+      "id": "terrapower__armi-2121",
+      "repo": "terrapower/armi",
+      "base_commit": "1636d23787671a91e240eaae24740a7e2e7e979e"
+    },
+    {
+      "id": "mpmath__mpmath-821",
+      "repo": "mpmath/mpmath",
+      "base_commit": "cead3b2bf9fa8ba1acec7a4d36db4b153037090a"
+    },
+    {
+      "id": "openmdao__dymos-1116",
+      "repo": "OpenMDAO/dymos",
+      "base_commit": "6b48528fb032592be9ca912136aff2045a95248f"
+    },
+    {
+      "id": "getindata__kedro-kubeflow-202",
+      "repo": "getindata/kedro-kubeflow",
+      "base_commit": "4cb366c7c652bcd05a5f3b4bfb10a5172720859c"
+    },
+    {
+      "id": "takluyver__flit-232",
+      "repo": "takluyver/flit",
+      "base_commit": "688f007183eaf1b0516dcf123d0d5d9f65ec7b4e"
+    },
+    {
+      "id": "jcrist__skein-114",
+      "repo": "jcrist/skein",
+      "base_commit": "ee819a7e20d8bdeff0a606e68fbf80966d42617b"
+    },
+    {
+      "id": "capitalone__datacompy-404",
+      "repo": "capitalone/datacompy",
+      "base_commit": "5ab81a14c59728c7ed338a855d1a94c7c1425259"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "group": "compat",
+  "tasks": 2,
+  "eligible": 1,
+  "repos": 1,
+  "source_lock_sha256": "96c5e16278c902735b6c07a4e018b3c78b81497abcc0fa2d208061081df63de7",
+  "environment_lock_sha256": "2fed631398c362934b980a2b46a3f64bfc81e148ae54a228007f94e94817ccc8"
+}

@@ -1,0 +1,3 @@
+{"stage": "static-retry-start", "tasks": 2, "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]", "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35", "bwrap_available": false}
+{"stage": "static-retry-task", "index": 1, "total": 2, "task": "sappelhoff__pyprep-156", "status": "static-stage-error; not a task or environment qualification result", "bytes": 0, "seconds": 1970.9788}
+RETRY_STOPPED_STALLED_AFTER_30M

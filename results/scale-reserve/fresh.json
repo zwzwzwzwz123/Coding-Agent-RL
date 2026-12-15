@@ -1,0 +1,314 @@
+{
+  "reserve": {
+    "intended": 9,
+    "common": 9,
+    "metrics": {
+      "base": {
+        "tasks": 9,
+        "attempts": 36,
+        "k": 4,
+        "solved_first": 0,
+        "first_rate": 0.0,
+        "solved_attempts": 1,
+        "avg_rate": 0.027777777777777776,
+        "solved_any": 1,
+        "any_rate": 0.1111111111111111,
+        "failure_imputed_rate": 0.027777777777777776,
+        "environment_errors": 0,
+        "generated": 15501,
+        "turns": 427,
+        "rollout_seconds": 656.874
+      },
+      "full": {
+        "tasks": 9,
+        "attempts": 36,
+        "k": 4,
+        "solved_first": 0,
+        "first_rate": 0.0,
+        "solved_attempts": 2,
+        "avg_rate": 0.05555555555555555,
+        "solved_any": 2,
+        "any_rate": 0.2222222222222222,
+        "failure_imputed_rate": 0.05555555555555555,
+        "environment_errors": 0,
+        "generated": 19373,
+        "turns": 375,
+        "rollout_seconds": 578.9730000000001
+      },
+      "noback": {
+        "tasks": 9,
+        "attempts": 36,
+        "k": 4,
+        "solved_first": 0,
+        "first_rate": 0.0,
+        "solved_attempts": 1,
+        "avg_rate": 0.027777777777777776,
+        "solved_any": 1,
+        "any_rate": 0.1111111111111111,
+        "failure_imputed_rate": 0.027777777777777776,
+        "environment_errors": 0,
+        "generated": 20243,
+        "turns": 420,
+        "rollout_seconds": 609.345
+      }
+    },
+    "paired": {
+      "full_minus_base": {
+        "delta_avg": 0.027777777777777776,
+        "paired_interval": [
+          0.0,
+          0.08333333333333333
+        ],
+        "more": 1,
+        "less": 0,
+        "tied": 8,
+        "gain_any": [
+          "digitalocean__pynetbox-138"
+        ],
+        "lost_any": [],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 7,
+        "repo_macro_delta": 0.03571428571428571,
+        "leave_one_repo_out": {
+          "brazilian-utils__brutils-python": 0.03125,
+          "crossgl__crosstl": 0.03125,
+          "digitalocean__pynetbox": 0.0,
+          "glotzerlab__signac": 0.03125,
+          "pymodbus-dev__pymodbus": 0.03571428571428571,
+          "python-semver__python-semver": 0.03125,
+          "tornadoweb__tornado": 0.03571428571428571
+        },
+        "repo_cluster_interval": [
+          0.0,
+          0.09375
+        ]
+      },
+      "noback_minus_base": {
+        "delta_avg": 0.0,
+        "paired_interval": [
+          0.0,
+          0.0
+        ],
+        "more": 0,
+        "less": 0,
+        "tied": 9,
+        "gain_any": [],
+        "lost_any": [],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 7,
+        "repo_macro_delta": 0.0,
+        "leave_one_repo_out": {
+          "brazilian-utils__brutils-python": 0.0,
+          "crossgl__crosstl": 0.0,
+          "digitalocean__pynetbox": 0.0,
+          "glotzerlab__signac": 0.0,
+          "pymodbus-dev__pymodbus": 0.0,
+          "python-semver__python-semver": 0.0,
+          "tornadoweb__tornado": 0.0
+        },
+        "repo_cluster_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "full_minus_noback": {
+        "delta_avg": 0.027777777777777776,
+        "paired_interval": [
+          0.0,
+          0.08333333333333333
+        ],
+        "more": 1,
+        "less": 0,
+        "tied": 8,
+        "gain_any": [
+          "digitalocean__pynetbox-138"
+        ],
+        "lost_any": [],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 7,
+        "repo_macro_delta": 0.03571428571428571,
+        "leave_one_repo_out": {
+          "brazilian-utils__brutils-python": 0.03125,
+          "crossgl__crosstl": 0.03125,
+          "digitalocean__pynetbox": 0.0,
+          "glotzerlab__signac": 0.03125,
+          "pymodbus-dev__pymodbus": 0.03571428571428571,
+          "python-semver__python-semver": 0.03125,
+          "tornadoweb__tornado": 0.03571428571428571
+        },
+        "repo_cluster_interval": [
+          0.0,
+          0.09375
+        ]
+      }
+    }
+  },
+  "fresh": {
+    "intended": 19,
+    "common": 19,
+    "metrics": {
+      "base": {
+        "tasks": 19,
+        "attempts": 76,
+        "k": 4,
+        "solved_first": 2,
+        "first_rate": 0.10526315789473684,
+        "solved_attempts": 7,
+        "avg_rate": 0.09210526315789473,
+        "solved_any": 4,
+        "any_rate": 0.21052631578947367,
+        "failure_imputed_rate": 0.09210526315789473,
+        "environment_errors": 0,
+        "generated": 44437,
+        "turns": 892,
+        "rollout_seconds": 1475.9499999999998
+      },
+      "full": {
+        "tasks": 19,
+        "attempts": 76,
+        "k": 4,
+        "solved_first": 1,
+        "first_rate": 0.05263157894736842,
+        "solved_attempts": 10,
+        "avg_rate": 0.13157894736842105,
+        "solved_any": 6,
+        "any_rate": 0.3157894736842105,
+        "failure_imputed_rate": 0.13157894736842105,
+        "environment_errors": 0,
+        "generated": 51918,
+        "turns": 812,
+        "rollout_seconds": 1618.6810000000003
+      },
+      "noback": {
+        "tasks": 19,
+        "attempts": 76,
+        "k": 4,
+        "solved_first": 1,
+        "first_rate": 0.05263157894736842,
+        "solved_attempts": 8,
+        "avg_rate": 0.10526315789473684,
+        "solved_any": 5,
+        "any_rate": 0.2631578947368421,
+        "failure_imputed_rate": 0.10526315789473684,
+        "environment_errors": 0,
+        "generated": 61416,
+        "turns": 922,
+        "rollout_seconds": 1645.0949999999998
+      }
+    },
+    "paired": {
+      "full_minus_base": {
+        "delta_avg": 0.039473684210526314,
+        "paired_interval": [
+          -0.039473684210526314,
+          0.13157894736842105
+        ],
+        "more": 3,
+        "less": 2,
+        "tied": 14,
+        "gain_any": [
+          "textualize__rich-3067",
+          "digitalocean__pynetbox-138"
+        ],
+        "lost_any": [],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 14,
+        "repo_macro_delta": 0.026785714285714284,
+        "leave_one_repo_out": {
+          "textualize__rich": 0.014705882352941176,
+          "theacodes__nox": 0.05555555555555555,
+          "stac-utils__pystac": 0.014705882352941176,
+          "pytest-dev__pluggy": 0.041666666666666664,
+          "joke2k__faker": 0.041666666666666664,
+          "matthewwithanm__python-markdownify": 0.041666666666666664,
+          "pyfilesystem__pyfilesystem2": 0.058823529411764705,
+          "brazilian-utils__brutils-python": 0.041666666666666664,
+          "crossgl__crosstl": 0.041666666666666664,
+          "digitalocean__pynetbox": 0.027777777777777776,
+          "glotzerlab__signac": 0.041666666666666664,
+          "pymodbus-dev__pymodbus": 0.04411764705882353,
+          "python-semver__python-semver": 0.041666666666666664,
+          "tornadoweb__tornado": 0.04411764705882353
+        },
+        "repo_cluster_interval": [
+          -0.039473684210526314,
+          0.11904761904761904
+        ]
+      },
+      "noback_minus_base": {
+        "delta_avg": 0.013157894736842105,
+        "paired_interval": [
+          -0.02631578947368421,
+          0.05263157894736842
+        ],
+        "more": 2,
+        "less": 1,
+        "tied": 16,
+        "gain_any": [
+          "textualize__rich-3067"
+        ],
+        "lost_any": [],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 14,
+        "repo_macro_delta": 0.008928571428571428,
+        "leave_one_repo_out": {
+          "textualize__rich": 0.0,
+          "theacodes__nox": 0.013888888888888888,
+          "stac-utils__pystac": 0.029411764705882353,
+          "pytest-dev__pluggy": 0.013888888888888888,
+          "joke2k__faker": 0.013888888888888888,
+          "matthewwithanm__python-markdownify": 0.013888888888888888,
+          "pyfilesystem__pyfilesystem2": 0.0,
+          "brazilian-utils__brutils-python": 0.013888888888888888,
+          "crossgl__crosstl": 0.013888888888888888,
+          "digitalocean__pynetbox": 0.013888888888888888,
+          "glotzerlab__signac": 0.013888888888888888,
+          "pymodbus-dev__pymodbus": 0.014705882352941176,
+          "python-semver__python-semver": 0.013888888888888888,
+          "tornadoweb__tornado": 0.014705882352941176
+        },
+        "repo_cluster_interval": [
+          -0.029411764705882353,
+          0.05434782608695652
+        ]
+      },
+      "full_minus_noback": {
+        "delta_avg": 0.02631578947368421,
+        "paired_interval": [
+          -0.06578947368421052,
+          0.13157894736842105
+        ],
+        "more": 3,
+        "less": 2,
+        "tied": 14,
+        "gain_any": [
+          "digitalocean__pynetbox-138"
+        ],
+        "lost_any": [],
+        "sign_test_two_sided": 1.0,
+        "num_repos": 14,
+        "repo_macro_delta": 0.017857142857142856,
+        "leave_one_repo_out": {
+          "textualize__rich": 0.014705882352941176,
+          "theacodes__nox": 0.041666666666666664,
+          "stac-utils__pystac": -0.014705882352941176,
+          "pytest-dev__pluggy": 0.027777777777777776,
+          "joke2k__faker": 0.027777777777777776,
+          "matthewwithanm__python-markdownify": 0.027777777777777776,
+          "pyfilesystem__pyfilesystem2": 0.058823529411764705,
+          "brazilian-utils__brutils-python": 0.027777777777777776,
+          "crossgl__crosstl": 0.027777777777777776,
+          "digitalocean__pynetbox": 0.013888888888888888,
+          "glotzerlab__signac": 0.027777777777777776,
+          "pymodbus-dev__pymodbus": 0.029411764705882353,
+          "python-semver__python-semver": 0.027777777777777776,
+          "tornadoweb__tornado": 0.029411764705882353
+        },
+        "repo_cluster_interval": [
+          -0.07142857142857142,
+          0.125
+        ]
+      }
+    }
+  }
+}

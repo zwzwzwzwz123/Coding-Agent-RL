@@ -17,7 +17,9 @@ CHECKSUMS = {
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
-    p.add_argument("--tokenizer-only", action="store_true", help="Only the four files needed by scripts/tokens.py")
+    group = p.add_mutually_exclusive_group()
+    group.add_argument("--tokenizer-only", action="store_true", help="Only the four files needed by scripts/tokens.py")
+    group.add_argument("--metadata-only", action="store_true", help="Check config, tokenizer, template, and weight index without loading weight shards")
     p.add_argument("--source", choices=["hf", "modelscope"], default="hf")
     p.add_argument("--dir", default="models/Qwen3.5-4B", type=Path)
     a = p.parse_args()
@@ -26,6 +28,8 @@ if __name__ == "__main__":
             "https://modelscope.cn/models/Qwen/Qwen3.5-4B/resolve/master")
     for f, expected in CHECKSUMS.items():
         if a.tokenizer_only and f not in {"config.json","chat_template.jinja","tokenizer.json","tokenizer_config.json"}:
+            continue
+        if a.metadata_only and f.endswith(".safetensors"):
             continue
         path = a.dir / f
         download = not path.is_file() and not a.check

@@ -1,0 +1,43 @@
+{
+  "status": "archive-and-metadata-verified; no repository code or tests executed",
+  "task_id": "mne-tools__mne-bids-1362",
+  "repo": "mne-tools/mne-bids",
+  "base_commit": "8334fc6ee5f95caff6d20e9aad53bbb427c59523",
+  "manifest_row_sha256": "e3d45233945fa7b0b366591b9c110b154eaec1c396d8d535b23cf737e4846553",
+  "archive_sha256": "15ca2b50d1b766ddb7bb5021df2472e3fb992810a019f124b3dc51880d266252",
+  "archive_bytes": 1248706,
+  "official_test_command": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning mne_bids/tests/test_path.py",
+  "f2p_count": 15,
+  "p2p_count": 48,
+  "archive_root": "mne-bids-8334fc6ee5f95caff6d20e9aad53bbb427c59523",
+  "archive_members": 211,
+  "unpacked_file_bytes": 2516212,
+  "metadata_files": [
+    {
+      "path": "pyproject.toml",
+      "size": 5112,
+      "sha256": "a670611e5e32b7e89907b2091806280a29a3b31524528596a84b511fe1963ad5",
+      "matching_lines": [
+        "requires = [\"hatch-vcs\", \"hatchling==1.26.3\"]",
+        "dependencies = [\"mne>=1.8\", \"numpy>=1.23\", \"scipy>=1.9\"]",
+        "requires-python = \">=3.10\"",
+        "[project.optional-dependencies]",
+        "# Dependencies for developer installations",
+        "dev = [\"mne_bids[test,doc,full]\", \"pre-commit\"]",
+        "# Dependencies for building the documentation",
+        "# Dependencies for using all mne_bids features",
+        "# Dependencies for running the test infrastructure",
+        "test = [\"mne_bids[full]\", \"pytest\", \"pytest-cov\", \"pytest-sugar\", \"ruff\"]",
+        "exclude_lines = [\"if 0:\", \"if __name__ == .__main__.:\", \"pragma: no cover\"]",
+        "omit = [\"*tests*\"]",
+        "\"**/tests\",",
+        "allow-direct-references = true  # allow specifying URLs in our dependencies",
+        "[tool.pytest.ini_options]",
+        "--ignore=doc --ignore=examples --ignore=mne_bids/tests/data\"\"\""
+      ],
+      "matching_line_count": 16
+    }
+  ],
+  "wall_seconds": 37.2653,
+  "process_cpu_seconds": 0.0944
+}

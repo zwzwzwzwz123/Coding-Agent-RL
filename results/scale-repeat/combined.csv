@@ -1,0 +1,11 @@
+task,base,full,noback
+textualize__rich-3067,0 0 0 0 1 0 0 0,0 1 0 1 0 0 0 0,0 0 1 0 0 0 0 0
+theacodes__nox-363,1 0 1 0 0 1 1 0,0 0 0 1 0 0 0 0,0 1 0 1 0 0 1 0
+stac-utils__pystac-1003,0 0 1 1 0 0 0 1,1 1 1 1 0 0 0 1,0 1 0 0 0 1 1 0
+textualize__rich-2031,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0
+pytest-dev__pluggy-251,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0
+joke2k__faker-2203,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0
+matthewwithanm__python-markdownify-230,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0
+stac-utils__pystac-1018,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0
+pyfilesystem__pyfilesystem2-473,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0,0 0 0 0 0 0 0 0
+pyfilesystem__pyfilesystem2-396,1 1 0 0 0 0 0 1,0 1 0 0 1 0 1 1,1 1 0 1 0 0 1 1

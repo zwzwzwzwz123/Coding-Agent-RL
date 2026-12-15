@@ -1,0 +1,122 @@
+{
+  "group": "qiskit-complete",
+  "tasks": {
+    "qiskit-community__ecosystem-159": {
+      "repo": "qiskit-community/ecosystem",
+      "original_reason": "base-execution",
+      "original_first_sha256": "2c78f9e1bc9970834859051585eca4af0384bf0e1a5645f6df87e02e752f02f4",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "relevant_files": [
+        "ecosystem/daos/jsondao.py"
+      ]
+    }
+  },
+  "packages": [
+    {
+      "spec": "fire==0.4.0",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "fire==0.4.0",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "tinydb==4.5.1",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "tinydb==4.5.1",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "Jinja2==3.0.1",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "Jinja2==3.0.1",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "requests==2.26.0",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "requests==2.26.0",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "coloredlogs==15.0.1",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "coloredlogs==15.0.1",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "mdformat==0.7.10",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "mdformat==0.7.10",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "humanfriendly==10.0",
+      "task": "qiskit-community__ecosystem-159",
+      "derived_from": "coloredlogs==15.0.1",
+      "constraint": "humanfriendly>=9.1",
+      "source_type": "pinned-transitive-constraint"
+    },
+    {
+      "spec": "termcolor==2.5.0",
+      "task": "qiskit-community__ecosystem-159",
+      "derived_from": "fire==0.4.0",
+      "constraint": "termcolor",
+      "source_type": "pinned-transitive-constraint"
+    },
+    {
+      "spec": "markdown-it-py==1.1.0",
+      "task": "qiskit-community__ecosystem-159",
+      "derived_from": "mdformat==0.7.10",
+      "constraint": "markdown-it-py>=1.0.0b2,<2.0.0",
+      "source_type": "pinned-transitive-constraint"
+    },
+    {
+      "spec": "attrs==21.4.0",
+      "task": "qiskit-community__ecosystem-159",
+      "derived_from": "markdown-it-py==1.1.0",
+      "constraint": "attrs>=19,<22",
+      "source_type": "pinned-transitive-constraint"
+    },
+    {
+      "spec": "charset-normalizer==2.0.12",
+      "task": "qiskit-community__ecosystem-159",
+      "derived_from": "requests==2.26.0",
+      "constraint": "charset-normalizer~=2.0.0",
+      "source_type": "pinned-transitive-constraint"
+    },
+    {
+      "spec": "urllib3==1.26.20",
+      "task": "qiskit-community__ecosystem-159",
+      "derived_from": "requests==2.26.0",
+      "constraint": "urllib3>=1.21.1,<1.27",
+      "source_type": "pinned-transitive-constraint"
+    }
+  ],
+  "base_constraints": [
+    "six>=1.8.0",
+    "MarkupSafe>=2.0",
+    "tomli>=1.1.0",
+    "idna>=2.5,<4",
+    "certifi>=2017.4.17"
+  ],
+  "base_dependencies_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "base_environment": "/home/zouwei/.local/share/swe-mile-next",
+  "repair_environment": "/home/zouwei/.local/share/swe-mile-next-repair-qiskit-complete"
+}

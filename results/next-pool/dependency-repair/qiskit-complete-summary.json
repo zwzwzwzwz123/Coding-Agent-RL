@@ -1,0 +1,8 @@
+{
+  "group": "qiskit-complete",
+  "tasks": 1,
+  "eligible": 1,
+  "repos": 1,
+  "source_lock_sha256": "347c041b8fff8009b1fea60474aac7e86829b6f4bc225f7a23c0fefe88442864",
+  "environment_lock_sha256": "f2c27eb6daef92b130ec9006b6ccc6c2098ef3b0cc092f31b444180e52437548"
+}

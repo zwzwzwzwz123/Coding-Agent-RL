@@ -1,0 +1,123 @@
+{
+  "config": {
+    "eval_k": 4,
+    "turns": 15,
+    "context": 10240,
+    "max_new": 768,
+    "eval_temperature": 0.6,
+    "eval_seed": 824321,
+    "scaffold": "guided",
+    "stable_test_timings": true,
+    "scale_recheck": true,
+    "stable_repr": true
+  },
+  "policies": {
+    "base": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "full": "33a5839cc4e40f2183fcf0f9648a91806ad6205ecde3eebf7e0da39c7ed1567d",
+    "noback": "82ff079e53f9dda289e2f85de42a1dcd086d0df475ce654e65006cfb3a936828"
+  },
+  "intended": 9,
+  "common": 9,
+  "environment_errors": [],
+  "metrics": {
+    "base": {
+      "tasks": 9,
+      "attempts": 36,
+      "k": 4,
+      "solved_first": 0,
+      "first_rate": 0.0,
+      "solved_attempts": 1,
+      "avg_rate": 0.027777777777777776,
+      "solved_any": 1,
+      "any_rate": 0.1111111111111111,
+      "seconds": 656.874,
+      "generated": 15501,
+      "turns": 427,
+      "edits": 31,
+      "invalid": 13,
+      "tool_errors": 98,
+      "context_stops": 3,
+      "submits": 17
+    },
+    "full": {
+      "tasks": 9,
+      "attempts": 36,
+      "k": 4,
+      "solved_first": 0,
+      "first_rate": 0.0,
+      "solved_attempts": 2,
+      "avg_rate": 0.05555555555555555,
+      "solved_any": 2,
+      "any_rate": 0.2222222222222222,
+      "seconds": 578.9730000000001,
+      "generated": 19373,
+      "turns": 375,
+      "edits": 40,
+      "invalid": 6,
+      "tool_errors": 93,
+      "context_stops": 1,
+      "submits": 24
+    },
+    "noback": {
+      "tasks": 9,
+      "attempts": 36,
+      "k": 4,
+      "solved_first": 0,
+      "first_rate": 0.0,
+      "solved_attempts": 1,
+      "avg_rate": 0.027777777777777776,
+      "solved_any": 1,
+      "any_rate": 0.1111111111111111,
+      "seconds": 609.345,
+      "generated": 20243,
+      "turns": 420,
+      "edits": 35,
+      "invalid": 30,
+      "tool_errors": 116,
+      "context_stops": 1,
+      "submits": 19
+    }
+  },
+  "paired": {
+    "full_minus_base": {
+      "delta_avg": 0.027777777777777776,
+      "paired_interval": [
+        0.0,
+        0.08333333333333333
+      ],
+      "more": 1,
+      "less": 0,
+      "tied": 8,
+      "gain_any": [
+        "digitalocean__pynetbox-138"
+      ],
+      "lost_any": []
+    },
+    "noback_minus_base": {
+      "delta_avg": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ],
+      "more": 0,
+      "less": 0,
+      "tied": 9,
+      "gain_any": [],
+      "lost_any": []
+    },
+    "noback_minus_full": {
+      "delta_avg": -0.027777777777777776,
+      "paired_interval": [
+        -0.08333333333333333,
+        0.0
+      ],
+      "more": 0,
+      "less": 1,
+      "tied": 8,
+      "gain_any": [],
+      "lost_any": [
+        "digitalocean__pynetbox-138"
+      ]
+    }
+  }
+}

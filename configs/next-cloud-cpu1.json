@@ -1,0 +1,24 @@
+{
+  "cohorts": [
+    "retained",
+    "prior-hard-or-conflict"
+  ],
+  "patch_chars": 7500,
+  "issue_chars": 7000,
+  "p2p": 1000,
+  "per_repo": 1,
+  "repos": [
+    "github/issue-metrics",
+    "igorbenav/fastcrud",
+    "jlowin/fastmcp",
+    "mne-tools/mne-bids",
+    "pmeal/openpnm",
+    "pydap/pydap",
+    "pypa/build",
+    "sappelhoff/pyprep"
+  ],
+  "exclude": [
+    "jlowin__fastmcp-164",
+    "jlowin__fastmcp-317"
+  ]
+}

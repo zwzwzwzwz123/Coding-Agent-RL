@@ -12,3 +12,14 @@ __pycache__/
 *.egg-info/
 /.env
 /artifacts/
+# Private cloud connection records and original transfer files
+/results/next-pool/cloud-cpu1-preflight.json
+/results/next-pool/cloud-cpu1-recovered-*/recovery-manifest.json
+/results/next-pool/cloud-cpu1-recovered-*/locks/
+/results/next-pool/cloud-cpu1-recovered-*/static-run-*/archives/
+/results/archive-manifest-20261215.json
+*.safetensors
+*.pt
+*.pem
+*.key
+.env.*

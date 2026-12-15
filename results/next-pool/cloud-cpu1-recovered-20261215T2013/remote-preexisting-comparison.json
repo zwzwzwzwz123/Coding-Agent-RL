@@ -1,0 +1,274 @@
+[
+  {
+    "remote_path": "code/cloud_candidate_static.py",
+    "remote_sha256": "2632fa262ab133972ba91851176e77014ca777baea230f21ed7678cf8d4a5ca3",
+    "bytes": 10176,
+    "existing_local_paths": [
+      "scripts/cloud_candidate_static.py"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "code/cloud_candidate_static_retry.py",
+    "remote_sha256": "0fe67476b588a8305d0c5108d204b0164a2f2f89ccc9bb000dd12e907f0b9147",
+    "bytes": 8243,
+    "existing_local_paths": [
+      "scripts/cloud_candidate_static_retry.py"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "input/manifest.json",
+    "remote_sha256": "bd846d6efe4b19303a0aaffa9a5bd99061186afc4942db0b7e16b176b91908ff",
+    "bytes": 37277,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-manifest.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "input/retry-manifest.json",
+    "remote_sha256": "d201d24f4ba5ce03bfd6a3a97cdf94bc3e0d0fe3db719ed9e40132bd92ad245b",
+    "bytes": 6384,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-retry-manifest.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "locks/static-cpu1.lock",
+    "remote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "existing_local_paths": [
+      "logs/first-grade-v2.json",
+      "runs/.guided.lock",
+      "runs/.paired.lock",
+      "runs/.lock",
+      "runs/dev-focused/.lock",
+      "runs/dev-guided/.lock",
+      "runs/dev-original/.lock",
+      "runs/extra01/.lock",
+      "runs/extra02/.lock",
+      "runs/full01/.lock",
+      "runs/full02/.lock",
+      "runs/guided01/.lock",
+      "runs/guidedextra01/.lock",
+      "runs/matched01/.lock",
+      "runs/matched02/.lock",
+      "runs/matchedextra01/.lock",
+      "runs/matchedextra02/.lock",
+      "runs/next-pilot-a/.lock",
+      "runs/noback01/.lock",
+      "runs/noback02/.lock",
+      "runs/pilot01/.lock",
+      "runs/scale-aligned/.lock",
+      "runs/scale-full/.lock",
+      "runs/scale-full-dev1/.lock",
+      "runs/scale-repeat/.lock",
+      "runs/scale-reserve/.lock",
+      "runs/scale-short/.lock",
+      "runs/scale-zero/.lock",
+      "runs/scale-zero-dev1/.lock"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "locks/static-retry.lock",
+    "remote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "existing_local_paths": [
+      "logs/first-grade-v2.json",
+      "runs/.guided.lock",
+      "runs/.paired.lock",
+      "runs/.lock",
+      "runs/dev-focused/.lock",
+      "runs/dev-guided/.lock",
+      "runs/dev-original/.lock",
+      "runs/extra01/.lock",
+      "runs/extra02/.lock",
+      "runs/full01/.lock",
+      "runs/full02/.lock",
+      "runs/guided01/.lock",
+      "runs/guidedextra01/.lock",
+      "runs/matched01/.lock",
+      "runs/matched02/.lock",
+      "runs/matchedextra01/.lock",
+      "runs/matchedextra02/.lock",
+      "runs/next-pilot-a/.lock",
+      "runs/noback01/.lock",
+      "runs/noback02/.lock",
+      "runs/pilot01/.lock",
+      "runs/scale-aligned/.lock",
+      "runs/scale-full/.lock",
+      "runs/scale-full-dev1/.lock",
+      "runs/scale-repeat/.lock",
+      "runs/scale-reserve/.lock",
+      "runs/scale-short/.lock",
+      "runs/scale-zero/.lock",
+      "runs/scale-zero-dev1/.lock"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "logs/cloud-cpu1-static-retry.log",
+    "remote_sha256": "40e853dd8b2f550e1eb99dbe6d27294a82403cf3688767e9803a27ef1c5147d5",
+    "bytes": 460,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-retry-remote.log"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "logs/cloud-cpu1-static.log",
+    "remote_sha256": "70f0aa49b1d09c74fcd0ac9602f51b169a8380781b322fde936acee00d8dc455",
+    "bytes": 4913,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/archives/github__issue-metrics-313.tar.gz",
+    "remote_sha256": "2a7848f2739d33781fe517a8f47438077a3bc3fc381a13a86947235e49e48a52",
+    "bytes": 159981,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/archives/igorbenav__fastcrud-190.tar.gz",
+    "remote_sha256": "316a9aaa869e0b0484a7c6abb91ab0d865e70d5c9f6b9cdffe035ff064920976",
+    "bytes": 420311,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/archives/jlowin__fastmcp-129.tar.gz",
+    "remote_sha256": "98f8dca14ca6ef486e4200248c9bb6c3fce759197faa474f182b91df115ba5f3",
+    "bytes": 846572,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/archives/mne-tools__mne-bids-1362.tar.gz",
+    "remote_sha256": "15ca2b50d1b766ddb7bb5021df2472e3fb992810a019f124b3dc51880d266252",
+    "bytes": 1248706,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/archives/pmeal__openpnm-378.tar.gz",
+    "remote_sha256": "7ed97dfe41173d1fb67144fc1994ae60ab2d937eed31aa30f697224cc6180497",
+    "bytes": 934768,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/archives/pydap__pydap-481.tar.gz",
+    "remote_sha256": "e623e79bdae7c7ef7be791f900d64b2fbeb0a78feada089df98040c6e08e64bb",
+    "bytes": 13056909,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/archives/pypa__build-218.tar.gz",
+    "remote_sha256": "6627d2749464737aaba3cd50a1f49c11757d8e0034f54ca1c34b17b42f5abee9",
+    "bytes": 22652,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-001/summary.json",
+    "remote_sha256": "b1f8fe7ba60eacafc5174b8b859b8eff6dee070c74c965243f9c358e84a5c58d",
+    "bytes": 3564,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/summary.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/github__issue-metrics-313.json",
+    "remote_sha256": "3da8ca1393676c87ae28f6e25e294c4671abdf3fcdeef7710cab5a5d30fb1c8b",
+    "bytes": 1692,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/github__issue-metrics-313.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/igorbenav__fastcrud-190.json",
+    "remote_sha256": "66621762955b85b43e4f34124163e8a5278e940467ca8bdf80821660e0fc1112",
+    "bytes": 1763,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/igorbenav__fastcrud-190.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/jlowin__fastmcp-129.json",
+    "remote_sha256": "c457fac96c7d2cce73c91e5343fe1f4849bcbc414b458f18688a4b4504a411cf",
+    "bytes": 5838,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/jlowin__fastmcp-129.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/mne-tools__mne-bids-1362.json",
+    "remote_sha256": "32a1f6ecc561dd3a1c8ee00f0a518f4126716542b87de94f19c4d6cf5a7b7551",
+    "bytes": 2009,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/mne-tools__mne-bids-1362.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/pmeal__openpnm-378.json",
+    "remote_sha256": "4b309eb59d8166dfcff59bd110c46b668864e9ce91bcade116ded66593f26846",
+    "bytes": 409,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/pmeal__openpnm-378.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/pydap__pydap-481.json",
+    "remote_sha256": "69aadb83e498787bead7dc37bba40e20b067096cedfaa5cfa75f2972714fbf50",
+    "bytes": 4011,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/pydap__pydap-481.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/pypa__build-218.json",
+    "remote_sha256": "b0901e43132cde13f5ed656ddd5fea088d08d7fe5d9e2994232e491cfb8b45c2",
+    "bytes": 4818,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/pypa__build-218.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-001/tasks/sappelhoff__pyprep-156.json",
+    "remote_sha256": "d79c4512076ecf1ee0c4a4a32bf8a7b49800d6d7bdf9a7a092fe9783625360c7",
+    "bytes": 484,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-static-run-001/tasks/sappelhoff__pyprep-156.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  },
+  {
+    "remote_path": "static-run-002/archives/pmeal__openpnm-378.pf5jj0h0.part",
+    "remote_sha256": "518b4aae5fb4f49698aefed0313857bbc5fef7d157e795f80a6d22a46fb65dc7",
+    "bytes": 655360,
+    "existing_local_paths": [],
+    "local_before_recovery": "missing"
+  },
+  {
+    "remote_path": "static-run-002/tasks/sappelhoff__pyprep-156.json",
+    "remote_sha256": "f6b46c740d31a0e5fab29fa6a2c026c8b858dbe0d5c17087381b4539247507b3",
+    "bytes": 451,
+    "existing_local_paths": [
+      "results/next-pool/cloud-cpu1-retry-sappelhoff-pyprep-156.json"
+    ],
+    "local_before_recovery": "present-and-content-matched"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "base": {
+      "attempts": 128,
+      "covered_attempts": 120,
+      "passed": 17,
+      "both_passed": 12,
+      "check_failed": 5,
+      "untested_successes": 0,
+      "environment_errors": 0
+    },
+    "full": {
+      "attempts": 128,
+      "covered_attempts": 120,
+      "passed": 23,
+      "both_passed": 14,
+      "check_failed": 8,
+      "untested_successes": 1,
+      "environment_errors": 0
+    },
+    "noback": {
+      "attempts": 128,
+      "covered_attempts": 120,
+      "passed": 29,
+      "both_passed": 17,
+      "check_failed": 11,
+      "untested_successes": 1,
+      "environment_errors": 0
+    },
+    "short": {
+      "attempts": 128,
+      "covered_attempts": 120,
+      "passed": 15,
+      "both_passed": 11,
+      "check_failed": 4,
+      "untested_successes": 0,
+      "environment_errors": 0
+    }
+  },
+  "unique_checked_states": 45,
+  "covered_tasks": 30,
+  "tasks": 32
+}

@@ -1,0 +1,20 @@
+{
+  "brazilian-utils__brutils-python-89/9ae91fcfe1e5c8fb2406e7da80ef06f989e7951b57c117660bd9654a1b0e9e4b": {
+    "passed": true,
+    "return_code": 0,
+    "diagnostic": "",
+    "patch": "--- a/brutils/cpf.py\n+++ b/brutils/cpf.py\n@@ -42,7 +42,7 @@\n     Will format an adequately formatted numbers-only CPF string,\n     adding in standard formatting visual aid symbols for display.\n     \"\"\"\n-    return display(cpf)\n+    return display(cpf) if is_valid(cpf) else None\n \n \n # CALCULATORS\n"
+  },
+  "brazilian-utils__brutils-python-89/1cc3e935a826ac0bd7f1203ec558dda49af4f88117c52a7107251e70da38c338": {
+    "passed": true,
+    "return_code": 0,
+    "diagnostic": "",
+    "patch": "--- a/brutils/cpf.py\n+++ b/brutils/cpf.py\n@@ -42,7 +42,9 @@\n     Will format an adequately formatted numbers-only CPF string,\n     adding in standard formatting visual aid symbols for display.\n     \"\"\"\n-    return display(cpf)\n+    if is_valid(cpf):\n+        return display(cpf)\n+    return None\n \n \n # CALCULATORS\n"
+  },
+  "digitalocean__pynetbox-138/bfc3bd9bc22d7358654daa448d6dcc99737fde97c9c953d3c72d2bfc622a0606": {
+    "passed": true,
+    "return_code": 0,
+    "diagnostic": "",
+    "patch": "--- a/pynetbox/core/response.py\n+++ b/pynetbox/core/response.py\n@@ -322,6 +322,8 @@\n                         v.id if isinstance(v, Record) else v\n                         for v in current_val\n                     ]\n+                    if i == \"tagged_vlans\":\n+                        current_val = list(set(current_val))\n                 ret[i] = current_val\n         return ret\n \n"
+  }
+}

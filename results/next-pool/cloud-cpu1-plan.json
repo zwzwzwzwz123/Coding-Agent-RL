@@ -1,0 +1,14 @@
+{
+  "selection": "f1400dde75fbe3726384a9719bc7a7c588f3890dd6a02dc865ab876740beba37",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "tasks": [
+    "mne-tools__mne-bids-1362",
+    "jlowin__fastmcp-129",
+    "github__issue-metrics-313",
+    "pydap__pydap-481",
+    "sappelhoff__pyprep-156",
+    "pmeal__openpnm-378",
+    "pypa__build-218",
+    "igorbenav__fastcrud-190"
+  ]
+}
