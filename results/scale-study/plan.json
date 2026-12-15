@@ -1,0 +1,102 @@
+{
+  "base": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+  "arms": {
+    "full": {
+      "final": {
+        "step": 25,
+        "checkpoint": "runs/scale-full/step-025",
+        "policy": "33a5839cc4e40f2183fcf0f9648a91806ad6205ecde3eebf7e0da39c7ed1567d",
+        "tasks": 15,
+        "tokens": 93247
+      },
+      "matched": {
+        "step": 24,
+        "checkpoint": "runs/scale-full/step-024",
+        "policy": "f8446df2fe9249bb3a64a6aca3303015c87ab0eaa8aac8ded659f3e6220dd5a9",
+        "tasks": 15,
+        "tokens": 88699
+      }
+    },
+    "noback": {
+      "final": {
+        "step": 24,
+        "checkpoint": "runs/scale-zero/step-024",
+        "policy": "82ff079e53f9dda289e2f85de42a1dcd086d0df475ce654e65006cfb3a936828",
+        "tasks": 15,
+        "tokens": 97122
+      },
+      "matched": {
+        "step": 24,
+        "checkpoint": "runs/scale-zero/step-024",
+        "policy": "82ff079e53f9dda289e2f85de42a1dcd086d0df475ce654e65006cfb3a936828",
+        "tasks": 15,
+        "tokens": 97122
+      }
+    }
+  },
+  "criterion": "last accepted update",
+  "matched_step": 24,
+  "tasks": [
+    "pallets__click-1615",
+    "pallets__click-1930",
+    "pallets__click-1481",
+    "pallets__click-2217",
+    "pallets__click-2417",
+    "pallets__click-1755",
+    "pallets__click-2369",
+    "pallets__jinja-1449",
+    "pallets__jinja-1702",
+    "pallets__jinja-1782",
+    "astanin__python-tabulate-362",
+    "jsonpickle__jsonpickle-469",
+    "codezonediitj__pydatastructs-211",
+    "iterative__shtab-182",
+    "keon__algorithms-402",
+    "pylons__waitress-249",
+    "pallets__jinja-1852",
+    "pallets__jinja-1665",
+    "pallets__click-1617",
+    "pallets__click-1915",
+    "pallets__click-2696",
+    "pallets__click-2788",
+    "textualize__rich-3067",
+    "theacodes__nox-363",
+    "stac-utils__pystac-1003",
+    "textualize__rich-2031",
+    "pytest-dev__pluggy-251",
+    "joke2k__faker-2203",
+    "matthewwithanm__python-markdownify-230",
+    "stac-utils__pystac-1018",
+    "pyfilesystem__pyfilesystem2-473",
+    "pyfilesystem__pyfilesystem2-396"
+  ],
+  "new_tasks": [
+    "textualize__rich-3067",
+    "theacodes__nox-363",
+    "stac-utils__pystac-1003",
+    "textualize__rich-2031",
+    "pytest-dev__pluggy-251",
+    "joke2k__faker-2203",
+    "matthewwithanm__python-markdownify-230",
+    "stac-utils__pystac-1018",
+    "pyfilesystem__pyfilesystem2-473",
+    "pyfilesystem__pyfilesystem2-396"
+  ],
+  "config_digests": {
+    "scale-full": "d7159e7a20599aef9e461453102c8d7230d063c85a3838584aa0f8f00f7a70a4",
+    "scale-zero": "c9dc773dd86cb704c61ae6c7027da95c0e47662c1e8512b0e6780b9d2258448a",
+    "scale-short": "42a09e0cd076200571642cf4909624cc9299dc536f824bd7567a37b566203bd9",
+    "scale-retries": "48c7116e309e02216150bf9a77f8b27b6af58595a95075e9d2cf28a9085d7c3b",
+    "split-scale": "374d004b7b2ad0db2039b2fe0008885da1702a54f484eeebb710f9bd667cb201"
+  },
+  "long": {
+    "turns": 15,
+    "context": 10240,
+    "max_new": 768
+  },
+  "short": {
+    "turns": 10,
+    "context": 8192,
+    "max_new": 384
+  }
+}

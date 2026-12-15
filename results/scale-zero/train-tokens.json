@@ -1,10 +1,10 @@
 {
-  "turns": 4248,
+  "turns": 5774,
   "max_prompt": 9451,
   "max_reply": 768,
-  "groups": 60,
-  "prompt_tokens": 12756599,
-  "generated_tokens": 225499,
-  "update_masked_tokens": 2001649,
-  "update_reply_tokens": 48158
+  "groups": 84,
+  "prompt_tokens": 16991447,
+  "generated_tokens": 330548,
+  "update_masked_tokens": 4109462,
+  "update_reply_tokens": 97122
 }
