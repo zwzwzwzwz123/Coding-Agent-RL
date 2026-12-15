@@ -23,6 +23,9 @@ python3 scripts/training_diagnostics.py "${trained[@]}"
 python3 scripts/scale_coverage.py "${trained[@]}"
 python3 scripts/ablation.py scale-full scale-zero
 python3 scripts/effective_delta.py scale-full scale-zero
+if [[ -f results/ablation-scale-full/gradient.json ]]; then
+    python3 scripts/scale_gradient.py offline
+fi
 python3 scripts/scale_eval.py summarize
 python3 scripts/scale_behavior.py verify
 python3 scripts/scale_behavior.py study
