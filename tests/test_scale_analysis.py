@@ -137,3 +137,21 @@ def test_second_evaluation_seed_retains_task_unit():
     for bad in (sample, dict(other,policy="different"), dict(other,task="bad")):
         with pytest.raises(AssertionError):
             joined(initial,{"full":[bad]})
+
+
+def test_interaction_uses_signed_paired_contrasts_and_excludes_missing_tasks():
+    from scale_interaction import contrasts, threshold
+    tasks = ["repo__a-1","repo__b-2","repo__c-3"]
+    def arm(*passed):
+        return {t:dict(seed=i, passed=[1]*n+[0]*(4-n)) for i,(t,n) in enumerate(zip(tasks,passed))}
+    short = dict(base=arm(2,2,1),full=arm(0,4,0))
+    long = dict(base=arm(1,3,0),full=arm(4,2))
+    result, rows = contrasts(long,short,tasks,"base","full")
+    assert result["common"] == 2 and result["intended"] == 3
+    assert [r["interaction"] for r in rows] == [1.25,-.75]
+    assert result["delta_avg"] == .25 and result["short_delta"] == 0
+    assert result["more"] == result["less"] == 1 and "gain_any" not in result
+    assert threshold([dict(seconds=20)]*32) == 1280
+    long["full"][tasks[0]]["seed"] = 12
+    with pytest.raises(AssertionError):
+        contrasts(long,short,tasks,"base","full")

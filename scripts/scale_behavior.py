@@ -108,7 +108,12 @@ def validate():
 def score(study):
     validate()
     base = read(ROOT / "results/scale-study/plan.json")
-    if study in {"reserve", "repeat"}:
+    if study == "short":
+        keys = read(ROOT/"results/scale-interaction/summary.json")["keys"]
+        names = {arm: ("scale-short", arm, base["base"] if arm == "base"
+                       else base["arms"][arm]["final"]["policy"]) for arm in keys}
+        tasks = base["tasks"]
+    elif study in {"reserve", "repeat"}:
         names = {arm: ("scale-"+study, arm, base["base"] if arm == "base"
                        else base["arms"][arm]["final"]["policy"]) for arm in ("base", "full", "noback")}
         tasks = read(ROOT/"configs/split-reserve.json")["eval"] if study=="reserve" else base["new_tasks"]
@@ -171,7 +176,7 @@ def score(study):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("action", choices=["qualify", "freeze", "verify", "study", "matched", "reserve", "repeat"])
+    p.add_argument("action", choices=["qualify", "freeze", "verify", "study", "matched", "reserve", "repeat", "short"])
     p.add_argument("tasks", nargs="*")
     args = p.parse_args()
     if args.action in ("qualify", "freeze"):

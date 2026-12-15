@@ -42,6 +42,12 @@ if [[ -f results/scale-repeat/summary.json ]]; then
     python3 scripts/scale_repeat.py offline
     python3 scripts/scale_behavior.py repeat
 fi
+if [[ -f results/scale-interaction/full-budget.json ]]; then
+    python3 scripts/scale_interaction.py offline
+    if [[ -f results/scale-interaction/summary.json ]]; then
+        python3 scripts/scale_behavior.py short
+    fi
+fi
 all=()
 for root in runs/dev-{original,focused,guided} runs/scale-{full,zero,short,aligned,reserve,repeat} runs/scale-{full,zero}-dev{1,2}; do
     if [[ ! -s "$root/config.json" ]]; then continue; fi
