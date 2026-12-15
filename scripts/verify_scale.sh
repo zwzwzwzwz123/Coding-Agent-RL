@@ -35,8 +35,12 @@ if [[ -f results/scale-reserve/summary.json ]]; then
     python3 scripts/reserve.py --offline
     python3 scripts/scale_behavior.py reserve
 fi
+if [[ -f results/scale-repeat/summary.json ]]; then
+    python3 scripts/scale_repeat.py offline
+    python3 scripts/scale_behavior.py repeat
+fi
 all=()
-for root in runs/dev-{original,focused,guided} runs/scale-{full,zero,short,aligned,reserve} runs/scale-{full,zero}-dev{1,2}; do
+for root in runs/dev-{original,focused,guided} runs/scale-{full,zero,short,aligned,reserve,repeat} runs/scale-{full,zero}-dev{1,2}; do
     if [[ ! -s "$root/config.json" ]]; then continue; fi
     name="${root##*/}"
     all+=("$name")

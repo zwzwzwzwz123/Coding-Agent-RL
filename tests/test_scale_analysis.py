@@ -125,3 +125,15 @@ def test_progress_is_disjoint_and_repeat_tasks_are_not_double_counted():
     assert (stats["updated"], stats["independent_updated"], stats["trained"]) == (3,2,8)
     assert stats["inverse_token_concentration"] == pytest.approx(2)
     assert aggregate([])["largest_task_token_fraction"] is None
+
+
+def test_second_evaluation_seed_retains_task_unit():
+    from scale_repeat import joined, cost
+    sample = dict(task="repo__x-1", policy="locked", seed=4, passed=[1,0,0,0], seconds=100)
+    other = dict(sample,seed=5,passed=[0,0,1,1])
+    initial = {"full":[sample]}
+    assert joined(initial, {"full":[other]})["full"] == [dict(task=sample["task"],passed=sample["passed"]+other["passed"])]
+    assert cost(initial) == (100,420)
+    for bad in (sample, dict(other,policy="different"), dict(other,task="bad")):
+        with pytest.raises(AssertionError):
+            joined(initial,{"full":[bad]})
