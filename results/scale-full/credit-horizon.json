@@ -1,14 +1,14 @@
 {
-  "tokens": 56237,
-  "actions": 949,
-  "backward_tokens": 13253,
-  "lag5_tokens": 4266,
-  "lag5_verification_tokens": 4064,
-  "verification_before_first_edit_tokens": 8040,
-  "positive_tokens": 11787,
-  "negative_tokens": 1466,
-  "max_lag": 13,
-  "net_token_mass_abs": 292.47404540655646,
-  "sum_absolute_lag_mass": 313.6061721376901,
-  "lag5_absolute_mass_fraction": 0.2152780063926788
+  "tokens": 93247,
+  "actions": 1655,
+  "backward_tokens": 27513,
+  "lag5_tokens": 10328,
+  "lag5_verification_tokens": 9343,
+  "verification_before_first_edit_tokens": 15208,
+  "positive_tokens": 22878,
+  "negative_tokens": 4635,
+  "max_lag": 14,
+  "net_token_mass_abs": 546.2629853222973,
+  "sum_absolute_lag_mass": 659.8447730334345,
+  "lag5_absolute_mass_fraction": 0.25361587738824
 }

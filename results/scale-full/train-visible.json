@@ -5,14 +5,14 @@
     "base_commit",
     "problem_statement"
   ],
-  "groups": 60,
+  "groups": 84,
   "totals": {
-    "turns": 4437,
-    "edits": 387,
-    "public_runs": 280,
-    "exact": 4425,
-    "attempts": 360,
-    "other_public_variation": 12
+    "turns": 6018,
+    "edits": 578,
+    "public_runs": 424,
+    "exact": 5998,
+    "attempts": 504,
+    "other_public_variation": 20
   },
   "differences": [
     {
@@ -20,7 +20,7 @@
       "sample": 1,
       "turn": 6,
       "original_hash": "889f7ef7fd34ea0b29082945abfee8b3183507b45b32a7e9a1f034579fc8eaf7",
-      "replay_hash": "ee3c91eca44561f75e2201dc1028bc0cde45c6a71b599c79c12f778eb0c3405d",
+      "replay_hash": "0f052e63e0c99c9bca47ecde609d533136451d475b8f093652812fc1117901a7",
       "original_exit": "pytest exit 0",
       "replay_exit": "pytest exit 0"
     },
@@ -29,7 +29,7 @@
       "sample": 2,
       "turn": 5,
       "original_hash": "f58d4feddf62fc129063f9516b1ed821074d0761a289a880231a0eca0c5af01a",
-      "replay_hash": "f4539f6895e08544396e9bf9e17cdffb628de327d0497554a2721b92b73cceb2",
+      "replay_hash": "db7d7b14e0ffb4e585689723b7abcfdc7cafa135161ad289e2275b92b93f5962",
       "original_exit": "pytest exit 0",
       "replay_exit": "pytest exit 0"
     },
@@ -38,7 +38,7 @@
       "sample": 2,
       "turn": 8,
       "original_hash": "13e2890306740b03fbb0ced2f8725667f47b018d197e005876f53fea6948d3b6",
-      "replay_hash": "d48baaa0652ec48d89c8d1b589fc08558ea95f391fc9e1c1c0de78abd80d7023",
+      "replay_hash": "b284e4ddcd5d1f20e1a4bf7fc168b3f6bcb27a96104d7af800f6b2a6c0d82116",
       "original_exit": "pytest exit 0",
       "replay_exit": "pytest exit 0"
     },
@@ -47,7 +47,7 @@
       "sample": 3,
       "turn": 6,
       "original_hash": "b904576934bccade95f7ecd350c49616229ec8be9a3416f34bffa93aa6e6da59",
-      "replay_hash": "e034849e67ced8c2f4c5706a7dbf45300422250099213c021f7d39af7b7e4bbd",
+      "replay_hash": "ab147680073e57d8bb8df20e78798825851f5087bd6ba64077bd7b879ea6a5f9",
       "original_exit": "pytest exit 0",
       "replay_exit": "pytest exit 0"
     },
@@ -56,61 +56,25 @@
       "sample": 4,
       "turn": 7,
       "original_hash": "f703647fb31eb4848daa1e78be0263a330380b334c3c8eb619a7bed9283507d7",
-      "replay_hash": "2d842e109237159156d8de7c78994f51060a4e2e67b458dfb59e221d7b9ef9b7",
+      "replay_hash": "4865a66de398421dc370b2a70bfb0bf962da6484e18c0a797e2e2705e0e45a7a",
       "original_exit": "pytest exit 0",
       "replay_exit": "pytest exit 0"
     },
     {
-      "group": "train-00-023-pypa__packaging-734",
-      "sample": 3,
-      "turn": 7,
-      "original_hash": "9a004d60b61bd3cfa038679628fd6e520e3a9a6f7267ae46fd6cf3499be7a8ab",
-      "replay_hash": "430d437714361a57007e736fa458696747e6fc5ebc7c84a1da5fbcb3e080b40e",
-      "original_exit": "pytest exit 0",
-      "replay_exit": "pytest exit 0"
-    },
-    {
-      "group": "train-00-030-pyomo__pyomo-3541",
+      "group": "train-00-047-sdv-dev__rdt-661",
       "sample": 1,
       "turn": 10,
-      "original_hash": "c3b7253768123605d3c6bb84e07ec7fa3f440be7455c5d5a9460e5b10f3703cd",
-      "replay_hash": "1d395b5b6d77f32665f4d15f82b61b46323f4b1b17a54f76ee65d305d7db992d",
-      "original_exit": "pytest exit 0",
-      "replay_exit": "pytest exit 0"
-    },
-    {
-      "group": "train-00-030-pyomo__pyomo-3541",
-      "sample": 2,
-      "turn": 13,
-      "original_hash": "c3b7253768123605d3c6bb84e07ec7fa3f440be7455c5d5a9460e5b10f3703cd",
-      "replay_hash": "6a741b817f2bb2b3ddca2e88865a5c35528f8f56270aeff9f52adfa2d4ddf75a",
-      "original_exit": "pytest exit 0",
-      "replay_exit": "pytest exit 0"
-    },
-    {
-      "group": "train-00-037-yt-project__unyt-72",
-      "sample": 2,
-      "turn": 5,
-      "original_hash": "30ae063b77b04eefd6c86608b4587c9823044bcb3542b2dd88119c786aedf3e3",
-      "replay_hash": "e223ceeae05ed53c618b4da9305738fa2a84dc83814b9dfc1371e7911ffd19a6",
-      "original_exit": "pytest exit 0",
-      "replay_exit": "pytest exit 0"
-    },
-    {
-      "group": "train-00-037-yt-project__unyt-72",
-      "sample": 3,
-      "turn": 11,
-      "original_hash": "30ae063b77b04eefd6c86608b4587c9823044bcb3542b2dd88119c786aedf3e3",
-      "replay_hash": "50d5d73b04716a1249a9108e5d613473d85d85f31ab6ed7407b178e408644e53",
-      "original_exit": "pytest exit 0",
-      "replay_exit": "pytest exit 0"
+      "original_hash": "51b997bbc9e6ac09c6c2cbdb13bff30981b64c06136751c96d99f7274374d3c7",
+      "replay_hash": "55e758dd020f8281c15c22e14fa7708beaeb52a2c9936573b28682ceb872ae3e",
+      "original_exit": "pytest exit 1",
+      "replay_exit": "pytest exit 1"
     },
     {
       "group": "train-00-047-sdv-dev__rdt-661",
       "sample": 2,
       "turn": 7,
       "original_hash": "8e6cdb41a185b89403c8bf7a68d3a39a2da9ec297256cce8201174445a9d2c9d",
-      "replay_hash": "b7c8901b76111bccddee1b27b295fbf305c5c298c22b775929c25baa2d681276",
+      "replay_hash": "9c0a977d026fd69280519e6ffcab7db903f751dcbfa2a56959fc6fcc4b78d8df",
       "original_exit": "pytest exit 0",
       "replay_exit": "pytest exit 0"
     },
@@ -119,9 +83,117 @@
       "sample": 6,
       "turn": 11,
       "original_hash": "8712f1e5729e29dcddadaf536732611db24131629726b61510f2d75c4600dd17",
-      "replay_hash": "6d663b574149060f3c3886e155d137c13024d481d835caf12c8e4ddd844645dd",
+      "replay_hash": "a14a04eb6bccca1dffaa0be485938454e14bbd2f5bb44a922dd077a7e18e0429",
       "original_exit": "pytest exit 0",
       "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-028-mpmath__mpmath-854",
+      "sample": 3,
+      "turn": 8,
+      "original_hash": "2db32c469fbcf3271d13bbead42de34e62df96312d0b1f408ae7b7fcaacb8235",
+      "replay_hash": "e804576e8740600ceaca73a24a0c79d6b9cade82931a0711ccee768c9594cec6",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-028-mpmath__mpmath-854",
+      "sample": 4,
+      "turn": 7,
+      "original_hash": "d1f783cf836076003620a840adbf9e3cf25669ef463bdbb66f343ce274a151b8",
+      "replay_hash": "eba283ea786ec10885fb4db796af03d10b3849081ef8f23a49ea4162b48f193c",
+      "original_exit": "pytest exit 1",
+      "replay_exit": "pytest exit 1"
+    },
+    {
+      "group": "train-01-033-pyomo__pyomo-2504",
+      "sample": 4,
+      "turn": 11,
+      "original_hash": "c3cf41f6a135638eebb6746a524f132a0406b737d289fa8514d1d543a0ff3ce7",
+      "replay_hash": "03893cfab2b0e05ff5c069e68b92ad55bbac578718d38656c150330c2643b58a",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-033-pyomo__pyomo-2504",
+      "sample": 5,
+      "turn": 11,
+      "original_hash": "88ee1a5f834f0b6dfa6674eeb666d38368122da1a95dcd21f14186716ca36059",
+      "replay_hash": "03893cfab2b0e05ff5c069e68b92ad55bbac578718d38656c150330c2643b58a",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-015-sdv-dev__rdt-832",
+      "sample": 2,
+      "turn": 9,
+      "original_hash": "532d947e989f6043dec867f921ba5ebd21f097da0293b02042aed38ce537679d",
+      "replay_hash": "22cc196684271932da5debda8a3e61688e2e8e796db8741307aadc3cede55388",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-015-sdv-dev__rdt-832",
+      "sample": 4,
+      "turn": 14,
+      "original_hash": "b5437a26c893f52342975d8c717f8ad128444794f88be781334af688020fb464",
+      "replay_hash": "0964f07af69ea71c1cde47f8e9c1f14c9d9fcc5e8326900771774bcb2027d4fc",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-015-sdv-dev__rdt-832",
+      "sample": 5,
+      "turn": 10,
+      "original_hash": "3a41208d18ac2d405940aa2f6a5cb7590f8ef57b83d6ec3ef4444172124bcae5",
+      "replay_hash": "c66a43905dce960b2778c4939a8d217a54b80d7a48088c7fc03f77b73ec6a3eb",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-037-yt-project__unyt-72",
+      "sample": 1,
+      "turn": 5,
+      "original_hash": "30ae063b77b04eefd6c86608b4587c9823044bcb3542b2dd88119c786aedf3e3",
+      "replay_hash": "b30cc88da89d9b33e00a6d5b4ecf290ffc600845dac20e845a9d723e650df3cb",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-037-yt-project__unyt-72",
+      "sample": 2,
+      "turn": 9,
+      "original_hash": "30ae063b77b04eefd6c86608b4587c9823044bcb3542b2dd88119c786aedf3e3",
+      "replay_hash": "965ae46c6786931d110e42307ffea94bb3d793b22926289ff367810b92357ece",
+      "original_exit": "pytest exit 0",
+      "replay_exit": "pytest exit 0"
+    },
+    {
+      "group": "train-01-004-pypa__packaging-499",
+      "sample": 5,
+      "turn": 5,
+      "original_hash": "153cd984880adabe8ab019e1f9bebf100192c1728188f21b3a542f858ec41553",
+      "replay_hash": "e75223766e17199420aca92a6952e94efeeba8d377d826c49bcfbe716c57ea55",
+      "original_exit": "pytest exit 1",
+      "replay_exit": "pytest exit 1"
+    },
+    {
+      "group": "train-01-004-pypa__packaging-499",
+      "sample": 5,
+      "turn": 13,
+      "original_hash": "6974f632fa17a42097b396da7c8f02dc983340e5809f20684b9461e14d1851ad",
+      "replay_hash": "2c943e45b0758542a5f4677901d2ff66300875b76971c1cefaa5092cf1466f07",
+      "original_exit": "pytest exit 1",
+      "replay_exit": "pytest exit 1"
+    },
+    {
+      "group": "train-01-046-amaranth-lang__amaranth-1434",
+      "sample": 6,
+      "turn": 5,
+      "original_hash": "05cd08c6cc1caa25c229567e7743c27fdcc3b08ecace303d7cd1264e9434092c",
+      "replay_hash": "ad153811cb9826dc0785200b2946b95730dced2be5af4500983bd74b3a631ce9",
+      "original_exit": "pytest exit 1",
+      "replay_exit": "pytest exit 1"
     }
   ]
 }
