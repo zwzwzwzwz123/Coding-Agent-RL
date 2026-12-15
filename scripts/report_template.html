@@ -28,6 +28,17 @@ tbody tr:last-child td{border:0}tbody tr:hover,tbody .focus{background:var(--tin
 .summary strong{color:var(--pass)}
 #design{margin:8px 0 12px}#comparisons{margin:8px 0}
 #comparisons table{white-space:normal}#comparisons tr>*:last-child{font-variant-numeric:tabular-nums}
+.keyline{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:13px;margin-top:9px}
+#quality{margin:16px 0 12px}#quality h3{font-size:16px;margin:0 0 6px}
+.narrow{display:none}
+#quality th,#quality td{padding:8px 9px}
+.jump{display:flex;gap:6px 20px;flex-wrap:wrap;font-size:14px;margin-top:16px}
+a{color:var(--pass);text-underline-offset:4px}
+section{scroll-margin-top:15px}
+summary,button,select{cursor:pointer}
+.muted{color:var(--muted)}
+.stability{padding:14px 0 8px}
+.stability p+p{margin-top:8px}
 .delta{display:block;font-size:14px;font-weight:600}
 #horizon{margin-top:10px}.controls label{min-width:0}
 .dots{display:inline-flex;gap:4px;align-items:center}.dot{font:600 12px/19px ui-monospace,monospace;text-align:center;width:19px;border-radius:50%;color:var(--muted);background:var(--bg)}
@@ -52,6 +63,10 @@ footer{margin-top:40px;padding-top:15px;border-top:2px solid var(--fg);color:var
  #matrix .many .dot{width:clamp(10px,3.15vw,15px)}
  #matrix .many tr>*:first-child{width:25%}
  #comparisons td,#comparisons th{font-size:12px;padding:6px 4px}
+ #comparisons .delta{font-size:11px}
+ #quality th,#quality td{font-size:12px;padding:6px 3px}
+ #quality table{white-space:normal}
+ .narrow{display:inline}.wide{display:none}
  #question td,#question th{padding:6px 5px;font-size:12px}
  #question tr>*:nth-child(5),#question tr>*:nth-child(7){display:none}
 }
@@ -62,26 +77,31 @@ footer{margin-top:40px;padding-top:15px;border-top:2px solid var(--fg);color:var
 <main>
 <header><div class="overline">SWE-MILE　/　QWEN3.5-4B　/　LORA</div>
 <h1>训练后，哪些问题修好了？</h1>
-<p>在训练仓库之外，每道题独立尝试四次。只有待修测试全部通过、既有测试无回归，才记为成功。</p></header>
-<section><span class="number">01　/　留出评估</span><h2>同一组问题，逐题配对</h2>
+<p>在训练仓库之外，每道题按同一配置尝试四次。只有待修测试全部通过、既有测试无回归，才记为成功。</p>
+<nav class="jump" aria-label="报告章节"><a href="#evaluation">配对成绩</a><a href="#by-task">逐题复查</a><a href="#training">实际更新</a><a href="#case-study">信用回传示例</a></nav></header>
+<section id="evaluation"><span class="number">01　/　留出评估</span><h2>同一组问题，逐题配对</h2>
 <div class="controls"><label>比较条件<select id="study"></select></label><label>题目范围<select id="scope"></select></label><label>统计口径<select id="metric"><option value="avg">四次平均</option><option value="first">第一次尝试</option><option value="any">四次至少一次</option></select></label></div>
 <p id="design" class="note"></p>
 <div id="summary" aria-live="polite"></div><div id="comparisons"></div><p class="note" id="uncertainty"></p>
-<details open><summary>逐题结果</summary><div class="details"><span class="note">每格从左至右为第 1 至 4 次尝试，✓ 通过，× 未通过。选择题号可查看测试计数。</span></div>
+<div id="quality" aria-live="polite"></div>
+<details id="sensitivity" hidden><summary>按仓库重采样与逐仓库剔除</summary><div class="scroll" id="clusters"></div><p class="note">仅针对四次平均。按仓库整体重采样时，同一仓库的所有任务一起保留，仍按任务等权计算。仓库等权列将每个仓库先取平均。区间和逐个剔除的范围均以百分点表示。</p></details>
+<details id="secondary" hidden><summary>固定策略的补充对照</summary><div id="extras" class="stability"></div></details>
+<details open id="by-task"><summary>逐题结果</summary><div class="details"><span class="note">每格从左至右为第 1 至 4 次尝试，✓ 通过，× 未通过。选择题号可查看测试计数。</span></div>
 <div id="matrix" class="matrix"></div><div class="question" id="question" aria-live="polite"></div></details>
 <details><summary>怎么理解这些数字</summary><p>四次平均给每道题相同的权重。四次至少一次需要测试判分器判断哪次成功，单次提交无法保证达到这一水平。区间按题配对重采样 20,000 次，同仓库相关性和训练种子波动仍可能影响结果。</p>
 <p>额外行为检查发现 Click #2417 中，删除自定义命令类设置的补丁也能通过指定测试。首轮 full01 在该题过测的三次尝试里有两次没有保留自定义类。补充检查不改变表内分数。</p></details>
 </section>
-<section><span class="number">02　/　训练记录</span><h2>哪些采样组实际更新了策略？</h2>
+<section id="training"><span class="number">02　/　训练记录</span><h2>哪些采样组实际更新了策略？</h2>
 <div id="train" class="scroll"></div><p class="note">独立更新题只统计实际贡献梯度的题目，每题只计一次。同题终奖有差异时才更新。限轮成功会折扣奖励，所以全部过测的组也可能被保留。</p>
 <details><summary>回传影响了多远的动作？</summary>
 <div class="controls"><label>训练实验<select id="run"></select></label></div>
 <p id="horizon" aria-live="polite"></p><div id="lags" class="scroll"></div><p class="note">距离为当前动作与后续事件相隔的轮次。每行统计该距离上势差非零且回传权重非零的回复 token。同一动作可受到不同距离的影响，各行不能直接相加。</p></details></section>
-<section><span class="number">03　/　真实轨迹</span><h2>第十步引入的回归怎样影响第九步？</h2>
+<section id="case-study"><span class="number">03　/　真实轨迹</span><h2>第十步引入的回归怎样影响第九步？</h2>
 <p>PyPika #96 第 2 条轨迹在第九步修好全部测试，随后一次编辑让 1 条旧测试失败。调整 λ 可重算同一轨迹的逐步优势，模型权重和修复率保持不变。</p>
 <div class="controls"><label>未来势差回传权重 λ　<output id="value" for="lambda">0.20</output><input type="range" id="lambda" min="0" max="0.4" step="0.01" value="0.20"></label><button id="zero">关闭回传</button><button id="paper">论文设定</button></div>
 <div id="effect" aria-live="polite"></div><div class="scroll proof" id="proof"></div>
 <details><summary>查看最后两次编辑</summary><pre id="actions"></pre></details></section>
+<section id="gradient" hidden><span class="number">04　/　同批梯度</span><h2>去掉远期信用，第一步梯度会差多少？</h2><div id="gradient-metrics"></div></section>
 <footer>单卡 RTX 6000D · SWE-rebench V2 Python 子集 · 模型仅接收公开工作区反馈 · 训练集与评估集不共享仓库</footer>
 </main>
 <script type="application/json" id="payload">__MILE_RESULTS__</script>
@@ -97,6 +117,48 @@ const table = (caption, headers, rows) => '<table aria-label="'+caption+'"><thea
 function options(el, keys){el.replaceChildren(...keys.map(k=>new Option(k,k)))}
 const dots = a=>'<span class="dots">'+a.map((r,j)=>'<span class="dot '+(r[0]?'yes':'')+'" aria-label="第'+(j+1)+'次'+(r[0]?'通过':'未通过')+'">'+(r[0]?'✓':'×')+'</span>').join("")+'</span>';
 let selected="pallets__click-2369";
+const bounds = values=>values.map(x=>fmt(x*100)).join(" 至 ");
+function quality(rows,keys) {
+ const covered=rows.filter(t=>t.covered);
+ if(!covered.length){$("quality").replaceChildren();return}
+ const counts=keys.map(k=>{
+   const records=covered.flatMap(t=>t.attempts[k]), passes=records.filter(r=>r[0]), both=passes.filter(r=>r[8]===1);
+   const outside=rows.filter(t=>!t.covered).flatMap(t=>t.attempts[k]).filter(r=>r[0]).length;
+   return [names[k],passes.length+" / "+records.length,both.length+" / "+records.length,passes.length-both.length,outside];
+ });
+ $("quality").innerHTML="<h3>过测后，换一组输入再检查</h3>"+
+ '<p class="note">额外行为测试覆盖 '+covered.length+" / "+rows.length+" 道共同有效题。前两列仅统计覆盖的任务，未覆盖的成功另列。这里始终按尝试计数。</p>"+
+ table("额外行为检查",["策略","指定通过","两项均过","额外失败","未覆盖成功"],counts);
+}
+function stability(pairs,s,metric){
+ const rows=[];
+ if(metric==="avg")for(const [label,a,b] of pairs){
+   const direct=s.paired[a+"_minus_"+b], d=direct||s.paired[b+"_minus_"+a];
+   if(!d||!d.repo_cluster_interval)continue;
+   const sign=direct?1:-1;
+   const vals=Object.values(d.leave_one_repo_out||{}).map(x=>x*sign);
+   const ci=direct?d.repo_cluster_interval:[-d.repo_cluster_interval[1],-d.repo_cluster_interval[0]];
+   rows.push([label,d.num_repos,bounds(ci),fmt(d.repo_macro_delta*100*sign),vals.length?bounds([Math.min(...vals),Math.max(...vals)]):"—"]);
+ }
+ $("sensitivity").hidden=!rows.length;
+ $("clusters").innerHTML=rows.length?table("仓库稳健性",["对照","仓库数","仓库聚类 95% 区间","仓库等权","逐个剔除范围"],rows):"";
+}
+function additional(){
+ const output=[];
+ if(data.repeat){
+  const d=data.repeat;
+  output.push("<p>新增 10 题各使用两个评估种子，共用同一套训练权重。每题合并 8 次尝试，按 10 道题配对。</p>"+
+   '<div class="scroll">'+table("两评估种子合并",["策略","指定通过","平均修复率","至少一次"],Object.entries(d.metrics).map(([k,r])=>[names[k],r.solved_attempts+" / "+r.attempts,pct(r.avg_rate),r.solved_any+" / "+r.tasks]))+'</div>');
+ }
+ if(data.interaction){
+  const d=data.interaction;
+  output.push("<p>同一对策略在长预算和短预算下的修复率差。交互项等于长预算差减短预算差，数值均为百分点。这是主集上的补充分析。</p>"+
+   '<div class="scroll">'+table("预算交互",["策略差","短预算","长预算","交互项","按题 95% 区间"],Object.entries(d.contrasts).map(([k,r])=>[k.split("_minus_").map(key=>names[key]).join(" − "),fmt(r.short_delta*100),fmt(r.long_delta*100),fmt(r.delta_avg*100),bounds(r.paired_interval)]))+'</div>');
+ }
+ $("secondary").hidden=output.length===0;
+ $("extras").innerHTML=output.join("");
+}
+additional();
 function render(){
  const grid=data.studies[$("study").value][$("scope").value], s=grid.summary, m=s.metrics, keys=Object.keys(m), metric=$("metric").value;
  const target=keys.includes("guided")?"guided":"full";
@@ -104,7 +166,7 @@ function render(){
  const score=k=>metric==="avg"?[m[k].solved_attempts,m[k].attempts]:[m[k]["solved_"+metric],m[k].tasks];
  $("summary").innerHTML='<div class="scroll">'+table("配对评估",["策略","通过 / 总数","修复率","生成 token","轮数"],keys.map(k=>[names[k],score(k).join(" / "),'<span class="rate">'+pct(value(k))+'</span>',m[k].generated.toLocaleString(),m[k].turns]))+'</div><div class="summary">'+names[target]+'相对原始模型　<strong>'+fmt(diff*100)+' 个百分点</strong></div>';
  const detail=s.config;
- $("design").textContent="工具 "+detail.scaffold+" · 每次最多 "+detail.turns+" 轮 · 单步 "+detail.max_new+" token · 上下文 "+detail.context.toLocaleString()+" token · 采样温度 "+detail.eval_temperature+(keys.includes("short")?"。原始短预算另用 10 轮、384 输出和 8,192 上下文。":"。");
+ $("design").textContent="工具 "+detail.scaffold+" · 每次最多 "+detail.turns+" 轮 · 单步 "+detail.max_new+" token · 上下文 "+detail.context.toLocaleString()+" token · 采样温度 "+detail.eval_temperature+" · 评估种子 "+detail.eval_seed+(keys.includes("short")?"。原始短预算另用 10 轮、384 输出和 8,192 上下文。":"。");
  const pairs=keys.includes("guided")?[["新接口下的训练","guided","base"],["原策略切到新接口后与基线之差","full","base"],["两种训练接口之差","guided","full"]]:[["整体强化学习","full","base"],["无回传训练","noback","base"],["回传增量","full","noback"],["推理预算","base","short"]];
  const effects=pairs.filter(([label,a,b])=>keys.includes(a)&&keys.includes(b)).map(([label,a,b])=>{
    const d=s.paired[a+"_minus_"+b],rev=s.paired[b+"_minus_"+a],delta=d||rev;
@@ -118,6 +180,8 @@ function render(){
  $("comparisons").innerHTML=table("效应拆分",["配对差","百分点",...(metric==="avg"?["按题 95% 区间","改善 / 退步 / 持平"]:[])],effects);
  $("uncertainty").textContent="共同有效 "+s.common+" / "+s.intended+" 题，环境异常 "+s.environment_errors.length+" 次。"+(metric==="avg"?"区间覆盖零时，小样本下仍可能没有净收益。":"区间和逐题胜负仅列于四次平均口径。");
  const rows=grid.tasks;
+ quality(rows,keys);
+ stability(pairs,s,metric);
  if(!rows.some(r=>r.task===selected))selected=rows[0].task;
  const title=t=>t.split("__")[1].replace(/-(\d+)$/," #$1");
  $("matrix").innerHTML=table("逐题四次尝试",["任务",...keys.map(k=>names[k])],rows.map((r,i)=>['<button class="row-button" data-row="'+i+'">'+escapeText(title(r.task))+'</button>',...keys.map(k=>dots(r.attempts[k]))]));
@@ -125,8 +189,9 @@ function render(){
  function inspect(i){
    const item=rows[i];selected=item.task;
    $("matrix").querySelectorAll("button").forEach(b=>{const on=Number(b.dataset.row)===i;b.closest("tr").classList.toggle("focus",on);b.setAttribute("aria-pressed",String(on))});
-   const items=keys.flatMap(k=>item.attempts[k].map(([ok,f,F,p,P,t,e,z],j)=>[names[k]+" · "+(j+1),ok?"通过":"未通过",f+" / "+F,p+" / "+P,z,t,e?"是":"否"]));
-   $("question").innerHTML="<b>"+escapeText(title(item.task))+"</b>　"+escapeText(item.issue)+'<div class="scroll">'+table("测试明细",["策略 · 次序","结果","待修通过","旧测试保持","缺失","轮数","有改动"],items)+'</div>';
+   const checked="covered" in item;
+   const items=keys.flatMap(k=>item.attempts[k].map(([ok,f,F,p,P,t,e,z,extra],j)=>[names[k]+" · "+(j+1),ok?"通过":"未通过",f+" / "+F,p+" / "+P,z,t,e?"是":"否",...(checked?[!item.covered?"未覆盖":!ok?"—":extra?"通过":"未通过"]:[])]));
+   $("question").innerHTML="<b>"+escapeText(title(item.task))+"</b>　"+escapeText(item.issue)+'<div class="scroll">'+table("测试明细",["策略 · 次序","结果","待修通过","旧测试保持","缺失","轮数","有改动",...(checked?["额外测试"]:[])],items)+'</div>';
  }
  $("matrix").querySelectorAll("button").forEach(b=>b.onclick=()=>inspect(Number(b.dataset.row)));
  inspect(rows.findIndex(r=>r.task===selected));
@@ -150,6 +215,12 @@ function credit(){
 }
 $("lambda").oninput=credit;$("zero").onclick=()=>{$("lambda").value=0;credit()};$("paper").onclick=()=>{$("lambda").value=.2;credit()};credit();
 $("actions").textContent=data.actions.slice(-2).map((s,i)=>"第 "+(i+9)+" 步\n"+JSON.parse(s).new).join("\n\n");
+if(data.gradient){
+ const d=data.gradient.design,m=data.gradient.result.metrics;
+ $("gradient").hidden=false;
+ $("gradient-metrics").innerHTML="<p>同一个初始模型、同一训练题的 "+d.turns+" 个动作和 "+d.tokens.toLocaleString()+" 个回复 token。只改变优势，比较裁剪和 Adam 更新之前的 LoRA 梯度。</p>"+
+ '<div class="scroll">'+table("同批梯度差异",["回传方式","梯度范数","与完整梯度的距离 / 完整范数","方向余弦"],[["full","完整回传"],["near_only","仅回传 1 至 4 步"],["noback","关闭回传"],["duplicate","原样复算"]].map(([key,label])=>[label,m[key].norm.toFixed(6),key==="full"?"—":(m[key].relative_to_full*100).toFixed(4)+"%",key==="full"?"—":m[key].cosine.toFixed(7)]))+'</div><p class="note">相隔至少 5 步的信号影响了 '+d.lag5_tokens+' 个 token。梯度变化反映学习信号如何进入训练，不能推断留出任务上的修复收益。</p>';
+}
 </script>
 </body>
 </html>

@@ -42,6 +42,46 @@ def standard(folder, suffix=""):
     return panel(s,csv_rows(root/"tasks.csv"),csv_rows(root/"attempts.csv"))
 
 
+def add_behavior(grid, *studies):
+    """Add outcomes only where a fixed extra test exists. Preserve the primary verdict."""
+    root = DEST/"scale-behavior"
+    if not all((root/(stage+"-summary.json")).is_file() for stage in studies):
+        return grid
+    covered = set(read(root/"battery.json")["checked"])
+    verdicts = {}
+    for stage in studies:
+        path = root/(stage+"-attempts.csv")
+        for r in csv_rows(path) if path.exists() else []:
+            ident = (r["task"],r["model"],int(r["attempt"]))
+            assert ident not in verdicts
+            verdicts[ident] = int(r["extra_passed"]) if r["extra_passed"] else None
+    for task in grid["tasks"]:
+        t = task["task"]
+        task["covered"] = t in covered
+        for label, attempts in task["attempts"].items():
+            for i, attempt in enumerate(attempts,1):
+                key = (t,label,i)
+                assert (key in verdicts) == bool(attempt[0])
+                if attempt[0]:
+                    assert task["covered"] == (verdicts[key] is not None)
+                attempt.append(verdicts.get(key))
+    return grid
+
+
+def fresh_panel():
+    """Join the 10 new primary and 9 disjoint supplemental tasks without counting the short arm."""
+    fresh = read(DEST/"scale-reserve/fresh.json")["fresh"]
+    primary = DEST/"scale-study"
+    supplement = DEST/"scale-reserve"
+    tasks = [r for r in csv_rows(primary/"tasks.csv") if r["partition"]=="new"]
+    tasks += csv_rows(supplement/"tasks.csv")
+    assert len(tasks) == len({r["task"] for r in tasks}) == 19
+    details = csv_rows(primary/"attempts.csv")+csv_rows(supplement/"attempts.csv")
+    cfg = read(supplement/"summary.json")["config"]
+    errors = [dict(task=r["task"],model=k) for r in tasks for k in fresh["metrics"] if r[k]==""]
+    return add_behavior(panel(dict(fresh,config=cfg,environment_errors=errors),tasks,details),"study","reserve")
+
+
 def scale(folder):
     source = DEST/folder
     stats = read(source/"summary.json")
@@ -53,7 +93,7 @@ def scale(folder):
         selected = [r for r in tasks if part=="all" or r["partition"]==part]
         problem = [x for x in stats["environment_errors"] if x["task"] in {r["task"] for r in selected}]
         summary = dict(stats[part],config=cfg,environment_errors=problem)
-        result[label]=panel(summary,selected,details)
+        result[label]=add_behavior(panel(summary,selected,details),folder.removeprefix("scale-"))
     return result
 
 
@@ -65,7 +105,12 @@ def build_report(draft=False):
         if (DEST/"scale-matched/summary.json").exists():
             datasets["扩展实验 · 对齐更新次数"] = scale("scale-matched")
         if (DEST/"scale-reserve/summary.json").exists():
-            datasets["扩展实验 · 额外仓库"] = {"补充 9 题":standard("scale-reserve")}
+            datasets["扩展实验 · 新仓库"] = {"合并 19 题":fresh_panel(),
+                                          "补充 9 题":add_behavior(standard("scale-reserve"),"reserve")}
+        if (DEST/"scale-repeat/combined.json").exists():
+            datasets["扩展实验 · 第二评估种子"] = {"新增 10 题":add_behavior(standard("scale-repeat"),"repeat")}
+        if (DEST/"scale-interaction/summary.json").exists():
+            datasets["扩展实验 · 短预算复测"] = {"全部 32 题":add_behavior(standard("scale-short-study"),"short")}
     sections = [("paired","首轮 · 原始接口"), ("guided","首轮 · 公开测试接口"),
                 ("replicated","首轮 · 第二个种子"), ("matched01","首轮 · 对齐更新次数"),
                 ("matched02","第二个种子 · 对齐更新次数")]
@@ -91,6 +136,10 @@ def build_report(draft=False):
         train[name]=record
     data = dict(studies=datasets,training=train,credit=regression["rows"],actions=regression["actions"],
                 scale=has_scale,variant="draft" if draft else "final")
+    for field,file in (("interaction","scale-interaction/summary.json"),
+                       ("repeat","scale-repeat/combined.json"),("gradient","ablation-scale-full/gradient.json")):
+        if (DEST/file).exists():
+            data[field] = read(DEST/file)
     payload = json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
     html = (ROOT/"scripts/report_template.html").read_text(encoding="utf8")
     assert html.count("__MILE_RESULTS__")==1

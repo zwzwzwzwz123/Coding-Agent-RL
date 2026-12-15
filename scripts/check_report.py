@@ -19,11 +19,16 @@ def check(browser, path, width, dark=False):
             page.locator("#scope").select_option(index=j)
             for value in ("first","any","avg"):
                 page.locator("#metric").select_option(value)
-                assert "NaN" not in page.locator("#summary").inner_text()
+                content = page.locator("main").inner_text()
+                assert not any(token in content for token in ("NaN","undefined","[object Object]"))
                 assert page.locator("#comparisons tbody tr").count()>=1
+                if page.locator("#quality table").count():
+                    assert page.locator("#quality tbody tr").count()==page.locator("#summary tbody tr").count()
+                assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth")
             page.locator("#matrix button").last.click()
             assert page.locator("#matrix .focus").count()==1
             assert page.locator("#question tbody tr").count()==page.locator("#summary tbody tr").count()*4
+            assert page.locator("#question th").count()==(8 if page.locator("#quality table").count() else 7)
             assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth")
             assert not errors,errors
             cases+=1
@@ -35,6 +40,14 @@ def check(browser, path, width, dark=False):
     assert "0.00000" in page.locator("#effect").inner_text()
     page.locator("#paper").click()
     assert "-0.00410" in page.locator("#effect").inner_text()
+    for name in ("sensitivity","secondary"):
+        page.locator("#study").select_option(index=0)
+        if page.locator("#"+name).is_visible():
+            page.locator("#"+name+" summary").click()
+            assert page.locator("#"+name+" tbody tr").count()
+            assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth")
+    if page.locator("#gradient").is_visible():
+        assert page.locator("#gradient tbody tr").count()==4
     assert not errors,errors
     assert cases
     print(f"width {width}, {cases} panels, all metrics and credit controls passed")
