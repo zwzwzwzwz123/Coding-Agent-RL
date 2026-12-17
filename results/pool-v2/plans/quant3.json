@@ -1,0 +1,68 @@
+{
+  "label": "quant3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-quant2",
+  "rows": [
+    {
+      "id": "pennylaneai__pennylane-7164",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "211ecd48744a6e35daae2b89a676a1eb6803d4ef",
+      "cohort": "retained"
+    },
+    {
+      "id": "pennylaneai__pennylane-6821",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "893198a07c738c150753457f3cdf79ecac70e140",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "pennylaneai__pennylane-6738",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "8d33455821351e8aba8631173e5adc87847c59d5",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "pennylaneai__pennylane-4343",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "c627a5df976d4205520ba9614b93daeb1a9c535c",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pennylaneai__pennylane-4663",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "4c3ab729c0715c0a78a0e9b3454a650f0e7e7096",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pennylaneai__pennylane-5851",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "9b3060fd56e1e65a0d69a27b8a13583ce716a538",
+      "cohort": "retained"
+    },
+    {
+      "id": "pennylaneai__pennylane-7671",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "32b5fd9f50a7226e649f9641eb40573fa6ce6bdd",
+      "cohort": "retained"
+    },
+    {
+      "id": "pennylaneai__pennylane-4899",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "0ae06ae8712524cb46a7e295148a86e93efafb49",
+      "cohort": "retained"
+    },
+    {
+      "id": "pennylaneai__pennylane-4441",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "e3e85aa82df2a811ad59b11215a3d22a8f6f1c01",
+      "cohort": "retained"
+    },
+    {
+      "id": "pennylaneai__pennylane-5582",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "ea0107d15a2794dbe7772d89edd18a99b9b1e664",
+      "cohort": "retained"
+    }
+  ]
+}

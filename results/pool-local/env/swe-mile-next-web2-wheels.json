@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next-web1",
+  "parent_sha256": "3d39b316d36b3cc7a636f84b17485abaa5a682fab0e806a94285067c0722aed4",
+  "pins": [
+    "jsonschema-spec==0.1.2",
+    "lazy-object-proxy==1.7.1",
+    "openapi-schema-validator==0.3.4",
+    "openapi-spec-validator==0.5.1",
+    "pathable==0.4.3",
+    "rfc3339-validator==0.1.4"
+  ],
+  "wheels": {
+    "jsonschema_spec-0.1.2-py3-none-any.whl": "1e525177574c23ae0f55cd62382632a083a0339928f0ca846a975a4da9851cec",
+    "lazy_object_proxy-1.7.1-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "fd45683c3caddf83abbb1249b653a266e7069a09f486daa8863fb0e7496a9fdb",
+    "openapi_schema_validator-0.3.4-py3-none-any.whl": "34fbd14b7501abe25e64d7b4624a9db02cde1a578d285b3da6f34b290cdf0b3a",
+    "openapi_spec_validator-0.5.1-py3-none-any.whl": "4a8aee1e45b1ac868e07ab25e18828fe9837baddd29a8e20fdb3d3c61c8eea3d",
+    "pathable-0.4.3-py3-none-any.whl": "cdd7b1f9d7d5c8b8d3315dbf5a86b2596053ae845f056f57d97c0eefff84da14",
+    "rfc3339_validator-0.1.4-py2.py3-none-any.whl": "24f6ec1eda14ef823da9e36ec7113124b39c04d50a4d3d3a3c2859577e7791fa"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "label": "frames1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-frames1",
+  "rows": [
+    {
+      "id": "aeye-lab__pymovements-614",
+      "repo": "aeye-lab/pymovements",
+      "base_commit": "c8d4f36a718b088115491a3972424d9ac48f2410",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "capitalone__datacompy-404",
+      "repo": "capitalone/datacompy",
+      "base_commit": "5ab81a14c59728c7ed338a855d1a94c7c1425259",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "koaning__scikit-lego-736",
+      "repo": "koaning/scikit-lego",
+      "base_commit": "7f2cc5cd7fd38100761dc88f23178fa37cb34c38",
+      "cohort": "retained"
+    },
+    {
+      "id": "narwhals-dev__narwhals-1715",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "798bff2f83d573b2b28b71b065a4a50e773cdabf",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "narwhals-dev__narwhals-1869",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "364a6256c0c57abae825a0c070fa4c19d6430d82",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2128",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "923f122f501772a71512d015ec14d9f34cf51e34",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2156",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "3103b20afc1a523137f74003478c77a9debc2781",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2176",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "bc93ca0e92430d0f3c05292e2e7a0c52fa935734",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2224",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "209e4e674276aa589fa51ee629ac3b193124e95c",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2372",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "7ae5a8ceb68096d12ea5f91fe01db0d0fe1b8f2a",
+      "cohort": "retry-setup"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "label": "uid1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-identity",
+  "rows": [
+    {
+      "id": "pytest-dev__pyfakefs-903",
+      "repo": "pytest-dev/pyfakefs",
+      "base_commit": "98f27359c99d755042f37b8f5542e3bc81f41dda",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pytest-dev__pyfakefs-916",
+      "repo": "pytest-dev/pyfakefs",
+      "base_commit": "95b2de37ae7ea2cde50b23dfd657938a4cf60d25",
+      "cohort": "prior-easy"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "label": "light1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-light1",
+  "rows": [
+    {
+      "id": "alteryx__woodwork-1594",
+      "repo": "alteryx/woodwork",
+      "base_commit": "10b59f10ee00ab37efd42075bf58b35feb72b697",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "alteryx__woodwork-1862",
+      "repo": "alteryx/woodwork",
+      "base_commit": "762e08f787c9af8cd29d0fde0d481d5bd3a5570d",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "astropenguin__xarray-dataclasses-4",
+      "repo": "astropenguin/xarray-dataclasses",
+      "base_commit": "78a13f8226a41365fb16baa531721df474feee1a",
+      "cohort": "retained"
+    },
+    {
+      "id": "astropenguin__xarray-dataclasses-8",
+      "repo": "astropenguin/xarray-dataclasses",
+      "base_commit": "2b125c7729eed6d290de0ed70e1f6db36101d54a",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "gtalarico__pyairtable-250",
+      "repo": "gtalarico/pyairtable",
+      "base_commit": "b06baa6a1f48fb4588003f306a38b9072ab58084",
+      "cohort": "retained"
+    },
+    {
+      "id": "ipython__traitlets-274",
+      "repo": "ipython/traitlets",
+      "base_commit": "146cef48cac8620838500049d65eb51d98f9e522",
+      "cohort": "retained"
+    },
+    {
+      "id": "ipython__traitlets-332",
+      "repo": "ipython/traitlets",
+      "base_commit": "6de87c05f03ea3b53eba65e081122d2c5ee2634b",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "ipython__traitlets-517",
+      "repo": "ipython/traitlets",
+      "base_commit": "8b20889da69f5d22485d61609043f8e633dea144",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "ncar__geocat-comp-571",
+      "repo": "NCAR/geocat-comp",
+      "base_commit": "9ccf3e0cb4575c11f41288cdc95a0a8f6f3875ac",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "networkx__networkx-3072",
+      "repo": "networkx/networkx",
+      "base_commit": "5b491d1f9c0325b10d794fe65c0747a96cd51519",
+      "cohort": "retained"
+    },
+    {
+      "id": "networkx__networkx-3365",
+      "repo": "networkx/networkx",
+      "base_commit": "d35b211b64def881b55b812c6b10bbeb5ce0d440",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "networkx__networkx-3366",
+      "repo": "networkx/networkx",
+      "base_commit": "8095ad5a2f244d7bfe465996157cbe7d1b6bb402",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pypa__build-218",
+      "repo": "pypa/build",
+      "base_commit": "d8a30a316e5c66cd418d7789bfca7c4aa04de687",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pypsa__linopy-438",
+      "repo": "PyPSA/linopy",
+      "base_commit": "a57d24be104dfcdbf316ee68f9b89d06ca30795f",
+      "cohort": "retained"
+    },
+    {
+      "id": "qiime2__qiime2-484",
+      "repo": "qiime2/qiime2",
+      "base_commit": "8e12ba718411dd1816516079c9b8133035e788be",
+      "cohort": "retained"
+    },
+    {
+      "id": "stac-utils__pystac-client-338",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "00e4c98ea3900ed0babccecb1fd7c29d89fb25a2",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "xgcm__xgcm-515",
+      "repo": "xgcm/xgcm",
+      "base_commit": "9d9fb9fd3548b48fffa47034759e3a7ac1b484b7",
+      "cohort": "retained"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "label": "pyana3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-pyana3",
+  "rows": [
+    {
+      "id": "quora__pyanalyze-738",
+      "repo": "quora/pyanalyze",
+      "base_commit": "988feac8e52b196b9c7d7c7a1067589114c6fe83",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "quora__pyanalyze-658",
+      "repo": "quora/pyanalyze",
+      "base_commit": "7f8b07a3e902a96706a0829e7fba119206136fb8",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "quora__pyanalyze-427",
+      "repo": "quora/pyanalyze",
+      "base_commit": "e836b43aa95fb5f47b5f09ac7e444c31ad4b4ce4",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "quora__pyanalyze-465",
+      "repo": "quora/pyanalyze",
+      "base_commit": "da91b27849e4b4a651b64cfa0f260748a9d59c32",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "quora__pyanalyze-564",
+      "repo": "quora/pyanalyze",
+      "base_commit": "a35629a8d821c5d1ce43efc26105c16b265efa99",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-749",
+      "repo": "quora/pyanalyze",
+      "base_commit": "0977bb7f0f6b7929608403f5cb3fbce17b7d2e4d",
+      "cohort": "retained"
+    },
+    {
+      "id": "quora__pyanalyze-688",
+      "repo": "quora/pyanalyze",
+      "base_commit": "d5545a35c82d25e86f62d3956571b9903f7f4a34",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

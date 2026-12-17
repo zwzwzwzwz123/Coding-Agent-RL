@@ -1,0 +1,50 @@
+{
+  "label": "psyclone2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-psyclone",
+  "rows": [
+    {
+      "id": "stfc__psyclone-2230",
+      "repo": "stfc/PSyclone",
+      "base_commit": "fd61e6f51f974de6da10a1d2e72595b4c4bd0d29",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "stfc__psyclone-2309",
+      "repo": "stfc/PSyclone",
+      "base_commit": "f54db944ef167dc11300d4baaf9c3bfdd113684f",
+      "cohort": "retained"
+    },
+    {
+      "id": "stfc__psyclone-2361",
+      "repo": "stfc/PSyclone",
+      "base_commit": "62f1bbc5f004a404804914a24d0908f6d6d1a6ca",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "stfc__psyclone-2363",
+      "repo": "stfc/PSyclone",
+      "base_commit": "70da6a7a4e771017a0a3370c65c57b00a41746e1",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "stfc__psyclone-2545",
+      "repo": "stfc/PSyclone",
+      "base_commit": "2d2566df54b0c98a0b181a0002c48478fbc4d9a7",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "stfc__psyclone-2645",
+      "repo": "stfc/PSyclone",
+      "base_commit": "4560b8be726ea97f603e51e27779251f73c89d8a",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "stfc__psyclone-3029",
+      "repo": "stfc/PSyclone",
+      "base_commit": "70a0a9c3f0b039f5f2dc8c0c77c4f7209937772f",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

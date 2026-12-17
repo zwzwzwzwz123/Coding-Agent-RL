@@ -1,0 +1,39 @@
+{
+  "name": "swe-mile-next-v2-net2",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-net2.json": "0efee18d8e57ccdf8d9b522d1487c36d89041c72a25a6ba315a3113c971e0c80",
+    "results/pool-v2/env/swe-mile-next-v2-net2-wheels.json": "a0571296201827f0e9e8ad9b678bd2f311cb53dc9064c5750c9193d8a1f8727c",
+    "artifacts/pool-local/wheels/voluptuous-0.12.1-py3-none-any.whl": "8ace33fcf9e6b1f59406bfaf6b8ec7bcc44266a9f29080b4deb4fe6ff2492386",
+    "results/pool-v2/env/swe-mile-next-v2-net.json": "a53d310dcaa9adda96d080d6b8a6c16eb92adc3beed467f3fbb5b8de76fb483f",
+    "results/pool-v2/env/swe-mile-next-v2-net-wheels.json": "52d07993d41fa8a6170d28b5f0383cc9fe439092221f6531d2b3e4e8511df4dc",
+    "artifacts/pool-v2/deb/python3-netifaces_0.11.0-1build2_amd64.deb": "16b1b3c4bd161843fe4c823a4f3064f5e8b11d58227f2a033790bccdb5752335",
+    "results/pool-v2/env/swe-mile-next-v2-xknx2.json": "3e5b2e66d53ea9cd9302a481fcf2e1e33351c16d617c55fc9369d8df9975b6e7",
+    "results/pool-v2/env/swe-mile-next-v2-xknx2-wheels.json": "6652e40edc80f94aff7da52852360f16d879f5c2add3a7aa3b2ae4a2a13b5d9a",
+    "artifacts/pool-local/wheels/async_timeout-4.0.3-py3-none-any.whl": "7405140ff1230c310e51dc27b3145b9092d659ce68ff733fb0cefe3ee42be028",
+    "results/pool-v2/env/swe-mile-next-v2-xknx.json": "92be17d25044c4c7015ee2df33956d4f425cb66b6ef8daa1cf19445f3aebfc06",
+    "results/pool-v2/env/swe-mile-next-v2-xknx-wheels.json": "68f9539700461117c67f0c018fe432d5c5b08ebce077ec3e2f7f960403980b28",
+    "artifacts/pool-local/wheels/cffi-1.16.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "e4108df7fe9b707191e55f33efbcb2d81928e10cea45527879a4749cbe472614",
+    "artifacts/pool-local/wheels/cryptography-42.0.8-cp39-abi3-manylinux_2_28_x86_64.whl": "9c0c1716c8447ee7dbf08d6db2e5c41c688544c61074b54fc4564196f55c25a7",
+    "artifacts/pool-local/wheels/ifaddr-0.2.0-py3-none-any.whl": "085e0305cfe6f16ab12d72e2024030f5d52674afad6911bb1eee207177b8a748",
+    "artifacts/pool-local/wheels/pycparser-2.22-py3-none-any.whl": "c3702b6d3dd8c7abc1afa565d7e63d53a1d0bd86cdc24edd75470f4de499cfcc",
+    "artifacts/pool-local/wheels/pytest_asyncio-0.23.8-py3-none-any.whl": "50265d892689a5faefb84df80819d1ecef566eb3549cf915dfb33569359d1ce2",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-v2/profiles/swe-mile-next-v2-net2.json": "2faec306fdb02e0f6a7a8bd2b23f9a971cab457624b065ec32b7cdee64bff911"
+  },
+  "deps": {
+    "files": 21583,
+    "sha256": "c3d3f4da1877c2f646d32ea5778078057df8f80d41bb08b400af7f4029456893"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {
+    "pytest": [
+      "-p",
+      "pytest_asyncio.plugin"
+    ]
+  }
+}

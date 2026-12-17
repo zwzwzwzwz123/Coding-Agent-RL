@@ -1,0 +1,38 @@
+{
+  "label": "robot1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-robot",
+  "rows": [
+    {
+      "id": "marketsquare__robotframework-robocop-1374",
+      "repo": "MarketSquare/robotframework-robocop",
+      "base_commit": "271e73253a70710cc80374128efa9eabb549b5f2",
+      "cohort": "retained"
+    },
+    {
+      "id": "robotframework__seleniumlibrary-1431",
+      "repo": "robotframework/SeleniumLibrary",
+      "base_commit": "405786bd59f0c02c8d3595b2c8b52b926b41596c",
+      "cohort": "retained"
+    },
+    {
+      "id": "marketsquare__robotframework-robocop-1094",
+      "repo": "MarketSquare/robotframework-robocop",
+      "base_commit": "a0086d1e86f28ee42d32f903602268fd8829f789",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "marketsquare__robotframework-robocop-775",
+      "repo": "MarketSquare/robotframework-robocop",
+      "base_commit": "2752d814c58c07b39c652f576d01dc9e2e77e88e",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "marketsquare__robotframework-robocop-1030",
+      "repo": "MarketSquare/robotframework-robocop",
+      "base_commit": "cf5ef7e085e958fa6fb5e58b25065cfcfb3ae223",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

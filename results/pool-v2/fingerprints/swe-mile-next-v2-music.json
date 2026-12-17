@@ -1,0 +1,23 @@
+{
+  "name": "swe-mile-next-v2-music",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-music.json": "646e34371cd8d8e6fc298327037c7b926fe4881464827e35cafa49183e8439b9",
+    "results/pool-v2/env/swe-mile-next-v2-music-wheels.json": "54bff50bcb19a9e1484f5493fd9de867c176af9c1de9c9b40adc08b08ba63bb5",
+    "artifacts/pool-local/wheels/chardet-5.2.0-py3-none-any.whl": "e1cf59446890a00105fe7b7912492ea04b6e6f06d4b742b2c788469e34c82970",
+    "artifacts/pool-local/wheels/jsonpickle-3.0.4-py3-none-any.whl": "04ae7567a14269579e3af66b76bda284587458d7e8a204951ca8f71a3309952e",
+    "artifacts/pool-local/wheels/more_itertools-10.3.0-py3-none-any.whl": "ea6a02e24a9161e51faad17a8782b92a0df82c12c1c8886fec7f0c3fa1a1b320",
+    "artifacts/pool-local/wheels/webcolors-1.13-py3-none-any.whl": "29bc7e8752c0a1bd4a1f03c14d6e6a72e93d82193738fa860cbff59d0fcc11bf",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 21473,
+    "sha256": "a97e2a06cd29637a2f80ae8be5867248d331c75ea903b9a3f42132f50ebb856c"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+[
+  [
+    "leg3",
+    "py39",
+    [
+      "neogeny__tatsu-67",
+      "neogeny__tatsu-103",
+      "neogeny__tatsu-83",
+      "neogeny__tatsu-97",
+      "neogeny__tatsu-32",
+      "neogeny__tatsu-275",
+      "neogeny__tatsu-35",
+      "neogeny__tatsu-101"
+    ],
+    2
+  ],
+  [
+    "psy2",
+    "swe-mile-next-psyclone",
+    [
+      "stfc__psyclone-2124",
+      "stfc__psyclone-3037",
+      "stfc__psyclone-2508",
+      "stfc__psyclone-2342"
+    ],
+    2,
+    420,
+    2
+  ]
+]

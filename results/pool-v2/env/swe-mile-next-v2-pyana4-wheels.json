@@ -1,0 +1,16 @@
+{
+  "parent": "swe-mile-next-v2-pyana3",
+  "parent_sha256": "927161a96b61cef46dcfe26f92adfe69e5c69e92d2cc35900b61b7bc873ae6aa",
+  "pins": [],
+  "wheels": {},
+  "remove": [],
+  "omitted": [],
+  "sources": {
+    "codemod==1.0.0": {
+      "package": "codemod",
+      "url": "https://files.pythonhosted.org/packages/9b/e3/cb31bfcf14f976060ea7b7f34135ebc796cde65eba923f6a0c4b71f15cc2/codemod-1.0.0.tar.gz#sha256=06e8c75f2b45210dd8270e30a6a88ae464b39abd6d0cab58a3d7bfd1c094e588",
+      "path": "artifacts/pool-v2/sources/codemod-1.0.0.tar.gz",
+      "sha256": "06e8c75f2b45210dd8270e30a6a88ae464b39abd6d0cab58a3d7bfd1c094e588"
+    }
+  }
+}

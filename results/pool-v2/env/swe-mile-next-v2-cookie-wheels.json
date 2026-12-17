@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-types1",
+  "parent_sha256": "c2f9d08e68569ad844c13c63fcb8a86183b0a1d730121b465fbdb33a72f8e8b1",
+  "pins": [
+    "whichcraft==0.6.1"
+  ],
+  "wheels": {
+    "whichcraft-0.6.1-py2.py3-none-any.whl": "deda9266fbb22b8c64fd3ee45c050d61139cd87419765f588e37c8d23e236dd9"
+  }
+}

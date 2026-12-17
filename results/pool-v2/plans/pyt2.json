@@ -1,0 +1,26 @@
+{
+  "label": "pyt2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-pyt2",
+  "rows": [
+    {
+      "id": "pytask-dev__pytask-142",
+      "repo": "pytask-dev/pytask",
+      "base_commit": "f35b1842a4e25fe5d944e57a02c83450849bf774",
+      "cohort": "retained"
+    },
+    {
+      "id": "pytask-dev__pytask-289",
+      "repo": "pytask-dev/pytask",
+      "base_commit": "3d11837fa6a5991b09691b55c6cb0f081ec1fa64",
+      "cohort": "retained"
+    },
+    {
+      "id": "pytask-dev__pytask-138",
+      "repo": "pytask-dev/pytask",
+      "base_commit": "edcdc248102d03eb4d8524441e9a52c35323be6a",
+      "cohort": "prior-easy"
+    }
+  ]
+}

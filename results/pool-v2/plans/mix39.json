@@ -1,0 +1,68 @@
+{
+  "label": "mix39",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-sci39",
+  "rows": [
+    {
+      "id": "conda__conda-8184",
+      "repo": "conda/conda",
+      "base_commit": "8eeb1bba428cceb56c6dae120c51e35b3332b854",
+      "cohort": "retained"
+    },
+    {
+      "id": "hoburg__gpkit-791",
+      "repo": "hoburg/gpkit",
+      "base_commit": "b69d8561417958d0035f728715a9338ee2057ae4",
+      "cohort": "retained"
+    },
+    {
+      "id": "kennethreitz__pipenv-976",
+      "repo": "kennethreitz/pipenv",
+      "base_commit": "b1be8f7290c1816c851fa4506d4613be719cc0a8",
+      "cohort": "retained"
+    },
+    {
+      "id": "kubernetes-client__python-2050",
+      "repo": "kubernetes-client/python",
+      "base_commit": "2f546b9dcbf92cbeb123d15e23bcc4e343ef0db6",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "mila-udem__fuel-192",
+      "repo": "mila-udem/fuel",
+      "base_commit": "3112e2ac2078657d82a8aeb3e536774185a160c4",
+      "cohort": "retained"
+    },
+    {
+      "id": "nengo__nengo-1550",
+      "repo": "nengo/nengo",
+      "base_commit": "35db7e6861a22b8fc8dd3101a3d622e74ff09946",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "nipy__nibabel-750",
+      "repo": "nipy/nibabel",
+      "base_commit": "e7e3668e52eda7869bafd43f0cda462800ee37f0",
+      "cohort": "retained"
+    },
+    {
+      "id": "quantum-tii__qibo-410",
+      "repo": "Quantum-TII/qibo",
+      "base_commit": "463ceebc39597ccc61e9e737b3c435a6f2d78eb6",
+      "cohort": "retained"
+    },
+    {
+      "id": "rigetticomputing__pyquil-115",
+      "repo": "rigetticomputing/pyquil",
+      "base_commit": "81295df27adabaf1c44429d1f5c2f89db9eea045",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "yelp__bravado-core-240",
+      "repo": "Yelp/bravado-core",
+      "base_commit": "0bdda91f9160ac232fe02e8eb5bc89f4253c3685",
+      "cohort": "retained"
+    }
+  ]
+}

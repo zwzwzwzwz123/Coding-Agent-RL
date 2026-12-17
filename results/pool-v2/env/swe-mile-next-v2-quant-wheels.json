@@ -1,0 +1,30 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "astunparse==1.6.3",
+    "autograd==1.7.0",
+    "autoray==0.6.12",
+    "cachetools==5.5.0",
+    "diastatic-malt==2.15.2",
+    "gast==0.6.0",
+    "rustworkx==0.15.1",
+    "semantic-version==2.10.0",
+    "termcolor==2.4.0",
+    "tomlkit==0.13.2",
+    "wheel==0.44.0"
+  ],
+  "wheels": {
+    "astunparse-1.6.3-py2.py3-none-any.whl": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8",
+    "autograd-1.7.0-py3-none-any.whl": "49680300f842f3a8722b060ac0d3ed7aca071d1ad4d3d38c9fdadafdcc73c30b",
+    "autoray-0.6.12-py3-none-any.whl": "3ed7a4abcec052bcbb4f0447c426d0a0b9b9fa03ab71e76eaa77747ca43ac3e2",
+    "cachetools-5.5.0-py3-none-any.whl": "02134e8439cdc2ffb62023ce1debca2944c3f289d66bb17ead3ab3dede74b292",
+    "diastatic_malt-2.15.2-py3-none-any.whl": "85429257b356030f101c31b2c7d506c4829f21bd865aed796766f900d7908407",
+    "gast-0.6.0-py3-none-any.whl": "52b182313f7330389f72b069ba00f174cfe2a06411099547288839c6cbafbd54",
+    "rustworkx-0.15.1-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "7e5f4156f46fa03177c9b0580450eab87786063495d48b457762a5bdd20c55e2",
+    "semantic_version-2.10.0-py2.py3-none-any.whl": "de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177",
+    "termcolor-2.4.0-py3-none-any.whl": "9297c0df9c99445c2412e832e882a7884038a25617c60cea2ad69488d4040d63",
+    "tomlkit-0.13.2-py3-none-any.whl": "7a974427f6e119197f670fbbbeae7bef749a6c14e793db934baefc1b5f03efde",
+    "wheel-0.44.0-py3-none-any.whl": "2376a90c98cc337d18623527a97c31797bd02bad0033d41547043a1cbfbe448f"
+  }
+}

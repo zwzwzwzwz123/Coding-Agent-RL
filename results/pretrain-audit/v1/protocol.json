@@ -1,0 +1,28 @@
+{
+  "version": "verified-v1",
+  "attempts": 6,
+  "min_valid": 5,
+  "controlled_partial": "confirmed_edit_syntax_only",
+  "outcome": "frozen",
+  "loss": "accepted_response_tokens",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "v2": "4da7ac458b97f3f8a4c8c02ac56908e2c7d25bbe8d8ec3576d3b7cf98273df2a",
+  "files": {
+    "scripts/verified_controller.py": "a513805265586cfc4da847dcd984791407feb60874a4ea7240a79a87d289fa7f",
+    "mile/validity.py": "1b4adabe4dc54b8c92d6999a0db0f0c0ba60a5d1e6beb3319d849be661987538",
+    "mile/verified_rollout.py": "8cb62928206dd747a4bddd82d333c4d97cac7b0c366e42b3efffbc3c6297c868",
+    "mile/target_identity.py": "7c0dea70268914a13a713804ea2f25b379c88381a6b5387ef34c1ce0d0766cdd",
+    "scripts/optimization.py": "001a6a3e4e1005537e41df36f7a451b68b2268c6deaf1c6d17edd4380eb17a99",
+    "SWE-MILE/rllm/rewards/milestone_reward.py": "5a5e223ce95ca50cd21a1439bb303eef7c1f774f41f16f8f30ab944ec7628395",
+    "SWE-MILE/rllm/harnesses/action_event.py": "9f014b5ca786844c3252b68d6d3cc7377f8636a2974547f6542065d703eb13a9",
+    "SWE-MILE/rllm/trainer/dynamic_sampling.py": "b233b96b37270b8d52b8b0ac7a2a9dd73d2a3ec45e1a64e8d4d859dd222c4a15",
+    "SWE-MILE/rllm/trainer/algorithms/rl_algo.py": "47287c0a95a83bf42814350eb5cdaefa60802816891b46eeb95ff56996dcb051",
+    "SWE-MILE/rllm/data/swerebench_v2_builder.py": "b124a94447bdc4582e0d484dba8b8f000b695fbd2352533c68b2b9e0d7419ed8"
+  },
+  "release": "202a988f26f02bf9ec1572480d10497f46816fe3306e16b3b052174539340a1c",
+  "target_identity": "unique_f2p_complete_p2p_members",
+  "configs": {
+    "full": "2ebe919e1e8a54a6de2b2167d120549b36b7f89f60d4f5c9942dd9cbf188f2de",
+    "zero": "ed80ad3d0b933dc29cc38468c1ba19d6a6874e0634bc5c5f47c71260103090b4"
+  }
+}

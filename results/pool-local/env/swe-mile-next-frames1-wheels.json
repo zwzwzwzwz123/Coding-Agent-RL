@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "polars==1.21.0",
+    "pyarrow==18.1.0"
+  ],
+  "wheels": {
+    "polars-1.21.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "bbecddca35c57efde99070517db5d2c63d4c6d0e3c992123ba3be93e86e7bfac",
+    "pyarrow-18.1.0-cp310-cp310-manylinux_2_28_x86_64.whl": "3c35813c11a059056a22a3bef520461310f2f7eea5c8a11ef9de7062a23f8d56"
+  }
+}

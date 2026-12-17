@@ -1,0 +1,9 @@
+{
+  "plan": "558b66d772b10b12e3107644524afc2aaf4d707041bb5eada71e189f17de2626",
+  "environment": "swe-mile-next-web1",
+  "dependencies": "3d39b316d36b3cc7a636f84b17485abaa5a682fab0e806a94285067c0722aed4",
+  "python": "3.10.12",
+  "sandbox": "bcb442abd48385438e04849af328200be2b3660c39ee54f30afda47017f0487d",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "tools": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c"
+}

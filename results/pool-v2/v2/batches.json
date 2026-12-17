@@ -1,0 +1,3467 @@
+{
+  "aio1": {
+    "start": "2026-12-15T23:26:17+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/aio1.json",
+      "sha256": "185af517c70c5bd5509edfc7198003157fbaf68fe7b335625b1430de8c3a8964"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/aio1.json",
+      "sha256": "4d43ea96e104650ba72f6c90c9c2640dcc3686924d02ecedb77294e94f80fc82"
+    },
+    "env": "swe-mile-next-v2-aio2",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2,
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0,
+    "screen_seconds": 35.759,
+    "worker_seconds": 43.511,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "aio2": {
+    "start": "2026-12-16T00:02:14+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/aio2.json",
+      "sha256": "919a7fca2e509fcca7163067f39d80ae12366a0dc5e6a331b25f40ba6fc8bbe5"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/aio2.json",
+      "sha256": "4271db68138619605b79c068b4ea5556766246cb28fb655e50ac1d33cda6fb92"
+    },
+    "env": "swe-mile-next-v2-aio2",
+    "planned": 5,
+    "statuses": {
+      "archive-unavailable": 4,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 199.047,
+    "screen_seconds": 5.845,
+    "worker_seconds": 0.608,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "aio3": {
+    "start": "2026-12-16T00:24:01+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/aio3.json",
+      "sha256": "71bb9fa4c841b6500ed7a9894b1c3684b6c1b0709534c1491d795188f3835bdf"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/aio3.json",
+      "sha256": "6ce7a933fc1dc6c3577ae2d980b3428a43f181e8da5a9d945d694963c95446b4"
+    },
+    "env": "swe-mile-next-v2-aio3",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "missing-dependency": 1,
+      "tri-state-contract-failure": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 29.569,
+    "worker_seconds": 40.391,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "aio4": {
+    "start": "2026-12-16T00:29:18+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/aio4.json",
+      "sha256": "4e43471789f5ba3b64ffa72d23bf0f470bb2993ebff32b36909abae760efaf08"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/aio4.json",
+      "sha256": "c70f47b394574bbd88c3bfc0fa8d8b81cc2929b8faab03bea0931de11e1d9e41"
+    },
+    "env": "swe-mile-next-v2-aio4",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 4.139,
+    "worker_seconds": 0.487,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "api1": {
+    "start": "2026-12-15T23:54:44+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/api1.json",
+      "sha256": "8250ca741150961d086d0d24db9c2d649d2d35e05b275f4463c65aa80d194f73"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/api1.json",
+      "sha256": "d4852a0becedb99acbc91ce87ce62f0467665ef9f5fad662291233f9b2c1233f"
+    },
+    "env": "swe-mile-next-web3",
+    "planned": 6,
+    "statuses": {
+      "excluded": 5,
+      "strict": 1
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 4,
+      "strict": 1,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 29.203,
+    "screen_seconds": 9.553,
+    "worker_seconds": 9.157,
+    "strict_per_screen_min": 6.281,
+    "selected_per_fetch_screen_hour": 92.889
+  },
+  "api2": {
+    "start": "2026-12-15T23:57:12+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/api2.json",
+      "sha256": "c30891269bac0adf99061b66b8751d280cc4c1a6f306e4d8194bed3a45c559c2"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/api2.json",
+      "sha256": "366b5d31ca97585f3a3ba01994d32f0bd74a364dcb8e28fd57f0f7d88af51211"
+    },
+    "env": "swe-mile-next-v2-api",
+    "planned": 4,
+    "statuses": {
+      "strict": 2,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 2,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 12.099,
+    "worker_seconds": 12.139,
+    "strict_per_screen_min": 9.918,
+    "selected_per_fetch_screen_hour": 595.091
+  },
+  "bandit1": {
+    "start": "2026-12-15T23:57:48+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/bandit1.json",
+      "sha256": "a19fe98daa50410b76f6030ca0e138133031ed0d85407adeb69ced9664efe58f"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/bandit1.json",
+      "sha256": "bd3e7ad7542426f5534955229770a5864fffe8abd2f119b49a882117aedc1192"
+    },
+    "env": "swe-mile-next-v2-bandit",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 5.921,
+    "worker_seconds": 3.29,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "bio1": {
+    "start": "2026-12-15T23:48:03+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/bio1.json",
+      "sha256": "10978f44838a2b29b6789e4ef47f7df0d1504498c8b4a6e8339476155ee8501a"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/bio1.json",
+      "sha256": "9a93677ce1b4902929e530d60a844720df85646996ae670331d61c83b6dcc94c"
+    },
+    "env": "swe-mile-next-v2-bio",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 9.203,
+    "screen_seconds": 15.196,
+    "worker_seconds": 17.755,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "boto1": {
+    "start": "2026-12-16T00:13:29+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/boto1.json",
+      "sha256": "9374894e1d7d022c0ba7f510ac0e123ea6da0313861b72725e606bfcd25c1904"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/boto1.json",
+      "sha256": "487afdb17f073080a67b8d95c469eba0d2bf4ab05e79475d37c5d2eb779c12c6"
+    },
+    "env": "swe-mile-next-v2-boto39",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.108,
+    "worker_seconds": 3.365,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "boto2": {
+    "start": "2026-12-16T00:29:20+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/boto2.json",
+      "sha256": "65c70cca53b68e6c6bf29f90ce6419202fc6bb33f5181cf9e23c14602d76f195"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/boto2.json",
+      "sha256": "889f731b29da4ba6d0c4d61475a64aae95f69e871520e6811e98e888ae17af12"
+    },
+    "env": "swe-mile-next-v2-boto38",
+    "planned": 3,
+    "statuses": {
+      "strict": 3
+    },
+    "diagnoses": {
+      "strict": 3
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 107.687,
+    "screen_seconds": 27.309,
+    "worker_seconds": 38.687,
+    "strict_per_screen_min": 6.591,
+    "selected_per_fetch_screen_hour": 53.335
+  },
+  "boto3": {
+    "start": "2026-12-16T00:35:55+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/boto3.json",
+      "sha256": "2bcd072ba74f2de366def489005ff2c4959ef7541f6ce730a4ca14fddf82c77d"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/boto3.json",
+      "sha256": "14266d8ec1c28f26a4ce82c265408440907cb40287f7e3d487c7a72a05bebec3"
+    },
+    "env": "swe-mile-next-v2-boto38",
+    "planned": 5,
+    "statuses": {
+      "strict": 4,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 4,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 270.985,
+    "screen_seconds": 27.452,
+    "worker_seconds": 44.22,
+    "strict_per_screen_min": 8.743,
+    "selected_per_fetch_screen_hour": 36.189
+  },
+  "cfn1": {
+    "start": "2026-12-15T23:22:52+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cfn1.json",
+      "sha256": "03ce1a76ab69d575b365aa0f6d0e0a45aaea3928adf81e8b846318f88b2b9f92"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cfn1.json",
+      "sha256": "8938efd24f60d3dfb6a1a20925a014ab959487060bafeb3186144a0f2b5ee635"
+    },
+    "env": "swe-mile-next-v2-cfn",
+    "planned": 3,
+    "statuses": {
+      "strict": 1,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 1,
+      "missing-dependency": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0,
+    "screen_seconds": 39.08,
+    "worker_seconds": 40.536,
+    "strict_per_screen_min": 1.535,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "cfn2": {
+    "start": "2026-12-15T23:25:27+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cfn2.json",
+      "sha256": "681a5b25c5fa67a5aa369c58d4ac91540908d50cf71b7ca8b2208d61d6c60359"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cfn2.json",
+      "sha256": "cd501630ffabd88595be83afdf4d69bd3320f71af2ed9355456a6b898a9371f2"
+    },
+    "env": "swe-mile-next-v2-cfn2",
+    "planned": 4,
+    "statuses": {
+      "strict": 4
+    },
+    "diagnoses": {
+      "strict": 4
+    },
+    "qualified_in_v2_pool": 4,
+    "fetch_seconds": 2.703,
+    "screen_seconds": 82.393,
+    "worker_seconds": 141.767,
+    "strict_per_screen_min": 2.913,
+    "selected_per_fetch_screen_hour": 169.221
+  },
+  "cfn3": {
+    "start": "2026-12-15T23:27:41+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cfn3.json",
+      "sha256": "70e4ee670d52f8adab3ae253bdf6468d379bc62dbfc1a1eeaf722fc0fa682c89"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cfn3.json",
+      "sha256": "598e28c4ee689dae3188479f0001704b0ffb5d8f40c5986a4e28bcd35d57dfd8"
+    },
+    "env": "swe-mile-next-v2-cfn2",
+    "planned": 10,
+    "statuses": {
+      "strict": 10
+    },
+    "diagnoses": {
+      "strict": 10
+    },
+    "qualified_in_v2_pool": 6,
+    "fetch_seconds": 8.141,
+    "screen_seconds": 166.595,
+    "worker_seconds": 318.883,
+    "strict_per_screen_min": 3.602,
+    "selected_per_fetch_screen_hour": 123.615
+  },
+  "cloudlib1": {
+    "start": "2026-12-16T00:38:23+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cloudlib1.json",
+      "sha256": "58499285a5815e56be50e585b18d699cfe30148d007b6ba3e3c2ad72b75096c8"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cloudlib1.json",
+      "sha256": "06432d5db5d65bb8aac2dbc9c259302ecff97423ed41aedfb425342eea02b817"
+    },
+    "env": "swe-mile-next-v2-bio",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 1,
+      "sandbox-or-permission-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 137.688,
+    "screen_seconds": 4.61,
+    "worker_seconds": 1.335,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "cookie1": {
+    "start": "2026-12-16T00:09:09+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cookie1.json",
+      "sha256": "11f22231fd5cbf21430521efe4f8a9907e43312b31ab0ad2badb8f9ae0e14958"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cookie1.json",
+      "sha256": "deb69bd412048af898aacaea0bd3c01cd11ff01b73c456b10f58cc850532fd8c"
+    },
+    "env": "swe-mile-next-v2-cookie",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.033,
+    "worker_seconds": 5.97,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "cur1": {
+    "start": "2026-12-15T23:46:57+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cur1.json",
+      "sha256": "81b761c69ec6db60a6bc1aed368b4ffadafad6cf630106c53a16c5ab78cfa892"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cur1.json",
+      "sha256": "83d1e1f6494132618ebdd72faea37e2d1e79ceabdb4ed96da5d999170de46d14"
+    },
+    "env": "swe-mile-next-v2-cur",
+    "planned": 4,
+    "statuses": {
+      "strict": 2,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 2,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 1.016,
+    "screen_seconds": 33.825,
+    "worker_seconds": 35.914,
+    "strict_per_screen_min": 3.548,
+    "selected_per_fetch_screen_hour": 206.653
+  },
+  "cur2": {
+    "start": "2026-12-15T23:53:39+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cur2.json",
+      "sha256": "2103f1dc6756b003d169906d32337babb527c5e9e82f9ace2a81e4f8af99b5ec"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cur2.json",
+      "sha256": "6e3a323c2cca8f58dc8bb735e3acb7f9340d51ba9973b0dfe916629e6f82b90c"
+    },
+    "env": "swe-mile-next-v2-cur",
+    "planned": 7,
+    "statuses": {
+      "excluded": 6,
+      "strict": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 6,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 91.906,
+    "screen_seconds": 33.243,
+    "worker_seconds": 34.426,
+    "strict_per_screen_min": 1.805,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "cur3": {
+    "start": "2026-12-15T23:55:41+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/cur3.json",
+      "sha256": "2a3ce34d6d28753729befe77133e69a5419222789e147cb7832a8877bddab6ce"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/cur3.json",
+      "sha256": "9638493053cab70956ba6827bc39a88506b7cee6afd922316b45508d31a7cb0d"
+    },
+    "env": "swe-mile-next-v2-cur3",
+    "planned": 6,
+    "statuses": {
+      "strict": 2,
+      "excluded": 4
+    },
+    "diagnoses": {
+      "strict": 2,
+      "tri-state-contract-failure": 4
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 88.667,
+    "worker_seconds": 153.881,
+    "strict_per_screen_min": 1.353,
+    "selected_per_fetch_screen_hour": 81.189
+  },
+  "django1": {
+    "start": "2026-12-15T23:57:26+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/django1.json",
+      "sha256": "908efad81ec6da5e477493d5bfc21f6038eebf12110dd570609f0814ce7dc8e1"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/django1.json",
+      "sha256": "581ef6b98fd211b11eec1a02a1628ad19e30b6f7bd31773b7241010735b5bec8"
+    },
+    "env": "swe-mile-next-v2-django",
+    "planned": 7,
+    "statuses": {
+      "strict": 3,
+      "excluded": 4
+    },
+    "diagnoses": {
+      "strict": 3,
+      "missing-dependency": 3,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 20.461,
+    "worker_seconds": 23.004,
+    "strict_per_screen_min": 8.797,
+    "selected_per_fetch_screen_hour": 527.833
+  },
+  "djfix1": {
+    "start": "2026-12-16T01:09:48+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/djfix1.json",
+      "sha256": "238891922de1f7cb61ffe25cc6ddceb905c832bbfb6aa5b82eaa27e708b4a1c6"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/djfix1.json",
+      "sha256": "14a3c9fe75023e9981cf849769fd66b7525b7a4878090c3d6e64b3e6cb4c9130"
+    },
+    "env": "swe-mile-next-v2-djcache",
+    "planned": 1,
+    "statuses": {
+      "strict": 1
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 8.907,
+    "worker_seconds": 4.566,
+    "strict_per_screen_min": 6.736,
+    "selected_per_fetch_screen_hour": 404.176
+  },
+  "drill1": {
+    "start": "2026-12-16T00:09:17+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/drill1.json",
+      "sha256": "2dfe3284db22197ff5e8d82b7a03364c2e2d042281c592c581b1982e73b41070"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/drill1.json",
+      "sha256": "252443e03eb977e1cf98b59c37cbd8c6def372776f02d961388f94ac8b90966c"
+    },
+    "env": "swe-mile-next-v2-driller",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 9.8,
+    "worker_seconds": 8.784,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "graph1b": {
+    "start": "2026-12-16T01:16:11+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/graph1b.json",
+      "sha256": "9251f844bafa775cc7c1bc513e3a9a19e7a1150bc12c8d22ec915ee8c85c6d59"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/graph1b.json",
+      "sha256": "7451e1e79f1df6ea923270728113c301dc53355e5ac676ce5f90f854cd7d0ef8"
+    },
+    "env": "swe-mile-next-v2-graph1b",
+    "planned": 2,
+    "statuses": {
+      "strict": 2
+    },
+    "diagnoses": {
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 5.993,
+    "worker_seconds": 4.664,
+    "strict_per_screen_min": 20.023,
+    "selected_per_fetch_screen_hour": 600.701
+  },
+  "graph2": {
+    "start": "2026-12-16T01:14:39+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/graph2.json",
+      "sha256": "b323d53aeda0be0a8357ac9ffd8c39bf08ee7d43d273ec8eaa784344c49689ae"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/graph2.json",
+      "sha256": "73472f55ea8e871c6afc4eb34cf45d4f3b3c55376ae9cf90d2adff13ba61dabb"
+    },
+    "env": "swe-mile-next-v2-graph2",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 5.252,
+    "worker_seconds": 2.711,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "graph4": {
+    "start": "2026-12-16T01:18:14+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/graph4.json",
+      "sha256": "49b1d24ab5aa03e87cee83167f0729c16435cff66b776e59f7f19eb2d17ba28a"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/graph4.json",
+      "sha256": "69209e9b465d5dea985e9427523f317c25192d12154e5402f91975b94e319811"
+    },
+    "env": "swe-mile-next-v2-graph4",
+    "planned": 2,
+    "statuses": {
+      "strict": 1,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 1,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 9.958,
+    "worker_seconds": 8.459,
+    "strict_per_screen_min": 6.025,
+    "selected_per_fetch_screen_hour": 361.518
+  },
+  "grocy1": {
+    "start": "2026-12-15T23:47:27+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/grocy1.json",
+      "sha256": "862f5cc1a1b3a7a518454b83f1a9b22f7acc72841a804115160cd7b878353292"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/grocy1.json",
+      "sha256": "7a2733cc8602f50b9128925e8e451de272095f1a2722519335d190fb11495974"
+    },
+    "env": "swe-mile-next-light2",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 5.762,
+    "worker_seconds": 0.548,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "grocy2": {
+    "start": "2026-12-15T23:54:55+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/grocy2.json",
+      "sha256": "e69f898bcbf5c7cf8d1a6789aad9834723dca6baa9489f3e50fc7daf8ea1a0c5"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/grocy2.json",
+      "sha256": "08357b7be4057742bde434b60c06fb0c3f976c5e3e96efeb85019ce5812220ab"
+    },
+    "env": "swe-mile-next-aws2",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 5.878,
+    "worker_seconds": 0.694,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "grocy3": {
+    "start": "2026-12-15T23:57:13+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/grocy3.json",
+      "sha256": "0562a4d585069c60ec84fb53a3a1828a6d21e33c3810b55dffea7f345b0cf4a9"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/grocy3.json",
+      "sha256": "c60f2a87c33285d76c6f05de5449f0e088c5a1f9868256ee7d02533b60820123"
+    },
+    "env": "swe-mile-next-v2-grocy",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 5.572,
+    "worker_seconds": 1.336,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "htt1": {
+    "start": "2026-12-16T00:24:33+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/htt1.json",
+      "sha256": "cfa28bcd742594bbd0356a01a686739d9f6bf1949b1cbcca9d84ad6c4288844b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/htt1.json",
+      "sha256": "c36959340733fd1fa4725eac695e36027b6856daa82d00a8652f8a06996fae00"
+    },
+    "env": "swe-mile-next-v2-htt",
+    "planned": 5,
+    "statuses": {
+      "excluded": 5
+    },
+    "diagnoses": {
+      "missing-dependency": 5
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 11.42,
+    "worker_seconds": 13.215,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "hypo1": {
+    "start": "2026-12-15T23:25:24+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/hypo1.json",
+      "sha256": "247cc48fadecb790b680e9b02b367e7e59f64ba20547ba664c94cbe0ff77cab1"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/hypo1.json",
+      "sha256": "0cd2ec596a5c41cd12ee5449763d45b6ce350e7955f8f4b7110e3776a3c724f8"
+    },
+    "env": "swe-mile-next-v2-hypo",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "setup-or-resource-error": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 11.399,
+    "worker_seconds": 9.183,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "hypo2": {
+    "start": "2026-12-15T23:44:20+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/hypo2.json",
+      "sha256": "9c520ce9d4f11570961af337e749a752a2f7e7171e13bc5b7ca7ef8b39c5f43b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/hypo2.json",
+      "sha256": "4603f0d24d17a84fadc066b14399bb5f7f73995506dc163f3c5a34b11e23e1f7"
+    },
+    "env": "swe-mile-next-v2-hypo2",
+    "planned": 4,
+    "statuses": {
+      "excluded": 2,
+      "strict": 2
+    },
+    "diagnoses": {
+      "unresolved-test-execution-failure": 1,
+      "slow-tests": 1,
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 163.635,
+    "worker_seconds": 300.696,
+    "strict_per_screen_min": 0.733,
+    "selected_per_fetch_screen_hour": 44.0
+  },
+  "hypo3": {
+    "start": "2026-12-15T23:51:29+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/hypo3.json",
+      "sha256": "64e5966a0e35c8ca7d4f23d68c9778206dd4eadbd4ec2cb6d71e726f6f90bab1"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/hypo3.json",
+      "sha256": "3a61ec918e961d0cdc7291668c74fabea678d817d7b4d1217f11fa5501c9d78f"
+    },
+    "env": "swe-mile-next-v2-hypo2",
+    "planned": 6,
+    "statuses": {
+      "strict": 2,
+      "archive-unavailable": 3,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 2,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 110.11,
+    "screen_seconds": 27.171,
+    "worker_seconds": 36.628,
+    "strict_per_screen_min": 4.416,
+    "selected_per_fetch_screen_hour": 52.447
+  },
+  "hypo4": {
+    "start": "2026-12-16T00:40:40+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/hypo4.json",
+      "sha256": "e5a1bf2af131dedb48509923b7d2890851c2defd1478b5034c391ef7dfe48c88"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/hypo4.json",
+      "sha256": "4e876fb3cabd4416162cf3cb0304612be1b2aedaed6553d855bde6ccc2b95ffb"
+    },
+    "env": "swe-mile-next-v2-hypo2",
+    "planned": 3,
+    "statuses": {
+      "archive-unavailable": 2,
+      "strict": 1
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 1554.032,
+    "screen_seconds": 18.501,
+    "worker_seconds": 13.625,
+    "strict_per_screen_min": 3.243,
+    "selected_per_fetch_screen_hour": 2.289
+  },
+  "hypo5": {
+    "start": "2026-12-16T00:05:07+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/hypo5.json",
+      "sha256": "d76f18109ffd4887c5ffc496b809a486aa7e489c59eeb560e906cb7f33fe8fde"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/hypo5.json",
+      "sha256": "bf064ba21a415bb0b82dbc7efd9e2209fe0e1bbd8218b55d66a84f410a09c45a"
+    },
+    "env": "swe-mile-next-v2-hypo2",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "unresolved-test-execution-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 36.678,
+    "worker_seconds": 63.681,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "jan1": {
+    "start": "2026-12-15T23:52:29+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/jan1.json",
+      "sha256": "9738cba01242aeb74a2d2a01201fb6bbc350bce8c8701f08f006bfaf96578f34"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/jan1.json",
+      "sha256": "818fec103fcd92e74c00223a4faab3091ccac9acc6002483dca107a21427aa70"
+    },
+    "env": "swe-mile-next-v2-jan",
+    "planned": 3,
+    "statuses": {
+      "strict": 2,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 2,
+      "slow-tests": 1
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 114.797,
+    "worker_seconds": 128.647,
+    "strict_per_screen_min": 1.045,
+    "selected_per_fetch_screen_hour": 62.719
+  },
+  "jan2": {
+    "start": "2026-12-15T23:55:54+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/jan2.json",
+      "sha256": "e60a2afe14c263aa623c554e0f6a2b4f776d7971b5e1082ec0b54de2c6f4cb02"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/jan2.json",
+      "sha256": "ddfc28702d00cce554fdde79e0e5bf898f843728346702d1e2f2b686f6670927"
+    },
+    "env": "swe-mile-next-v2-jan",
+    "planned": 3,
+    "statuses": {
+      "excluded": 1,
+      "archive-unavailable": 2
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 110.14,
+    "screen_seconds": 8.237,
+    "worker_seconds": 4.749,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "jan3": {
+    "start": "2026-12-16T00:12:56+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/jan3.json",
+      "sha256": "7bfbbd30e328d51827cf09d76d7fcbaec1aa85835f84c6822341e0420f091bd4"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/jan3.json",
+      "sha256": "d3bedd4a96a20c260ae3ebcb9eb54e52e3ad53ec08da5d0c2bb4dc47f196c5a1"
+    },
+    "env": "swe-mile-next-v2-jan",
+    "planned": 2,
+    "statuses": {
+      "archive-unavailable": 1,
+      "strict": 1
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 360.219,
+    "screen_seconds": 19.938,
+    "worker_seconds": 15.188,
+    "strict_per_screen_min": 3.009,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "json1": {
+    "start": "2026-12-15T23:53:12+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/json1.json",
+      "sha256": "70bce866b2eb87dd207f6e1005568e201ba0ae85d767940704179569b3b9247c"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/json1.json",
+      "sha256": "7fef22e6959330a8ce23dcdb73660fb6957f9773c333661dc2e1253333c6a018"
+    },
+    "env": "swe-mile-next-v2-json",
+    "planned": 5,
+    "statuses": {
+      "excluded": 3,
+      "strict": 2
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 3,
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 9.795,
+    "worker_seconds": 9.259,
+    "strict_per_screen_min": 12.251,
+    "selected_per_fetch_screen_hour": 735.069
+  },
+  "json2": {
+    "start": "2026-12-15T23:53:48+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/json2.json",
+      "sha256": "e7015eaa7af8a733cf7442d2c35e6c8a46b0646c395dd04918a5917e21e4ead6"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/json2.json",
+      "sha256": "009469e209eb71d4ae27c3cae344c7acc8845b27f6e3b3968e095d3965601d60"
+    },
+    "env": "swe-mile-next-v2-json",
+    "planned": 6,
+    "statuses": {
+      "strict": 5,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 5,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 13.969,
+    "worker_seconds": 15.07,
+    "strict_per_screen_min": 21.476,
+    "selected_per_fetch_screen_hour": 772.311
+  },
+  "leg1": {
+    "start": "2026-12-16T00:11:00+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/leg1.json",
+      "sha256": "bddb331b2010270e02f1fada80de28e98de7e2d77b08d6db61d7fb6bff6b1443"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/leg1.json",
+      "sha256": "e09376394c8d402bc569afb3d24856ae248f7dceb66ac3a08f1929a64c3ed65c"
+    },
+    "env": "swe-mile-next-v2-py39",
+    "planned": 4,
+    "statuses": {
+      "strict": 3,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 3,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 14.338,
+    "worker_seconds": 18.038,
+    "strict_per_screen_min": 12.554,
+    "selected_per_fetch_screen_hour": 753.243
+  },
+  "leg2": {
+    "start": "2026-12-16T00:11:18+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/leg2.json",
+      "sha256": "0a87abc072084c68ad3acbb0f6a82f85fa0a7b3dda090badc77e2f91ec174a71"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/leg2.json",
+      "sha256": "428beae5e607a242309796a14e94e82586a02f970177b686c54ea0db74f49aa0"
+    },
+    "env": "swe-mile-next-v2-py39",
+    "planned": 5,
+    "statuses": {
+      "excluded": 5
+    },
+    "diagnoses": {
+      "missing-dependency": 5
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.91,
+    "worker_seconds": 7.775,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "leg4": {
+    "start": "2026-12-16T00:13:38+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/leg4.json",
+      "sha256": "001fa45418037309ec0df5b3c4d11b463e2da6c1e6cb8c60e3e1f3583059c390"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/leg4.json",
+      "sha256": "af5385eb297961b9e0e6bb47ac917ebb060e09398867b41230ef724b4524e8eb"
+    },
+    "env": "swe-mile-next-v2-py39",
+    "planned": 4,
+    "statuses": {
+      "strict": 3,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 3,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 14.501,
+    "worker_seconds": 21.408,
+    "strict_per_screen_min": 12.413,
+    "selected_per_fetch_screen_hour": 744.007
+  },
+  "leg5": {
+    "start": "2026-12-16T00:15:38+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/leg5.json",
+      "sha256": "bea483a3657224a66d4ab2b07cf7dc79c181f87d299c281275f61474cb29ff57"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/leg5.json",
+      "sha256": "5c6e68d8b1fa910f9cfa7085c81b9d8489ead70a1991a719e85bf5c350f9e805"
+    },
+    "env": "swe-mile-next-v2-leg39",
+    "planned": 6,
+    "statuses": {
+      "excluded": 3,
+      "strict": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 3,
+      "strict": 3
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 16.74,
+    "worker_seconds": 22.789,
+    "strict_per_screen_min": 10.753,
+    "selected_per_fetch_screen_hour": 645.161
+  },
+  "light1": {
+    "start": "2026-12-15T23:45:06+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/light1.json",
+      "sha256": "ee9add4e5d93829c912a42eefbf23cee6ed548a35bb224ef00b800fd44ee1e8b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/light1.json",
+      "sha256": "b07749554225f75deb59b2b2d282dd3787c16f95cbc372f78e3e9b9b5fd51944"
+    },
+    "env": "swe-mile-next",
+    "planned": 8,
+    "statuses": {
+      "excluded": 7,
+      "strict": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 3,
+      "collection-or-import-failure": 4,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 2.75,
+    "screen_seconds": 21.185,
+    "worker_seconds": 21.782,
+    "strict_per_screen_min": 2.832,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "lite1": {
+    "start": "2026-12-16T01:07:56+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/lite1.json",
+      "sha256": "101d2840ab653f954e31f25fee174064a00efdac16691b732a723bb0613f6789"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/lite1.json",
+      "sha256": "70aaedc090aa2c5d6a3b4292db17c02d70aea22b2b1504d21ab0c56a67e275a4"
+    },
+    "env": "swe-mile-next-v2-django",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 1.531,
+    "screen_seconds": 4.499,
+    "worker_seconds": 0.689,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "lite2": {
+    "start": "2026-12-16T01:14:02+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/lite2.json",
+      "sha256": "c152090100d36961d0bce3df459cde9ca221c243fa75d29eeced3ef8be45e59a"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/lite2.json",
+      "sha256": "bb159d0988a6a7f9b1ff7afb07b5258e52f11e5a9bf5a68e8b7dd5b1541050e8"
+    },
+    "env": "swe-mile-next-v2-other2",
+    "planned": 2,
+    "statuses": {
+      "excluded": 1,
+      "archive-unavailable": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 360.093,
+    "screen_seconds": 4.4,
+    "worker_seconds": 0.379,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "lite3": {
+    "start": "2026-12-16T01:09:06+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/lite3.json",
+      "sha256": "65619fda4d6b3435f0697a21b7c52a9e5a97b09a41be30cabb03b8b6fa463a77"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/lite3.json",
+      "sha256": "73f347d978848272fa914e200baaf5c67d12d5c0d514aa4a29aacc023e6b9fb9"
+    },
+    "env": "swe-mile-next-v2-lite",
+    "planned": 7,
+    "statuses": {
+      "excluded": 7
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2,
+      "missing-dependency": 4,
+      "collection-or-import-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 4.281,
+    "screen_seconds": 6.311,
+    "worker_seconds": 4.22,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "math1": {
+    "start": "2026-12-16T00:19:08+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/math1.json",
+      "sha256": "940bf059eb534889e20cb26324fe27198033de6a181989861f9845dc957d195d"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/math1.json",
+      "sha256": "efcabef2bdf84dc961e44789b694b44b61e3571ff945be60695089f044945094"
+    },
+    "env": "swe-mile-next-v2-math39",
+    "planned": 6,
+    "statuses": {
+      "excluded": 4,
+      "strict": 2
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 4,
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 46.136,
+    "worker_seconds": 79.465,
+    "strict_per_screen_min": 2.601,
+    "selected_per_fetch_screen_hour": 156.06
+  },
+  "math2": {
+    "start": "2026-12-16T00:24:46+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/math2.json",
+      "sha256": "e301db96285d2480bc2ac5ae20c4fc1343e4bc5dc96ced2c6c83606308439e80"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/math2.json",
+      "sha256": "5f9170ba4307fb7b80a0d7a9b98730028ba28074eaa70dab2f930f0731a0c699"
+    },
+    "env": "swe-mile-next-v2-math39",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 13.797,
+    "worker_seconds": 9.792,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "mdao1": {
+    "start": "2026-12-15T23:23:35+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/mdao1.json",
+      "sha256": "ec842058f784106fbc8692e13a6407edbd5ea419325005686ac16e5657e2c55c"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/mdao1.json",
+      "sha256": "ba2a038d9cecb798a7d7601d8546fb054bdbf9c17fff27eff2dafa70818ca625"
+    },
+    "env": "swe-mile-next-v2-mdao",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0,
+    "screen_seconds": 29.208,
+    "worker_seconds": 39.317,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "mdao2": {
+    "start": "2026-12-15T23:47:05+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/mdao2.json",
+      "sha256": "6aa10153154de0ba80c80ab6fb3929600429fc41762914c3a5f9bdaedb9e45fd"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/mdao2.json",
+      "sha256": "ff0964c0c6582a1710197cc14fcec47b733d5b67ee63b4ac983c057de7f12232"
+    },
+    "env": "swe-mile-next-v2-mdao2",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 20.449,
+    "worker_seconds": 28.052,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "mdao3": {
+    "start": "2026-12-15T23:58:44+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/mdao3.json",
+      "sha256": "aae353eaa0920c3c8aa4169d87e0abb52f6f16c10362ce5b16bffcb4bbee5bd3"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/mdao3.json",
+      "sha256": "93de9c083a34e8ffdb778f888652bb3383067cbc2d9b580c22e7c44452f4d050"
+    },
+    "env": "swe-mile-next-v2-mdao2",
+    "planned": 5,
+    "statuses": {
+      "archive-unavailable": 5
+    },
+    "diagnoses": {},
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 220.36,
+    "screen_seconds": 8.659,
+    "worker_seconds": 0,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "mix39": {
+    "start": "2026-12-16T00:20:11+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/mix39.json",
+      "sha256": "5446e08b638ee33dab81063935d28b20e2fe4294178e6d682e32ba86e0946323"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/mix39.json",
+      "sha256": "25c27639a8f0200578f68671316fa9193c97b4f5e4f7acd8f5247920ba91cd24"
+    },
+    "env": "swe-mile-next-v2-sci39",
+    "planned": 10,
+    "statuses": {
+      "excluded": 8,
+      "strict": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 5,
+      "tri-state-contract-failure": 1,
+      "collection-or-import-failure": 2,
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 28.957,
+    "worker_seconds": 42.558,
+    "strict_per_screen_min": 4.144,
+    "selected_per_fetch_screen_hour": 248.645
+  },
+  "music1": {
+    "start": "2026-12-15T23:56:15+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/music1.json",
+      "sha256": "b1a0ab3d6c4f38e7727e516b31dcc936036dc96e4aa06bf8ca3e8860c6d37328"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/music1.json",
+      "sha256": "5e4eddf6a6995d18898e2413430552dba29590022bdefd2eb96fadf1401a28e9"
+    },
+    "env": "swe-mile-next-v2-music",
+    "planned": 3,
+    "statuses": {
+      "strict": 1,
+      "archive-unavailable": 2
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 110.078,
+    "screen_seconds": 72.105,
+    "worker_seconds": 67.565,
+    "strict_per_screen_min": 0.832,
+    "selected_per_fetch_screen_hour": 19.76
+  },
+  "net1": {
+    "start": "2026-12-16T00:11:28+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/net1.json",
+      "sha256": "7d9e6a3b48c53a20645af22706359d634b17b04dd8e37b7d83744758da2af51f"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/net1.json",
+      "sha256": "e2b927291c77ec1d0c59b554fbbf70f1e8340774b349bdf9f988fc11da507860"
+    },
+    "env": "swe-mile-next-v2-net",
+    "planned": 3,
+    "statuses": {
+      "strict": 2,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 2,
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 8.452,
+    "worker_seconds": 7.717,
+    "strict_per_screen_min": 14.198,
+    "selected_per_fetch_screen_hour": 850.26
+  },
+  "net2": {
+    "start": "2026-12-16T00:13:19+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/net2.json",
+      "sha256": "5a449b549d796ae561ffbd7baac661c93c3bb48706238730945d6ebf820bbbca"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/net2.json",
+      "sha256": "44ad2d5048999b266d03dcf4aab9b2bcde979068db80fc69950593765bcbb380"
+    },
+    "env": "swe-mile-next-v2-net2",
+    "planned": 1,
+    "statuses": {
+      "strict": 1
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.958,
+    "worker_seconds": 3.2,
+    "strict_per_screen_min": 7.54,
+    "selected_per_fetch_screen_hour": 452.375
+  },
+  "nw1": {
+    "start": "2026-12-15T23:46:56+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/nw1.json",
+      "sha256": "25ed535f0c710fa8c7144f2ccb0b9951dc47f5dcc4e67d37700f9ab62e249aa4"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/nw1.json",
+      "sha256": "5ecebbb920a3df79d6d3c6228a3296a89bbd1a11001867464cccf394345706a9"
+    },
+    "env": "swe-mile-next-frames2",
+    "planned": 2,
+    "statuses": {
+      "excluded": 1,
+      "strict": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 22.303,
+    "worker_seconds": 28.411,
+    "strict_per_screen_min": 2.69,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "other1": {
+    "start": "2026-12-16T00:26:48+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/other1.json",
+      "sha256": "a7ad45667b08ce42c01afca8a070b345d570acb2ea141fe08dde66cb439b76d4"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/other1.json",
+      "sha256": "dbc805418980a7faaf349725a68913687caa7a6fb5622cf38b697e2493de7049"
+    },
+    "env": "swe-mile-next-v2-other",
+    "planned": 9,
+    "statuses": {
+      "excluded": 9
+    },
+    "diagnoses": {
+      "missing-dependency": 6,
+      "collection-or-import-failure": 2,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 8.584,
+    "worker_seconds": 9.947,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "other2": {
+    "start": "2026-12-16T00:28:37+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/other2.json",
+      "sha256": "945bf86697ae2de4c63849428bd487c17ad3ca79b25d224deeb627b2b49aab33"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/other2.json",
+      "sha256": "a9354e999b8b9b7e16ac1281ad979e9b0df14ecec68119ce5ef917def9dfd95d"
+    },
+    "env": "swe-mile-next-v2-other2",
+    "planned": 5,
+    "statuses": {
+      "strict": 1,
+      "excluded": 4
+    },
+    "diagnoses": {
+      "strict": 1,
+      "missing-dependency": 4
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 39.404,
+    "worker_seconds": 39.108,
+    "strict_per_screen_min": 1.523,
+    "selected_per_fetch_screen_hour": 91.361
+  },
+  "other3": {
+    "start": "2026-12-16T00:31:23+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/other3.json",
+      "sha256": "bdba6a76a46d8754b416f10edc04ec049beb3a844283bf1fb1b8eec7e832734f"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/other3.json",
+      "sha256": "b67d144ea583887978574a357e50a4ea488a94de6b8a8e135a9e294be3087190"
+    },
+    "env": "swe-mile-next-v2-other3",
+    "planned": 3,
+    "statuses": {
+      "excluded": 1,
+      "strict": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 1,
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 10.974,
+    "worker_seconds": 13.162,
+    "strict_per_screen_min": 10.935,
+    "selected_per_fetch_screen_hour": 328.048
+  },
+  "pd1": {
+    "start": "2026-12-16T00:03:05+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pd1.json",
+      "sha256": "8511576c578104f711e030195bdb3503c74a116f7fd51a2dca5196d4f12ab9a8"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pd1.json",
+      "sha256": "50063a7c5621eb65429f90dd412b8ec912233476605f3a9bf214381d7f88c843"
+    },
+    "env": "swe-mile-next-v2-pd15",
+    "planned": 5,
+    "statuses": {
+      "excluded": 2,
+      "strict": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2,
+      "strict": 3
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 77.234,
+    "worker_seconds": 107.779,
+    "strict_per_screen_min": 2.331,
+    "selected_per_fetch_screen_hour": 139.835
+  },
+  "pd2": {
+    "start": "2026-12-16T00:04:24+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pd2.json",
+      "sha256": "b20216ab5f80462357e54716fa4ab0d02d1912eac8cce2507f296d6706c411ce"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pd2.json",
+      "sha256": "5805c26070038cc8c911d46a00abdfa458000df240d01387fddec9e4a960fa64"
+    },
+    "env": "swe-mile-next-v2-pd15",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 20.433,
+    "worker_seconds": 31.175,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pd4": {
+    "start": "2026-12-16T00:06:13+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pd4.json",
+      "sha256": "2457192423f1e70cca29916dc0d6ffa4235a2ab43f7fd24f10bad4eb712e0a1b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pd4.json",
+      "sha256": "c8d76fed422e287126ebcf4fe8bb896723dfb2030d80af9f078e69ab0ca45aaa"
+    },
+    "env": "swe-mile-next-v2-pd15",
+    "planned": 6,
+    "statuses": {
+      "excluded": 6
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 5,
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 24.128,
+    "worker_seconds": 33.654,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pd5": {
+    "start": "2026-12-16T00:08:11+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pd5.json",
+      "sha256": "56bc74049453f996b88ec570e011fc48a50ef5c5fd70c75373317e75a98c2a08"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pd5.json",
+      "sha256": "6f77a8a3730af7fef068d1a2f81a58570cc7e04a96fa3b96407699ba3a67f568"
+    },
+    "env": "swe-mile-next-v2-pd16",
+    "planned": 2,
+    "statuses": {
+      "strict": 1,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 1,
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 43.915,
+    "worker_seconds": 40.973,
+    "strict_per_screen_min": 1.366,
+    "selected_per_fetch_screen_hour": 81.977
+  },
+  "pfp2": {
+    "start": "2026-12-15T23:58:46+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pfp2.json",
+      "sha256": "1f96140fbdca7dbd501bec8491977bce07b7373c0d59c0e713844eb313f98a81"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pfp2.json",
+      "sha256": "b58cbe8ab30c5094afbf83fea9b024f4f92ba6adee588794187a4ab6a04d86a2"
+    },
+    "env": "swe-mile-next-v2-pfp2",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "sandbox-or-permission-failure": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 6.884,
+    "worker_seconds": 1.973,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pfp3": {
+    "start": "2026-12-16T00:01:27+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pfp3.json",
+      "sha256": "cb8899579387caccce221d20d3f18f778f0c9e91b8becaaa4143b5b7e2558b12"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pfp3.json",
+      "sha256": "446e06bbd8a045c8679484bab7ce0766ab0dd0b1f4d03c52d7be07d0e8cc72b2"
+    },
+    "env": "swe-mile-next-v2-pfp3",
+    "planned": 3,
+    "statuses": {
+      "strict": 3
+    },
+    "diagnoses": {
+      "strict": 3
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 30.271,
+    "worker_seconds": 36.816,
+    "strict_per_screen_min": 5.946,
+    "selected_per_fetch_screen_hour": 237.851
+  },
+  "pfp4": {
+    "start": "2026-12-16T00:02:24+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pfp4.json",
+      "sha256": "ddb33ba76c01cd630d38209476ce30c754ceea8e456cc6912834ca45012832ab"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pfp4.json",
+      "sha256": "081cb414a268ce115dde170a34824993a4ba4448b1e7f1376756a78d768c1748"
+    },
+    "env": "swe-mile-next-v2-pfp3",
+    "planned": 2,
+    "statuses": {
+      "strict": 2
+    },
+    "diagnoses": {
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 38.333,
+    "worker_seconds": 43.21,
+    "strict_per_screen_min": 3.13,
+    "selected_per_fetch_screen_hour": 93.875
+  },
+  "plot1": {
+    "start": "2026-12-16T00:42:06+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/plot1.json",
+      "sha256": "6d0596fe161e8b9ab0fb07db0c20e46d5ebb0d66cb61d443e08d05f51c232885"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/plot1.json",
+      "sha256": "9f2ee13c941641a9beb6c5ee74ef892e4bce65fdba36b3f42312bfe4d42781bf"
+    },
+    "env": "swe-mile-next-v2-plot",
+    "planned": 9,
+    "statuses": {
+      "strict": 2,
+      "excluded": 7
+    },
+    "diagnoses": {
+      "strict": 2,
+      "unresolved-test-execution-failure": 1,
+      "tri-state-contract-failure": 2,
+      "missing-dependency": 3,
+      "collection-or-import-failure": 1
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.032,
+    "screen_seconds": 31.044,
+    "worker_seconds": 53.194,
+    "strict_per_screen_min": 3.865,
+    "selected_per_fetch_screen_hour": 231.69
+  },
+  "poly1": {
+    "start": "2026-12-16T00:35:43+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/poly1.json",
+      "sha256": "b5bf47b2d2a6e9c2496df28ece3597ea87195cac27e5f76f3243b53826d9d321"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/poly1.json",
+      "sha256": "68b65e6d2ae74a0188c6fe6d2e8d8acbdcd73c6d7dc91f30624d681ff7ff1e55"
+    },
+    "env": "swe-mile-next-v2-pyd2",
+    "planned": 3,
+    "statuses": {
+      "strict": 1,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 1,
+      "tri-state-contract-failure": 1,
+      "unresolved-test-execution-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 7.25,
+    "screen_seconds": 9.394,
+    "worker_seconds": 9.678,
+    "strict_per_screen_min": 6.387,
+    "selected_per_fetch_screen_hour": 216.294
+  },
+  "poly2": {
+    "start": "2026-12-16T00:45:12+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/poly2.json",
+      "sha256": "68a76a24387243819a6da937dcc6f14fd82687f7f2624ecebcceffc88fbef911"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/poly2.json",
+      "sha256": "69a6853b0e4ed2463ad40351fa054b473542f208260a94084aff300f79126c75"
+    },
+    "env": "swe-mile-next-v2-poly",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 1,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 11.531,
+    "worker_seconds": 10.964,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "prep1": {
+    "start": "2026-12-15T23:21:51+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/prep1.json",
+      "sha256": "bf6c2210e99c624905ae46529fdb3cec108657f03f10315d48282dd796b318b8"
+    },
+    "run": null,
+    "env": "swe-mile-next",
+    "planned": 28,
+    "statuses": {
+      "archive-only": 28
+    },
+    "diagnoses": {},
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 17.562,
+    "screen_seconds": 0,
+    "worker_seconds": 0,
+    "strict_per_screen_min": null,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "psy1": {
+    "start": "2026-12-15T23:47:41+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/psy1.json",
+      "sha256": "499f438e4fd922af87cd47880d1ce24acbe5690c68643d027e9f2c6d77fd6282"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/psy1.json",
+      "sha256": "b0d6e9c1f07f100814003f7b8ffa6825b0138d7972d01ad5abda51adffe69141"
+    },
+    "env": "swe-mile-next-psyclone",
+    "planned": 5,
+    "statuses": {
+      "strict": 3,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 3,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 5.828,
+    "screen_seconds": 115.946,
+    "worker_seconds": 213.962,
+    "strict_per_screen_min": 1.552,
+    "selected_per_fetch_screen_hour": 88.689
+  },
+  "psy2": {
+    "start": "2026-12-16T00:24:25+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/psy2.json",
+      "sha256": "b42f1b4d36aa65fdbbcdd505d94fead9c801de220bfbbd1b6a179bdd2fb3569e"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/psy2.json",
+      "sha256": "60929e33cc4e9e7e2ae669c341a2c54cae6524fadccde2b25591dc920fd41489"
+    },
+    "env": "swe-mile-next-psyclone",
+    "planned": 4,
+    "statuses": {
+      "strict": 1,
+      "excluded": 3
+    },
+    "diagnoses": {
+      "strict": 1,
+      "tri-state-contract-failure": 2,
+      "unresolved-test-execution-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 738.469,
+    "screen_seconds": 75.896,
+    "worker_seconds": 126.88,
+    "strict_per_screen_min": 0.791,
+    "selected_per_fetch_screen_hour": 4.421
+  },
+  "pv2": {
+    "start": "2026-12-16T00:59:26+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pv2.json",
+      "sha256": "d4556ad317fad0a3c8837c04350718fedda393065d683a6957f7ed09fd57acf8"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pv2.json",
+      "sha256": "3ef0bf82b1ac0d348dcff74937b6b0a201ce6372ed30b42d148d40c4e2614b43"
+    },
+    "env": "swe-mile-next-v2-sc38",
+    "planned": 2,
+    "statuses": {
+      "archive-unavailable": 2
+    },
+    "diagnoses": {},
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 840.094,
+    "screen_seconds": 3.734,
+    "worker_seconds": 0,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyana1": {
+    "start": "2026-12-15T23:24:10+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyana1.json",
+      "sha256": "7902cd7329e882b6d1086a2e9d29dd58d6887da5f4b8d04c2367a1617e0ed68a"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyana1.json",
+      "sha256": "05187fdf1334308ba7b2a10e57ea7e2f18148c702cac14ad37d119d1ecefb0f1"
+    },
+    "env": "swe-mile-next-v2-pyana",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "missing-dependency": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.873,
+    "worker_seconds": 3.153,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyana3": {
+    "start": "2026-12-15T23:27:34+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyana3.json",
+      "sha256": "f63aafe930be9f36e3d42fb5cd55842f5d6335eb504b22fa302bdda4927b18d8"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyana3.json",
+      "sha256": "be5ffda34923b69b9b1d65e849a4a9affd0025b5b4095ed3a64b700b2ed8e3fc"
+    },
+    "env": "swe-mile-next-v2-pyana3",
+    "planned": 7,
+    "statuses": {
+      "excluded": 7
+    },
+    "diagnoses": {
+      "missing-dependency": 7
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 1.531,
+    "screen_seconds": 8.103,
+    "worker_seconds": 5.006,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyana4": {
+    "start": "2026-12-15T23:58:14+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyana4.json",
+      "sha256": "5db6c3023e97f0c0f803a1c72233d2ba759e286ca5d30916efa045d919c01d6e"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyana4.json",
+      "sha256": "34c1b8cc1de57fb0416d35cae160e6707d0b2d98b7ea80088eb9716db18bd973"
+    },
+    "env": "swe-mile-next-v2-pyana4",
+    "planned": 4,
+    "statuses": {
+      "strict": 2,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 2,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 29.603,
+    "worker_seconds": 43.149,
+    "strict_per_screen_min": 4.054,
+    "selected_per_fetch_screen_hour": 243.219
+  },
+  "pyana5": {
+    "start": "2026-12-16T00:01:15+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyana5.json",
+      "sha256": "b4220603477b48be2593479c88dcdd5b9d99c4fd1aef3dc71d31e118c73556f9"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyana5.json",
+      "sha256": "3b54bad388d64725079cf4e6dd47dabb68557be70e21033105be1c73367ef7f5"
+    },
+    "env": "swe-mile-next-v2-pyana4",
+    "planned": 9,
+    "statuses": {
+      "archive-unavailable": 3,
+      "excluded": 6
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2,
+      "slow-tests": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 113.688,
+    "screen_seconds": 279.218,
+    "worker_seconds": 543.388,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyana6": {
+    "start": "2026-12-16T00:13:41+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyana6.json",
+      "sha256": "9ec220bdd9c5764cd1d58d5091ffdb6d538af59eb358f3e5bf180419c98a76f3"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyana6.json",
+      "sha256": "2389436649913adde27571d2a5a582a757a93c9cbb0e5a19b68840094f68de5b"
+    },
+    "env": "swe-mile-next-v2-pyana4",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "missing-dependency": 1,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 22.687,
+    "screen_seconds": 62.571,
+    "worker_seconds": 107.508,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pybam1": {
+    "start": "2026-12-15T23:25:23+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pybam1.json",
+      "sha256": "b94af2079747e194912a988d2694d7b96171245e7435c602e69c59b4efe7bd1e"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pybam1.json",
+      "sha256": "9fd2a3c9a16fc6a46cdc8447bbf0be3371812131247cd8fb9e7aa568732b1cc3"
+    },
+    "env": "swe-mile-next-v2-pybam",
+    "planned": 3,
+    "statuses": {
+      "excluded": 1,
+      "strict": 1,
+      "archive-unavailable": 1
+    },
+    "diagnoses": {
+      "unresolved-test-execution-failure": 1,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0,
+    "screen_seconds": 70.829,
+    "worker_seconds": 77.626,
+    "strict_per_screen_min": 0.847,
+    "selected_per_fetch_screen_hour": 50.827
+  },
+  "pybam2": {
+    "start": "2026-12-15T23:29:47+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pybam2.json",
+      "sha256": "983d6ca2628abd0119018e798c51122497de67d3e396ac569916993d768d3b4c"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pybam2.json",
+      "sha256": "103c0478dc6416c429a03845d4eb73c01261ee205ce7517ffa37855fc880d745"
+    },
+    "env": "swe-mile-next-v2-pybam",
+    "planned": 7,
+    "statuses": {
+      "excluded": 4,
+      "strict": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2,
+      "strict": 3,
+      "collection-or-import-failure": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 4.797,
+    "screen_seconds": 46.544,
+    "worker_seconds": 69.83,
+    "strict_per_screen_min": 3.867,
+    "selected_per_fetch_screen_hour": 140.239
+  },
+  "pybam3": {
+    "start": "2026-12-15T23:45:33+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pybam3.json",
+      "sha256": "0fa78c9f8117c42b72dab07326e1742344b40d33eeec654cd164f515719bddf9"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pybam3.json",
+      "sha256": "9a2da6eb34c79787a1a3eae50cb861068365f73fcca3a4ff315ae379cdd0d6da"
+    },
+    "env": "swe-mile-next-v2-pybam",
+    "planned": 7,
+    "statuses": {
+      "excluded": 6,
+      "strict": 1
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 4,
+      "unresolved-test-execution-failure": 1,
+      "strict": 1,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 4.641,
+    "screen_seconds": 87.65,
+    "worker_seconds": 115.434,
+    "strict_per_screen_min": 0.685,
+    "selected_per_fetch_screen_hour": 39.007
+  },
+  "pybam4": {
+    "start": "2026-12-15T23:48:20+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pybam4.json",
+      "sha256": "39fe9e3bcf7efc477863d5043a5a909ec109a3672f42a28bbe85226b63682bbf"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pybam4.json",
+      "sha256": "93491ae0bbdc8596825a9e671baa2c033802f60256317ec9dd40d99582d54c55"
+    },
+    "env": "swe-mile-next-v2-pybam4",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 16.902,
+    "worker_seconds": 10.675,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pybam5": {
+    "start": "2026-12-15T23:48:49+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pybam5.json",
+      "sha256": "0a265ff1c07331b104b75e939b671d075497006c1ad433840ee22178965bb781"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pybam5.json",
+      "sha256": "53eac24229e679cae2480562127270299596aee8bd15e6b0baa60a6b52975cf9"
+    },
+    "env": "swe-mile-next-v2-pybam",
+    "planned": 7,
+    "statuses": {
+      "strict": 5,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 5,
+      "tri-state-contract-failure": 1,
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 7.11,
+    "screen_seconds": 51.671,
+    "worker_seconds": 80.571,
+    "strict_per_screen_min": 5.806,
+    "selected_per_fetch_screen_hour": 183.733
+  },
+  "pyd1": {
+    "start": "2026-12-15T23:56:04+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyd1.json",
+      "sha256": "e9cf6d4d0e0c07780fe94ddfca672685355039228f707d63009a853570b291ff"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyd1.json",
+      "sha256": "593bb31fd2472b21413ac9f41f4b613e45154a58017adefee3f0ea1f8cb1e875"
+    },
+    "env": "swe-mile-next-types2",
+    "planned": 8,
+    "statuses": {
+      "excluded": 8
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 4,
+      "missing-dependency": 2,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.553,
+    "worker_seconds": 7.598,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyd3": {
+    "start": "2026-12-16T00:19:58+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyd3.json",
+      "sha256": "7ebf5ffa1c15a505ccee553d5fe26c6832450306a577f4039f99b85230b62340"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyd3.json",
+      "sha256": "f2b77f250f7bfc44abc13e16f66135c43a219d9eeed47300738a336129ac9fab"
+    },
+    "env": "swe-mile-next-v2-pyd1",
+    "planned": 9,
+    "statuses": {
+      "excluded": 9
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 4,
+      "missing-dependency": 4,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 12.384,
+    "worker_seconds": 14.033,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyd4": {
+    "start": "2026-12-16T00:20:13+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyd4.json",
+      "sha256": "ebef293d16e2b9cfa207dd33781bd2c95fac68e7b3075f223f6a8f28d8d4c554"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyd4.json",
+      "sha256": "9aa29195d2d8f6bb44331db6da5476d208ac0243ad5f7a5e85da113a36855f1f"
+    },
+    "env": "swe-mile-next-v2-pyd2",
+    "planned": 2,
+    "statuses": {
+      "strict": 2
+    },
+    "diagnoses": {
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 13.904,
+    "worker_seconds": 16.117,
+    "strict_per_screen_min": 8.631,
+    "selected_per_fetch_screen_hour": 517.837
+  },
+  "pyd5": {
+    "start": "2026-12-16T00:23:51+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyd5.json",
+      "sha256": "24e27513269f1491c28900b872c102ab0cccc4fdc4fe57e76ca4eb35f5698d0f"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyd5.json",
+      "sha256": "04acb7fb471ec2f7eea89266cb0ba2818b4cdbb95add3ff1368986b903988ac9"
+    },
+    "env": "swe-mile-next-v2-pyd5",
+    "planned": 3,
+    "statuses": {
+      "strict": 1,
+      "excluded": 2
+    },
+    "diagnoses": {
+      "strict": 1,
+      "tri-state-contract-failure": 1,
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 8.357,
+    "worker_seconds": 7.87,
+    "strict_per_screen_min": 7.18,
+    "selected_per_fetch_screen_hour": 430.777
+  },
+  "pydantic1": {
+    "start": "2026-12-16T00:38:40+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pydantic1.json",
+      "sha256": "eccd692a26f44c78bebf895b1bde240859c5b67f6b1c44444885b5a0a62558de"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pydantic1.json",
+      "sha256": "165914ec4c3043e2cfb30675ceb40da4c3b693718c8cb7e8a3669945564becaa"
+    },
+    "env": "swe-mile-next-v2-other2",
+    "planned": 2,
+    "statuses": {
+      "excluded": 1,
+      "strict": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 10.375,
+    "screen_seconds": 5.8,
+    "worker_seconds": 2.974,
+    "strict_per_screen_min": 10.345,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pymove1": {
+    "start": "2026-12-16T00:37:29+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pymove1.json",
+      "sha256": "a331eaba0a5be9667daa9987f0be3936e33aaf6a8acc62769d434542b9199f0d"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pymove1.json",
+      "sha256": "070980322dcf5052a610a9a53e272e26be1eb27fbff0976e638563cf6c9191e3"
+    },
+    "env": "swe-mile-next-v2-pymove",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "missing-dependency": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 6.407,
+    "screen_seconds": 6.287,
+    "worker_seconds": 4.523,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyt1": {
+    "start": "2026-12-15T23:52:15+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyt1.json",
+      "sha256": "f3848a60e427a48066e13536f2cb50ca2a2c89e3e5de279439a4f05d7e3e1355"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyt1.json",
+      "sha256": "0eaea303a850f507a470a41de56f92ef2ddea25ffe81b42cc5102fa98d67b459"
+    },
+    "env": "swe-mile-next-v2-pyt",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "missing-dependency": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 20.375,
+    "screen_seconds": 4.915,
+    "worker_seconds": 1.557,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyt2": {
+    "start": "2026-12-15T23:54:33+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyt2.json",
+      "sha256": "b4e377e56d33a3b41bc1fd8f13adda9316d4adad46444f5372c200e4582b2bfd"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyt2.json",
+      "sha256": "a61b1149326a3c6c3fd1d321a91ef7cc4279b02fa365ac48a30f848658608115"
+    },
+    "env": "swe-mile-next-v2-pyt2",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "missing-dependency": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 6.34,
+    "worker_seconds": 2.118,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyt3": {
+    "start": "2026-12-15T23:57:00+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyt3.json",
+      "sha256": "4493fc6c41ed2cedc812b7da822543f4ae93832b0fee422d8eb9ec8d3d4ce3b3"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyt3.json",
+      "sha256": "54fe0490bf2ac28cf8776b8f690ac472788c45d2e5069ffa360ed885c48b5d9f"
+    },
+    "env": "swe-mile-next-v2-pyt4",
+    "planned": 3,
+    "statuses": {
+      "strict": 2,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 2,
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 11.64,
+    "worker_seconds": 12.411,
+    "strict_per_screen_min": 10.309,
+    "selected_per_fetch_screen_hour": 618.557
+  },
+  "pyt4": {
+    "start": "2026-12-16T00:00:32+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyt4.json",
+      "sha256": "62fafb5d829208e0cc74bab7752916f79dd78010df034137b869b0c9a9e4501a"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyt4.json",
+      "sha256": "24a6d087b792b943615df0651abde93b30e576bfbc28438956ad9a4e419eb3a4"
+    },
+    "env": "swe-mile-next-v2-pyt5",
+    "planned": 3,
+    "statuses": {
+      "excluded": 1,
+      "archive-unavailable": 2
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 96.469,
+    "screen_seconds": 4.478,
+    "worker_seconds": 0.945,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "pyt5": {
+    "start": "2026-12-16T00:06:45+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyt5.json",
+      "sha256": "2e1e1d32be580655af51d72f536d828393027fce3a821f3592052ba03e4ce13b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyt5.json",
+      "sha256": "0bf1943170d35434c24a23d4d8a90e9711ee6305a033aac303f2a06b1fbcfb89"
+    },
+    "env": "swe-mile-next-v2-pyt5",
+    "planned": 2,
+    "statuses": {
+      "excluded": 1,
+      "strict": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 22.546,
+    "screen_seconds": 8.841,
+    "worker_seconds": 5.668,
+    "strict_per_screen_min": 6.787,
+    "selected_per_fetch_screen_hour": 114.697
+  },
+  "pyt7": {
+    "start": "2026-12-16T00:08:56+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pyt7.json",
+      "sha256": "c24e57c7fbc92d3f0df713355880f8abef7f02bc4366b2cef112f84e9aca738e"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/pyt7.json",
+      "sha256": "594a6df44e981edc6de7200b2ad931d9d9e49936db12c0de50ee9af3ef38661a"
+    },
+    "env": "swe-mile-next-v2-pyt6",
+    "planned": 1,
+    "statuses": {
+      "strict": 1
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 10.304,
+    "worker_seconds": 6.878,
+    "strict_per_screen_min": 5.823,
+    "selected_per_fetch_screen_hour": 349.379
+  },
+  "pythai1": {
+    "start": "2026-12-16T00:36:24+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/pythai1.json",
+      "sha256": "c0851043f599b529c3d20a229444100ac4d3b10dee79c4c8bdde7aaa9bd1ab9c"
+    },
+    "run": null,
+    "env": "swe-mile-next-v2-other2",
+    "planned": 2,
+    "statuses": {
+      "no-screen-run": 2
+    },
+    "diagnoses": {},
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 360.328,
+    "screen_seconds": 0,
+    "worker_seconds": 0,
+    "strict_per_screen_min": null,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "qisk1": {
+    "start": "2026-12-15T23:29:42+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/qisk1.json",
+      "sha256": "3d02be85c2427a564fb9900210e20742da665ad324aa79248ffc12d2644d1c44"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/qisk1.json",
+      "sha256": "b53a10c596e5239613bf755315f05fdf998903af36e0c8d2376cc9e239c83152"
+    },
+    "env": "swe-mile-next-v2-qisk",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "missing-dependency": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 14.766,
+    "worker_seconds": 13.95,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "quant1": {
+    "start": "2026-12-15T23:22:52+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/quant1.json",
+      "sha256": "a2051b15dad69007843f4f688d67164a0708fd9e5243ac201cbf14bf8031241b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/quant1.json",
+      "sha256": "fe8da3ea731aa248f1b95151a121255f540c016f6763c624dab721a7d78a9f4b"
+    },
+    "env": "swe-mile-next-v2-quant",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 1,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0,
+    "screen_seconds": 26.631,
+    "worker_seconds": 37.538,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "quant2": {
+    "start": "2026-12-15T23:47:27+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/quant2.json",
+      "sha256": "9c03fa14f8e1a7a81182aff298e4cebdeb9857753925d01d76a9e44c9399c860"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/quant2.json",
+      "sha256": "d29dc41060612f2736565e79ee224f6adc461d0aed556d684c36aee955512232"
+    },
+    "env": "swe-mile-next-v2-quant2",
+    "planned": 3,
+    "statuses": {
+      "strict": 2,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 2,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 80.808,
+    "worker_seconds": 115.271,
+    "strict_per_screen_min": 1.485,
+    "selected_per_fetch_screen_hour": 44.55
+  },
+  "quant3": {
+    "start": "2026-12-16T00:02:39+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/quant3.json",
+      "sha256": "4a8208f74bb1fef310aad1cb87c5d362b758f86999061d3dd5b1431c52bedf6a"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/quant3.json",
+      "sha256": "30a518159038dd2cb6e3263cdea061ca4d4671fa811d4529ceb63a8a91e3d9ec"
+    },
+    "env": "swe-mile-next-v2-quant2",
+    "planned": 10,
+    "statuses": {
+      "archive-unavailable": 10
+    },
+    "diagnoses": {},
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 307.75,
+    "screen_seconds": 5.687,
+    "worker_seconds": 0,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "ro1": {
+    "start": "2026-12-15T23:49:35+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/ro1.json",
+      "sha256": "83340843fbb27b50fbf9a76e592c0bcdd514fa8e0c6482de31a002aa1189ae84"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/ro1.json",
+      "sha256": "1b4d95178abaf5c3856c50a5de9dbc81fd4b2c0d256f479194ad6d5563f68f29"
+    },
+    "env": "swe-mile-next-v2-ro",
+    "planned": 4,
+    "statuses": {
+      "strict": 3,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 3,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 3,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 11.272,
+    "worker_seconds": 11.764,
+    "strict_per_screen_min": 15.969,
+    "selected_per_fetch_screen_hour": 958.126
+  },
+  "ro2": {
+    "start": "2026-12-15T23:51:50+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/ro2.json",
+      "sha256": "89d0179bbe3fafd189870f16e2eba30aeb4aaa25ee10cb063caf4108dc4925c9"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/ro2.json",
+      "sha256": "921bc069c4a7e854f9874f54d06ac8217b0141628fda4eb21c5987975a983dff"
+    },
+    "env": "swe-mile-next-v2-ro",
+    "planned": 8,
+    "statuses": {
+      "strict": 4,
+      "excluded": 2,
+      "archive-unavailable": 2
+    },
+    "diagnoses": {
+      "strict": 4,
+      "tri-state-contract-failure": 2
+    },
+    "qualified_in_v2_pool": 4,
+    "fetch_seconds": 73.421,
+    "screen_seconds": 14.126,
+    "worker_seconds": 19.12,
+    "strict_per_screen_min": 16.99,
+    "selected_per_fetch_screen_hour": 164.483
+  },
+  "ro3": {
+    "start": "2026-12-16T00:05:19+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/ro3.json",
+      "sha256": "a90638bf7b8717591cc4e4a224c80351365bd2e78225a6d1b8a4a7b78bc82064"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/ro3.json",
+      "sha256": "79d43f8908abda935ee339403b0ac3709928f39c35dde648eae91de232cbb537"
+    },
+    "env": "swe-mile-next-v2-ro",
+    "planned": 2,
+    "statuses": {
+      "excluded": 1,
+      "strict": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 12.578,
+    "screen_seconds": 10.152,
+    "worker_seconds": 7.016,
+    "strict_per_screen_min": 5.91,
+    "selected_per_fetch_screen_hour": 158.381
+  },
+  "robot1": {
+    "start": "2026-12-16T00:37:09+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/robot1.json",
+      "sha256": "3bb6dba325082476ecfd2e9400ded97dbc18e02226372f3e6e29cbd7409bb6b6"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/robot1.json",
+      "sha256": "0afe4da07918bdaeb4cdb4b216eadb602850c360d063e9184ad3d0faa574b7c3"
+    },
+    "env": "swe-mile-next-v2-robot",
+    "planned": 5,
+    "statuses": {
+      "excluded": 4,
+      "strict": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 2,
+      "tri-state-contract-failure": 2,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 17.203,
+    "screen_seconds": 12.05,
+    "worker_seconds": 15.958,
+    "strict_per_screen_min": 4.979,
+    "selected_per_fetch_screen_hour": 123.064
+  },
+  "robot2": {
+    "start": "2026-12-16T00:43:55+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/robot2.json",
+      "sha256": "981cfaa9ff5d5dd378f8958616ffa90015a3513dde68aece633e55970a814db4"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/robot2.json",
+      "sha256": "848bb4b90ca42716118726fb2b3e706511b2ad6ddeb0b7d74050c234c7ee29cb"
+    },
+    "env": "swe-mile-next-v2-robot2",
+    "planned": 3,
+    "statuses": {
+      "strict": 2,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 2,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 22.031,
+    "screen_seconds": 24.704,
+    "worker_seconds": 37.993,
+    "strict_per_screen_min": 4.858,
+    "selected_per_fetch_screen_hour": 154.06
+  },
+  "sc38b": {
+    "start": "2026-12-16T00:28:21+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sc38b.json",
+      "sha256": "cbc7b3e2016cb19e5ac9d776d82c72cf05434dc9e97f01917ccfd02ce7b6d1ac"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sc38b.json",
+      "sha256": "fba7912ab0acbaf4bc99b819e51c4629133513fb5169997f3d8cb8a499bd8732"
+    },
+    "env": "swe-mile-next-v2-sc38",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 12.861,
+    "worker_seconds": 13.86,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sc38c": {
+    "start": "2026-12-16T00:29:41+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sc38c.json",
+      "sha256": "2d5b7a8e22c7b05c46f4551cfd42fb90dcd5ef1748f16fa0e740d6ee7a4ae5a5"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sc38c.json",
+      "sha256": "16775ce2f2298999e3305ce5e5dc3cc0a7e42228553ffd568abec43995a8026f"
+    },
+    "env": "swe-mile-next-v2-sc38",
+    "planned": 1,
+    "statuses": {
+      "strict": 1
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 32.837,
+    "worker_seconds": 29.008,
+    "strict_per_screen_min": 1.827,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sci1": {
+    "start": "2026-12-16T00:15:58+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sci1.json",
+      "sha256": "943ad6044ca4aced0508c81e52e27c24d4ed5ed581356deaa704ab188e84ec80"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sci1.json",
+      "sha256": "243bd043ad0920a22ef9a39a72e946ac38b88a921e4fba97a44eef4a12ab7f95"
+    },
+    "env": "swe-mile-next-v2-sci39",
+    "planned": 6,
+    "statuses": {
+      "excluded": 6
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 3,
+      "missing-dependency": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 10.629,
+    "worker_seconds": 11.992,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sci2": {
+    "start": "2026-12-16T00:16:11+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sci2.json",
+      "sha256": "ea211a9cf30aa4a1278fd4e27de6d134d20374b50a6e9ac70a096b202ec7401d"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sci2.json",
+      "sha256": "c023f2e3565cdfaea3f5b445506c521ca9d5056b385b0b9f3e3514241bca7a2f"
+    },
+    "env": "swe-mile-next-v2-sci39",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 32.363,
+    "worker_seconds": 44.148,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sci38a": {
+    "start": "2026-12-16T00:26:08+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sci38a.json",
+      "sha256": "fcd3ccb34940d0cb103c8dd7690d19514791a3b7ca2a916d3dbcce9cc04a81cd"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sci38a.json",
+      "sha256": "12e1494f6ad0d052053687a25014cc60e44aecfe8ab7048b27d52b6c634b0560"
+    },
+    "env": "swe-mile-next-v2-sci38",
+    "planned": 7,
+    "statuses": {
+      "excluded": 6,
+      "strict": 1
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 6,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 34.809,
+    "worker_seconds": 41.879,
+    "strict_per_screen_min": 1.724,
+    "selected_per_fetch_screen_hour": 103.377
+  },
+  "scratch1": {
+    "start": "2026-12-16T00:15:21+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/scratch1.json",
+      "sha256": "3eab426a9eaf6a85665a9abf55efc79e84fc15258048a5100ddb0206bbd55fc3"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/scratch1.json",
+      "sha256": "1694cf2d89ba62ac6b9eecb6d2d9cc50f3e4012db4fa61d9808aa404b20b60cd"
+    },
+    "env": "swe-mile-next-v2-scratch",
+    "planned": 3,
+    "statuses": {
+      "excluded": 2,
+      "strict": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 2,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.414,
+    "worker_seconds": 7.365,
+    "strict_per_screen_min": 8.093,
+    "selected_per_fetch_screen_hour": 485.568
+  },
+  "scratch2": {
+    "start": "2026-12-16T00:20:41+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/scratch2.json",
+      "sha256": "9326b8e5415e5af0ad6f4c5def88c771462656db9f23b94f3155de5f19858544"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/scratch2.json",
+      "sha256": "2538205769dbe260eb874c3c4266c835fd6c6240afd268562dce1fd83ca84778"
+    },
+    "env": "swe-mile-next-v2-scratch",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "unresolved-test-execution-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 5.548,
+    "worker_seconds": 1.671,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sel1": {
+    "start": "2026-12-16T00:37:56+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sel1.json",
+      "sha256": "f1aca7475fbfee3f01195748083acb856dc443333ebd6a9c0960fc0aa660d52b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sel1.json",
+      "sha256": "ff65ba24ad4a6fd8e7cd0f5500aeeed3f53f5eabf47bbba79f17c070d315c654"
+    },
+    "env": "swe-mile-next-v2-robot",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 16.968,
+    "screen_seconds": 4.831,
+    "worker_seconds": 1.292,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sel2": {
+    "start": "2026-12-16T00:41:51+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sel2.json",
+      "sha256": "243467ef6a24eb73a461db9f10a2221d6bdec31cfaf8211a93879513bdbcf8d7"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sel2.json",
+      "sha256": "5ef306e19464713920f330494feeb975ee0ce340ba64312f0eef13c918b8c496"
+    },
+    "env": "swe-mile-next-v2-sel",
+    "planned": 3,
+    "statuses": {
+      "excluded": 1,
+      "strict": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 1,
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 10.604,
+    "worker_seconds": 11.712,
+    "strict_per_screen_min": 11.316,
+    "selected_per_fetch_screen_hour": 678.989
+  },
+  "sphinx1": {
+    "start": "2026-12-15T23:52:22+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sphinx1.json",
+      "sha256": "460a1c13ddcd581ad3528bf1c3ea10a27688f106e4def03e390d8b4d033c1786"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sphinx1.json",
+      "sha256": "983770b96492dd62692d35d96ef3079926e0240bdae2139a82db165963f40b53"
+    },
+    "env": "swe-mile-next-v2-sphinx",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "missing-dependency": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 5.096,
+    "worker_seconds": 0.796,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sphinx2": {
+    "start": "2026-12-15T23:54:41+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sphinx2.json",
+      "sha256": "397c61e77008f66d5d854ea2cfe087f5c6b4af30837e956f373f521d0eeca8c4"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sphinx2.json",
+      "sha256": "650ff10e4aa26ef8746d28e831324a602cd2f1d84169a6d84c6f162d354ac858"
+    },
+    "env": "swe-mile-next-v2-sphinx2",
+    "planned": 5,
+    "statuses": {
+      "excluded": 5
+    },
+    "diagnoses": {
+      "missing-dependency": 4,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 10.198,
+    "worker_seconds": 9.129,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "sql1": {
+    "start": "2026-12-15T23:47:19+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/sql1.json",
+      "sha256": "605e7dd0d238072e7ba9c9c3ed732d4051b28dceae26b1d1673f06fe57b47363"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/sql1.json",
+      "sha256": "69b30b09975688ae7dde7dc47c7e325d3a4e511be125ec4e94d65a54467505c4"
+    },
+    "env": "swe-mile-next-web1",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "collection-or-import-failure": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 5.725,
+    "worker_seconds": 2.044,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "stac1": {
+    "start": "2026-12-15T23:54:52+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/stac1.json",
+      "sha256": "bbec112c2663c3195663721bb2cc0a53a478a7338f936944109d7983d61bc9a2"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/stac1.json",
+      "sha256": "820ad003fb5f21789d76d2e3180dec5cb13dd4c477db39d75db9d22755992935"
+    },
+    "env": "swe-mile-next-v2-stac",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 9.149,
+    "worker_seconds": 9.566,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "stac2": {
+    "start": "2026-12-16T00:20:29+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/stac2.json",
+      "sha256": "84017b14e7e86a890e8c2778edc4b800a2b2a321b163d31c1a02f4d20423f178"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/stac2.json",
+      "sha256": "97900d2e1bdc6a1688611a314696346c8b36f00cfbc1b103f644d9935affe86b"
+    },
+    "env": "swe-mile-next-v2-stac2",
+    "planned": 4,
+    "statuses": {
+      "excluded": 4
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 4
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.015,
+    "screen_seconds": 13.244,
+    "worker_seconds": 15.088,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "tab1": {
+    "start": "2026-12-16T00:35:57+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/tab1.json",
+      "sha256": "687db7b7ad00a09bf576a5d089ef1caa164d8742b93dba50a3b0f336bd644c7b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/tab1.json",
+      "sha256": "0180403e88021c9294dcdc112e58b61551769ede5e4550813dd499a44051125a"
+    },
+    "env": "swe-mile-next-v2-other2",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 2.016,
+    "screen_seconds": 4.686,
+    "worker_seconds": 0.714,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "tab2": {
+    "start": "2026-12-16T00:38:58+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/tab2.json",
+      "sha256": "c323bb451f53d56b9028a6cc5a8d817128984914b86bb8a731f132cb521b8714"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/tab2.json",
+      "sha256": "dfbd99224de79d5573a64857d8e50c0ee1b6559e879fa2b1ddad74a821825065"
+    },
+    "env": "swe-mile-next-v2-pyd2",
+    "planned": 2,
+    "statuses": {
+      "strict": 2
+    },
+    "diagnoses": {
+      "strict": 2
+    },
+    "qualified_in_v2_pool": 2,
+    "fetch_seconds": 10.296,
+    "screen_seconds": 8.856,
+    "worker_seconds": 9.296,
+    "strict_per_screen_min": 13.55,
+    "selected_per_fetch_screen_hour": 375.94
+  },
+  "tab3": {
+    "start": "2026-12-16T00:43:25+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/tab3.json",
+      "sha256": "65fc98fb255b1f43eb9d4e04be2bb9ff79de065b0bf7983f12ea3d45694db521"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/tab3.json",
+      "sha256": "ea0e8704f5a1ebd3ae4024d370d52366cadb93b07ce33092619acf71e3d0db46"
+    },
+    "env": "swe-mile-next-v2-tab",
+    "planned": 2,
+    "statuses": {
+      "excluded": 2
+    },
+    "diagnoses": {
+      "missing-dependency": 2
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 4.145,
+    "worker_seconds": 1.624,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "tatsu1": {
+    "start": "2026-12-16T00:14:11+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/tatsu1.json",
+      "sha256": "b1a12892a48d2cdbc826c8a5a56b1a257544565f11e60d1c326409127ea9916b"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/tatsu1.json",
+      "sha256": "d5d0c4e3d85103404c6ce15c808280be1026a0ac332162a30bd6ea054db7a25c"
+    },
+    "env": "swe-mile-next-v2-tatsu",
+    "planned": 2,
+    "statuses": {
+      "strict": 1,
+      "excluded": 1
+    },
+    "diagnoses": {
+      "strict": 1,
+      "slow-tests": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.016,
+    "screen_seconds": 67.867,
+    "worker_seconds": 73.247,
+    "strict_per_screen_min": 0.884,
+    "selected_per_fetch_screen_hour": 53.032
+  },
+  "toolsx1": {
+    "start": "2026-12-16T01:02:43+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/toolsx1.json",
+      "sha256": "ba481f7cae3965d202d832bdeb5daa1e17c526ebd9b226ea34ff5b66e547ef82"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/toolsx1.json",
+      "sha256": "545f24883d460332c50162d6110bd4d0f692686da296105f105f270064326979"
+    },
+    "env": "swe-mile-next-v2-other2",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 44.266,
+    "screen_seconds": 3.793,
+    "worker_seconds": 0.355,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "uid1": {
+    "start": "2026-12-16T01:01:43+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/uid1.json",
+      "sha256": "e0434dc2e310e69ba5601b60e459f87fabf1d139b0c9a61f9a27e45f7096ab84"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/uid1.json",
+      "sha256": "cc6a82f0443cfcbcc30bf9569e3f2430b2c12dc8b21c753800e05ce0566ce2fc"
+    },
+    "env": "swe-mile-next-v2-identity",
+    "planned": 2,
+    "statuses": {
+      "excluded": 1,
+      "strict": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1,
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 9.615,
+    "worker_seconds": 7.7,
+    "strict_per_screen_min": 6.24,
+    "selected_per_fetch_screen_hour": 374.415
+  },
+  "uid2": {
+    "start": "2026-12-16T01:02:26+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/uid2.json",
+      "sha256": "f81974eecb2c7e511ee74ec1d18582b5827fd568287e41e82110485e40d97441"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/uid2.json",
+      "sha256": "e49e69d7f93b780bd7b91dd8a3c7c973bd8a29ee50745402552d27b9975bc7db"
+    },
+    "env": "swe-mile-next-v2-identity",
+    "planned": 3,
+    "statuses": {
+      "excluded": 3
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 3
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 10.471,
+    "worker_seconds": 13.663,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "util1": {
+    "start": "2026-12-15T23:56:13+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/util1.json",
+      "sha256": "90e743d8168e5df5ae42d129922df7e6f9b46648391658a0f0c90cc9b912f00f"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/util1.json",
+      "sha256": "db823d79e83e3cbdabeb6d99545aea99a230ff764f2342cd8ced231cd59d5caa"
+    },
+    "env": "swe-mile-next-v2-bio",
+    "planned": 4,
+    "statuses": {
+      "strict": 1,
+      "excluded": 3
+    },
+    "diagnoses": {
+      "strict": 1,
+      "missing-dependency": 1,
+      "sandbox-or-permission-failure": 1,
+      "collection-or-import-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 56.314,
+    "worker_seconds": 57.449,
+    "strict_per_screen_min": 1.065,
+    "selected_per_fetch_screen_hour": 63.927
+  },
+  "webextra1": {
+    "start": "2026-12-16T01:01:53+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/webextra1.json",
+      "sha256": "3a7a79b789f00e14cfb7ee9f608ebb70e1f36aef80aa6bb53139a8c19a42668a"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/webextra1.json",
+      "sha256": "2f19e5b6b70d19e7b47eb57b1d599fc7d6b9f15317c5517216784250c5f7bec4"
+    },
+    "env": "swe-mile-next-v2-django",
+    "planned": 1,
+    "statuses": {
+      "excluded": 1
+    },
+    "diagnoses": {
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 0,
+    "fetch_seconds": 11.156,
+    "screen_seconds": 3.949,
+    "worker_seconds": 0.689,
+    "strict_per_screen_min": 0.0,
+    "selected_per_fetch_screen_hour": 0.0
+  },
+  "xknx1": {
+    "start": "2026-12-15T23:47:34+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/xknx1.json",
+      "sha256": "413c477e6ff6dcd7748d5c3ca95843a69091759a6f5480a453d383431339a8ee"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/xknx1.json",
+      "sha256": "5f998c99f5db078d67471ef806381bba46be05774ecfcb9c21cbc6564f61aa96"
+    },
+    "env": "swe-mile-next-v2-xknx",
+    "planned": 4,
+    "statuses": {
+      "strict": 1,
+      "excluded": 3
+    },
+    "diagnoses": {
+      "strict": 1,
+      "missing-dependency": 3
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 1.407,
+    "screen_seconds": 16.852,
+    "worker_seconds": 12.317,
+    "strict_per_screen_min": 3.56,
+    "selected_per_fetch_screen_hour": 197.163
+  },
+  "xknx2": {
+    "start": "2026-12-15T23:51:38+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/xknx2.json",
+      "sha256": "60b83491748fd85093fbdd145b7a2ee1293bff37b945f49a8d3c68060d8efea3"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/xknx2.json",
+      "sha256": "8c43949cfe82adb0a83df5ff8646418a43cbc7168c1cc8842b48d3f437f2a1df"
+    },
+    "env": "swe-mile-next-v2-xknx2",
+    "planned": 5,
+    "statuses": {
+      "strict": 1,
+      "archive-unavailable": 4
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 110.109,
+    "screen_seconds": 14.247,
+    "worker_seconds": 9.654,
+    "strict_per_screen_min": 4.211,
+    "selected_per_fetch_screen_hour": 28.949
+  },
+  "xknx3": {
+    "start": "2026-12-15T23:55:03+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/xknx3.json",
+      "sha256": "d610df04f562e55415f28a2fbfd4c40e7c061183e0fa6c19bb276bc5d069ac98"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/xknx3.json",
+      "sha256": "add7441df5bda6cf9708cfe0617cd350012a10a6f0bd70efdead31e32e0e6584"
+    },
+    "env": "swe-mile-next-v2-xknx2",
+    "planned": 1,
+    "statuses": {
+      "strict": 1
+    },
+    "diagnoses": {
+      "strict": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 0.0,
+    "screen_seconds": 7.364,
+    "worker_seconds": 3.815,
+    "strict_per_screen_min": 8.148,
+    "selected_per_fetch_screen_hour": 488.865
+  },
+  "xknx4": {
+    "start": "2026-12-16T00:06:09+08:00",
+    "manifest": {
+      "path": "results/pool-v2/plans/xknx4.json",
+      "sha256": "0243d40c4e692b68fd7f68caa6ad6e78d06dfec58c1fd966aff361d49b081d55"
+    },
+    "run": {
+      "path": "results/pool-v2/runs/xknx4.json",
+      "sha256": "f9cb98bee059792d7fe215980953c382cf24a0b53d7fb456e687c7a48b4914e6"
+    },
+    "env": "swe-mile-next-v2-xknx2",
+    "planned": 4,
+    "statuses": {
+      "excluded": 3,
+      "strict": 1
+    },
+    "diagnoses": {
+      "missing-dependency": 2,
+      "strict": 1,
+      "tri-state-contract-failure": 1
+    },
+    "qualified_in_v2_pool": 1,
+    "fetch_seconds": 38.454,
+    "screen_seconds": 11.415,
+    "worker_seconds": 11.585,
+    "strict_per_screen_min": 5.256,
+    "selected_per_fetch_screen_hour": 72.189
+  }
+}

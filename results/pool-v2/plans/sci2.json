@@ -1,0 +1,26 @@
+{
+  "label": "sci2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-sci39",
+  "rows": [
+    {
+      "id": "pvlib__pvlib-python-253",
+      "repo": "pvlib/pvlib-python",
+      "base_commit": "0b918f1d1f71e3904e5ff05c5acbe753fe5bedcc",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pvlib__pvlib-python-509",
+      "repo": "pvlib/pvlib-python",
+      "base_commit": "24980408a6c590aa8903a7a7ca209a3484c90a3c",
+      "cohort": "retained"
+    },
+    {
+      "id": "pvlib__pvlib-python-213",
+      "repo": "pvlib/pvlib-python",
+      "base_commit": "85e0e005a35bc0821493b7570ea161a5a08a3ce4",
+      "cohort": "retained"
+    }
+  ]
+}

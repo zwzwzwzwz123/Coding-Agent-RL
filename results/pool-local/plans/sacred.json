@@ -1,0 +1,26 @@
+{
+  "label": "sacred",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-sacred",
+  "rows": [
+    {
+      "id": "idsia__sacred-868",
+      "repo": "IDSIA/sacred",
+      "base_commit": "ff189c55dabe17e5f5bf2e7df44512e1a5926fe8",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "brettcannon__gidgethub-46",
+      "repo": "brettcannon/gidgethub",
+      "base_commit": "5313f72077095eefe08b402bf07898d584476595",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "warpnet__salt-lint-231",
+      "repo": "warpnet/salt-lint",
+      "base_commit": "ab17ad972c36ceb3d91ccae0bdabebadb040e324",
+      "cohort": "prior-easy"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "leg1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-py39",
+  "rows": [
+    {
+      "id": "neogeny__tatsu-67",
+      "repo": "neogeny/TatSu",
+      "base_commit": "677e51bed96fd15ce689b76e6f60f7251975eff2",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "neogeny__tatsu-103",
+      "repo": "neogeny/TatSu",
+      "base_commit": "27f5a1a90578d898a07d347d8df547bb52b912ad",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "neogeny__tatsu-83",
+      "repo": "neogeny/TatSu",
+      "base_commit": "4aa9636ab1a77a24a5b60eeb06575aee5cf20dd7",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "neogeny__tatsu-97",
+      "repo": "neogeny/TatSu",
+      "base_commit": "9cae439febc26e686260a0a6c04e805f7f97a45c",
+      "cohort": "retained"
+    }
+  ]
+}

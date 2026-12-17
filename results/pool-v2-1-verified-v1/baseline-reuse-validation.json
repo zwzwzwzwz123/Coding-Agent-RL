@@ -1,0 +1,28 @@
+{
+  "main": {
+    "run": "scale-full",
+    "config": "configs/scale-full.json",
+    "config_sha256": "d7159e7a20599aef9e461453102c8d7230d063c85a3838584aa0f8f00f7a70a4",
+    "split": "configs/split-scale.json",
+    "split_sha256": "374d004b7b2ad0db2039b2fe0008885da1702a54f484eeebb710f9bd667cb201",
+    "tasks": 32,
+    "attempts": 128,
+    "solved_attempts": 17,
+    "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "trace_validation": "passed",
+    "reuse": "eligible under frozen evaluation-plan conditions"
+  },
+  "reserve": {
+    "run": "scale-reserve",
+    "config": "configs/scale-reserve.json",
+    "config_sha256": "c77ff4df07b0fd9f220e859faeef4e945e69c9ab56b6a22462ad7686ccf73699",
+    "split": "configs/split-reserve.json",
+    "split_sha256": "13f6630b976611a61c34cf132f88cc60ea833f314824437577e63e9bd683917e",
+    "tasks": 9,
+    "attempts": 36,
+    "solved_attempts": 1,
+    "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "trace_validation": "passed",
+    "reuse": "eligible under frozen evaluation-plan conditions"
+  }
+}

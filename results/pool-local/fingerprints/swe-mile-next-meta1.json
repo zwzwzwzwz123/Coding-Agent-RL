@@ -1,0 +1,15 @@
+{
+  "packages": "results/pool-local/env/swe-mile-next-meta1.json",
+  "packages_sha256": "4a70d6018eb44f1848257d454a0c2ee588ef075e0c2538bfa1fcde0ce478119b",
+  "wheel_locks": {
+    "results/pool-local/env/swe-mile-next-meta1-wheels.json": "7da207e50e072901dd3bf41a15586e6b42be9c59b072763b5f77c26a49a218b2"
+  },
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "deps": {
+    "files": 21372,
+    "sha256": "8bd860e93e9533053c359f65f26f0f26ee8fcce6dee5a3a6b88c3b241fb0db7a"
+  }
+}

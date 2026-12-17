@@ -1,0 +1,32 @@
+{
+  "label": "stac2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-stac2",
+  "rows": [
+    {
+      "id": "stac-utils__pystac-client-364",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "0390adf2946d3d096dd94a7a350121124230c076",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "stac-utils__pystac-client-373",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "2b00b1e3fdcde3806ac0a440ad08b2afdbadbc77",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "stac-utils__pystac-client-338",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "00e4c98ea3900ed0babccecb1fd7c29d89fb25a2",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "stac-utils__pystac-client-362",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "e04a25f836a9a04032db51a14c066b2380a74b40",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

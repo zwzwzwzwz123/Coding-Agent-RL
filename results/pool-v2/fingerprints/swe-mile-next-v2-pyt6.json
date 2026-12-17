@@ -1,0 +1,40 @@
+{
+  "name": "swe-mile-next-v2-pyt6",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-pyt6.json": "eb70947b0740e646ab63904ff83fa470cad922613cc3fd73151ec74310a17473",
+    "results/pool-v2/env/swe-mile-next-v2-pyt6-wheels.json": "5acf9dcd86a75b4a43c851eed06a3e6dd9bab6e41d8cd2d58f9a220c6ff53023",
+    "artifacts/pool-local/wheels/pybaum-0.1.1-py3-none-any.whl": "1d9fbc10f39259112d17fb814459a33468e654079e326c20f63f28dc7996ecc2",
+    "results/pool-v2/env/swe-mile-next-v2-pyt4.json": "e4bdc9c1077201a0917be6ef9f056c9864589c381e0ecd6da96cffdf29c98771",
+    "results/pool-v2/env/swe-mile-next-v2-pyt4-wheels.json": "9a0e25e540a9419bdf945b1d7a94eafbabe026ef10c6e9ef8427217ce5d9a558",
+    "artifacts/pool-local/wheels/tomli_w-1.0.0-py3-none-any.whl": "9f2a07e8be30a0729e533ec968016807069991ae2fd921a78d42f429ae5f4463",
+    "results/pool-v2/env/swe-mile-next-v2-pyt3.json": "f715a74c51833027f98f4b0056a0e9551f31785cf8e67a07387239f90445f878",
+    "results/pool-v2/env/swe-mile-next-v2-pyt3-wheels.json": "74b59af4fee0f9d035d2f627f789a1fcbb9be99e84ef36da4afca202e5a2a840",
+    "artifacts/pool-local/wheels/click_spinner-0.1.10-py2.py3-none-any.whl": "d1ffcff1fdad9882396367f15fb957bcf7f5c64ab91927dee2127e0d2991ee84",
+    "artifacts/pool-local/wheels/pony-0.7.17-py3-none-any.whl": "c37e9b44f975d147b79cf56925b16b0e40b2b47ba5958d0c01579f37a5a24f7c",
+    "results/pool-v2/env/swe-mile-next-v2-pyt2.json": "58f6b64ce8b1251554e6f9992bcbb7aabaf44f4da803e07e1ce37695cef6b67c",
+    "results/pool-v2/env/swe-mile-next-v2-pyt2-wheels.json": "12a6fa07819e26d6b76a350e529fcb2de5ef2526aeb57cb8a8ec303e7ca3b487",
+    "artifacts/pool-local/wheels/click_default_group-1.2.4-py2.py3-none-any.whl": "9b60486923720e7fc61731bdb32b617039aba820e22e1c88766b1125592eaa5f",
+    "results/pool-v2/env/swe-mile-next-v2-pyt.json": "822f71670add82afb671555f01519d1f6570bf02f334d59067b98e53883ffdf8",
+    "results/pool-v2/env/swe-mile-next-v2-pyt-wheels.json": "7999c8563cddede3618a7024a5e1c4c3049ea819440205145a92672f99476832",
+    "artifacts/pool-local/wheels/cloudpickle-3.0.0-py3-none-any.whl": "246ee7d0c295602a036e86369c77fecda4ab17b506496730f2f576d9016fd9c7",
+    "artifacts/pool-local/wheels/fsspec-2024.3.1-py3-none-any.whl": "918d18d41bf73f0e2b261824baeb1b124bcf771767e3a26425cd7dec3332f512",
+    "artifacts/pool-local/wheels/markdown_it_py-3.0.0-py3-none-any.whl": "355216845c60bd96232cd8d8c40e8f9765cc86f46880e43a8fd22dc1a1a8cab1",
+    "artifacts/pool-local/wheels/mdurl-0.1.2-py3-none-any.whl": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "artifacts/pool-local/wheels/pathspec-0.12.1-py3-none-any.whl": "a0d503e138a4c123b27490a4f7beda6a01c6f288df0e4a8b79c7eb0dc7b4cc08",
+    "artifacts/pool-local/wheels/pytest_cases-3.8.5-py2.py3-none-any.whl": "0c8e3727f6494e65b47321adbd94c767277c7b5de1bd40dd518a13f7443b1fff",
+    "artifacts/pool-local/wheels/rich-13.7.1-py3-none-any.whl": "4edbae314f59eb482f54e9e30bf00d33350aaa94f4bfcd4e9e3110e64d0d7222",
+    "artifacts/pool-local/wheels/universal_pathlib-0.2.2-py3-none-any.whl": "9bc176112d593348bb29806a47e409eda78dff8d95391d66dd6f85e443aaa75d",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 21871,
+    "sha256": "cfa9d589579eb88e134dad6f62e05fbe9ec3c2558899e0ecd86301d04ae8916b"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

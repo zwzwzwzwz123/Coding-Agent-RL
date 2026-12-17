@@ -1,0 +1,44 @@
+{
+  "label": "pd4",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-pd15",
+  "rows": [
+    {
+      "id": "alteryx__woodwork-687",
+      "repo": "alteryx/woodwork",
+      "base_commit": "f15380286c45c4569afebea3f51a92b6cfb17abb",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "alteryx__woodwork-640",
+      "repo": "alteryx/woodwork",
+      "base_commit": "7bde24e9c9b5c5a0e228b4c62c094fced9901c3b",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "alteryx__woodwork-651",
+      "repo": "alteryx/woodwork",
+      "base_commit": "2b4486f3a4aa825300c7850dc8efd30838965bcc",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "alteryx__woodwork-943",
+      "repo": "alteryx/woodwork",
+      "base_commit": "6b25ea27102b6388dadc5864975655ffc4bffc5f",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-1594",
+      "repo": "alteryx/woodwork",
+      "base_commit": "10b59f10ee00ab37efd42075bf58b35feb72b697",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "alteryx__woodwork-685",
+      "repo": "alteryx/woodwork",
+      "base_commit": "e73e1293bd34ecec41acbc2abe6730edb8191c7e",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

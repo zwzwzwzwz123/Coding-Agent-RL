@@ -1,0 +1,80 @@
+{
+  "label": "meta1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-meta1",
+  "rows": [
+    {
+      "id": "martinthoma__flake8-simplify-90",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "136c60d9ed2ef0076f7d229a6c0b64925d6a543e",
+      "cohort": "retained"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-94",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "31ce0a3d0845f18e316f36189f9ba2e303a5429e",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-96",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "25252440c066ed4a1e8c908260846619af23d0bd",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-110",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "1cae5b54448e1c33c4a661d8f011aa957fb8eeaf",
+      "cohort": "retained"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-112",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "57b97a8668e7cded83601729660f4fbc5ddba5d8",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-124",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "91f371fbc561b67dfec14284b9f70ae5fc88e70d",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "peopledoc__workalendar-242",
+      "repo": "peopledoc/workalendar",
+      "base_commit": "cd8bb723095fd86fba1924b344a48a6b13b66e79",
+      "cohort": "retained"
+    },
+    {
+      "id": "peopledoc__workalendar-424",
+      "repo": "peopledoc/workalendar",
+      "base_commit": "aa49ec6a7207f8849643cb1308ec78354e44a5d5",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "pycqa__flake8-1535",
+      "repo": "PyCQA/flake8",
+      "base_commit": "ca573a7ccf2d4a1c7df0b577bb6d3455c941e828",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__flake8-1576",
+      "repo": "PyCQA/flake8",
+      "base_commit": "dba40df8d190f0fa9f76581d34bbf47a383b30fa",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__flake8-1631",
+      "repo": "PyCQA/flake8",
+      "base_commit": "3f4872a4d831947b888e15fdb9986e7cc216a8f2",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "pycqa__flake8-1642",
+      "repo": "PyCQA/flake8",
+      "base_commit": "446b18d35a5fa0be6b3531d30a0706fc82247313",
+      "cohort": "prior-easy"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  [
+    "leg1",
+    "py39",
+    [
+      "neogeny__tatsu-67",
+      "neogeny__tatsu-103",
+      "neogeny__tatsu-83",
+      "neogeny__tatsu-97"
+    ],
+    2
+  ],
+  [
+    "leg2",
+    "py39",
+    [
+      "boto__botocore-572",
+      "s-knibbs__dataclasses-jsonschema-191",
+      "s-knibbs__dataclasses-jsonschema-135",
+      "s-knibbs__dataclasses-jsonschema-116",
+      "networkx__networkx-3072"
+    ],
+    2
+  ],
+  [
+    "net1",
+    "net",
+    [
+      "xknx__xknx-454",
+      "xknx__xknx-485",
+      "xknx__xknx-832"
+    ],
+    2
+  ]
+]

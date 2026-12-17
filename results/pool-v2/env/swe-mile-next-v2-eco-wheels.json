@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-htt",
+  "parent_sha256": "05a0583528d6c681edf29a08bb09274bfdcab75caaea4927d9ceb704557f2460",
+  "pins": [
+    "pytest-asyncio==0.23.8",
+    "semantic-version==2.10.0"
+  ],
+  "wheels": {
+    "pytest_asyncio-0.23.8-py3-none-any.whl": "50265d892689a5faefb84df80819d1ecef566eb3549cf915dfb33569359d1ce2",
+    "semantic_version-2.10.0-py2.py3-none-any.whl": "de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177"
+  }
+}

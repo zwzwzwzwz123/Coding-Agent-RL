@@ -1,0 +1,7 @@
+{
+  "Package": "libpython3.8-minimal",
+  "Version": "3.8.2-1ubuntu1",
+  "Depends": "libc6 (>= 2.4), libssl1.1 (>= 1.1.1)",
+  "Filename": "pool/main/p/python3.8/libpython3.8-minimal_3.8.2-1ubuntu1_amd64.deb",
+  "SHA256": "70686b82fdbc4dd1514c30bdff299ab6bc4f6e4a3a0d3f50c324d64720d25378"
+}

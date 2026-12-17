@@ -1,0 +1,20 @@
+{
+  "name": "swe-mile-next-v2-pd15",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-pd15.json": "1e4cf1cb74dfe680742a13d334cd43b853880f9e9bcdecad51829c86c2e38ed2",
+    "results/pool-v2/env/swe-mile-next-v2-pd15-wheels.json": "4bdcb412cf5eebe31edb9a21b7a40243e70509cbd5f48932c2e9dff828572db5",
+    "artifacts/pool-local/wheels/pandas-1.5.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "7a0a56cef15fd1586726dace5616db75ebcfec9179a3a55e78f72c5639fa2a23",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 20057,
+    "sha256": "dc1f613e1ea96238f22528fef28f57615d4668e9b2845b768d408723e8b4f9e9"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

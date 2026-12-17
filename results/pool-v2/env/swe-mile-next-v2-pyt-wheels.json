@@ -1,0 +1,24 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "cloudpickle==3.0.0",
+    "fsspec==2024.3.1",
+    "markdown-it-py==3.0.0",
+    "mdurl==0.1.2",
+    "pathspec==0.12.1",
+    "pytest-cases==3.8.5",
+    "rich==13.7.1",
+    "universal-pathlib==0.2.2"
+  ],
+  "wheels": {
+    "cloudpickle-3.0.0-py3-none-any.whl": "246ee7d0c295602a036e86369c77fecda4ab17b506496730f2f576d9016fd9c7",
+    "fsspec-2024.3.1-py3-none-any.whl": "918d18d41bf73f0e2b261824baeb1b124bcf771767e3a26425cd7dec3332f512",
+    "markdown_it_py-3.0.0-py3-none-any.whl": "355216845c60bd96232cd8d8c40e8f9765cc86f46880e43a8fd22dc1a1a8cab1",
+    "mdurl-0.1.2-py3-none-any.whl": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "pathspec-0.12.1-py3-none-any.whl": "a0d503e138a4c123b27490a4f7beda6a01c6f288df0e4a8b79c7eb0dc7b4cc08",
+    "pytest_cases-3.8.5-py2.py3-none-any.whl": "0c8e3727f6494e65b47321adbd94c767277c7b5de1bd40dd518a13f7443b1fff",
+    "rich-13.7.1-py3-none-any.whl": "4edbae314f59eb482f54e9e30bf00d33350aaa94f4bfcd4e9e3110e64d0d7222",
+    "universal_pathlib-0.2.2-py3-none-any.whl": "9bc176112d593348bb29806a47e409eda78dff8d95391d66dd6f85e443aaa75d"
+  }
+}

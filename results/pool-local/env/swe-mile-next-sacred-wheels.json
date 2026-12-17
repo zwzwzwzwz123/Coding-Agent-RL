@@ -1,0 +1,28 @@
+{
+  "parent": "swe-mile-next-light2",
+  "parent_sha256": "396a18dcbb918a6b3b37fc7d8fab3b9e37d9077f4d9d5370e5af923434f726a6",
+  "pins": [
+    "docopt-ng==0.9.0",
+    "gitdb==4.0.11",
+    "gitpython==3.1.43",
+    "jsonpickle==2.2.0",
+    "munch==2.5.0",
+    "pathspec==0.11.2",
+    "py-cpuinfo==9.0.0",
+    "smmap==5.0.1",
+    "uritemplate==4.1.1",
+    "wrapt==1.16.0"
+  ],
+  "wheels": {
+    "docopt_ng-0.9.0-py3-none-any.whl": "bfe4c8b03f9fca424c24ee0b4ffa84bf7391cb18c29ce0f6a8227a3b01b81ff9",
+    "gitdb-4.0.11-py3-none-any.whl": "81a3407ddd2ee8df444cbacea00e2d038e40150acfa3001696fe0dcf1d3adfa4",
+    "GitPython-3.1.43-py3-none-any.whl": "eec7ec56b92aad751f9912a73404bc02ba212a23adb2c7098ee668417051a1ff",
+    "jsonpickle-2.2.0-py2.py3-none-any.whl": "de7f2613818aa4f234138ca11243d6359ff83ae528b2185efdd474f62bcf9ae1",
+    "munch-2.5.0-py2.py3-none-any.whl": "6f44af89a2ce4ed04ff8de41f70b226b984db10a91dcc7b9ac2efc1c77022fdd",
+    "pathspec-0.11.2-py3-none-any.whl": "1d6ed233af05e679efb96b1851550ea95bbb64b7c490b0f5aa52996c11e92a20",
+    "py_cpuinfo-9.0.0-py3-none-any.whl": "859625bc251f64e21f077d099d4162689c762b5d6a4c3c97553d56241c9674d5",
+    "smmap-5.0.1-py3-none-any.whl": "e6d8668fa5f93e706934a62d7b4db19c8d9eb8cf2adbb75ef1b675aa332b69da",
+    "uritemplate-4.1.1-py2.py3-none-any.whl": "830c08b8d99bdd312ea4ead05994a38e8936266f84b9a7878232db50b044e02e",
+    "wrapt-1.16.0-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "ac83a914ebaf589b69f7d0a1277602ff494e21f4c2f743313414378f8f50a4cf"
+  }
+}

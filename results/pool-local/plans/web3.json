@@ -1,0 +1,20 @@
+{
+  "label": "web3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-web3",
+  "rows": [
+    {
+      "id": "apiflask__apiflask-322",
+      "repo": "apiflask/apiflask",
+      "base_commit": "aeef5b397f2fd0cbda831480ab16812b2fde5043",
+      "cohort": "retained"
+    },
+    {
+      "id": "apiflask__apiflask-353",
+      "repo": "apiflask/apiflask",
+      "base_commit": "dd9c2bf51a8b2251c0970d68f727f5f5431d4ec9",
+      "cohort": "retained"
+    }
+  ]
+}

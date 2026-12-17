@@ -1,0 +1,49 @@
+{
+  "parent": "swe-mile-next-web3",
+  "parent_sha256": "ae45d4c606134d2422e2a91a7906a5bfab576d00763771fc58477f247b7781cb",
+  "pins": [
+    "apispec==6.6.1",
+    "blinker==1.8.2",
+    "flask-marshmallow==1.2.1",
+    "flask==3.0.3",
+    "itsdangerous==2.2.0",
+    "marshmallow==3.21.3",
+    "webargs==8.4.0",
+    "werkzeug==3.0.3"
+  ],
+  "wheels": {
+    "apispec-6.6.1-py3-none-any.whl": "6460315cb38ac6a2ff42d9e2b8dc0435c37d4428d3abeda96ff97b5dc8eb6b94",
+    "blinker-1.8.2-py3-none-any.whl": "1779309f71bf239144b9399d06ae925637cf6634cf6bd131104184531bf67c01",
+    "flask_marshmallow-1.2.1-py3-none-any.whl": "10b5048ecfaa26f7c8d0aed7d81083164450e6be8e81c04b3d4a586b3f7b6678",
+    "flask-3.0.3-py3-none-any.whl": "34e815dfaa43340d1d15a5c3a02b8476004037eb4840b34910c6e21679d288f3",
+    "itsdangerous-2.2.0-py3-none-any.whl": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef",
+    "marshmallow-3.21.3-py3-none-any.whl": "86ce7fb914aa865001a4b2092c4c2872d13bc347f3d42673272cabfdbad386f1",
+    "webargs-8.4.0-py3-none-any.whl": "22324305fbca6a2c4cce1235280e8b56372fb3211a8dac2ac8ed1948315a6f53",
+    "werkzeug-3.0.3-py3-none-any.whl": "fc9645dc43e03e4d630d23143a04a7f947a9a3b5727cd535fdfe155a17cc48c8"
+  },
+  "remove": [
+    "apispec",
+    "flask",
+    "flask-marshmallow",
+    "itsdangerous",
+    "marshmallow",
+    "webargs",
+    "werkzeug"
+  ],
+  "omitted": [
+    "Flask-2.1.3.dist-info",
+    "Werkzeug-2.2.3.dist-info",
+    "apispec",
+    "apispec-5.2.2.dist-info",
+    "flask",
+    "flask_marshmallow",
+    "flask_marshmallow-0.14.0.dist-info",
+    "itsdangerous",
+    "itsdangerous-2.1.2.dist-info",
+    "marshmallow",
+    "marshmallow-3.19.0.dist-info",
+    "webargs",
+    "webargs-8.2.0.dist-info",
+    "werkzeug"
+  ]
+}

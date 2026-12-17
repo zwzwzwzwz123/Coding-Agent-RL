@@ -1,0 +1,356 @@
+{
+  "v2_lock": "4da7ac458b97f3f8a4c8c02ac56908e2c7d25bbe8d8ec3576d3b7cf98273df2a",
+  "v1_lock": "ac479f13a5f76a41604d7568e2992b25ac7d2f92aca46a3e281a39804bedf2d7",
+  "v1_entries": 114,
+  "v2_entries": 1498,
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "revision": "03cc767ee33126b7fc7890ad57047e9dd6914cca",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "parquet": 6272,
+  "python": 1952,
+  "filternorm": 887,
+  "funnel": {
+    "v1_reviewed": 600,
+    "v1_strict": 156,
+    "reviewed_total": 746,
+    "legacy_retested": 166,
+    "new_ids": 146,
+    "v2_screened": 312,
+    "v2_test_attempts": 452,
+    "v2_strict": 137,
+    "v2_completed_rechecks": 145,
+    "recovered": 86,
+    "recovered_selected": 75,
+    "infra_recovered_selected": 60,
+    "v2_recovered_train": 71,
+    "v2_infra_recovered": 68,
+    "v2_infra_train": 59,
+    "v1_recovered": 41,
+    "v1_recovered_in_pool": 30,
+    "v1_recovered_in_train": 27,
+    "last_diagnoses": {
+      "strict": 137,
+      "missing-dependency": 37,
+      "unresolved-test-execution-failure": 8,
+      "tri-state-contract-failure": 90,
+      "collection-or-import-failure": 31,
+      "slow-tests": 7,
+      "sandbox-or-permission-failure": 2
+    },
+    "strict_decisions": {
+      "selected": 221,
+      "scope-risk": 12,
+      "repository-cap": 21,
+      "overlapping-source-fix": 1,
+      "issue-includes-implementation": 17,
+      "release-only": 2,
+      "issue-truncation-risk": 6,
+      "underspecified": 4,
+      "test-only-request": 1,
+      "unstable-pilot": 1,
+      "unreachable": 3,
+      "issue-reward-mismatch": 2,
+      "incomplete-intermediate-probe": 1,
+      "duplicate": 1
+    }
+  },
+  "isolation": {
+    "held_ids": 103,
+    "blocked_repos": 49,
+    "held_overlap": 0,
+    "exact_key_collisions": 0,
+    "unique_commits": 221,
+    "pair_review_at_0_7": [],
+    "text_review": {
+      "amaranth-lang__amaranth-1146": {
+        "chars": 95,
+        "overlapping_lines": 0,
+        "diff": false,
+        "hint": false
+      },
+      "amaranth-lang__amaranth-798": {
+        "chars": 1062,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "apiflask__apiflask-322": {
+        "chars": 182,
+        "overlapping_lines": 2,
+        "diff": false,
+        "hint": false
+      },
+      "boto__botocore-746": {
+        "chars": 3429,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "cuthbertlab__music21-1475": {
+        "chars": 1724,
+        "overlapping_lines": 0,
+        "diff": false,
+        "hint": true
+      },
+      "d0c-s4vage__pfp-128": {
+        "chars": 3033,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "elastic__curator-469": {
+        "chars": 1703,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "getmoto__moto-6785": {
+        "chars": 7284,
+        "overlapping_lines": 0,
+        "diff": false,
+        "hint": false
+      },
+      "laspy__laspy-327": {
+        "chars": 1454,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "mondeja__mkdocs-include-markdown-plugin-46": {
+        "chars": 335,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "narwhals-dev__narwhals-2128": {
+        "chars": 84,
+        "overlapping_lines": 0,
+        "diff": false,
+        "hint": false
+      },
+      "neogeny__tatsu-35": {
+        "chars": 2754,
+        "overlapping_lines": 2,
+        "diff": false,
+        "hint": false
+      },
+      "openwisp__netjsonconfig-325": {
+        "chars": 265,
+        "overlapping_lines": 2,
+        "diff": false,
+        "hint": false
+      },
+      "pvlib__pvlib-python-253": {
+        "chars": 75,
+        "overlapping_lines": 0,
+        "diff": false,
+        "hint": false
+      },
+      "py-pdf__pypdf2-787": {
+        "chars": 4992,
+        "overlapping_lines": 0,
+        "diff": false,
+        "hint": false
+      },
+      "pycqa__flake8-1642": {
+        "chars": 1958,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "pyomo__pyomo-2852": {
+        "chars": 5540,
+        "overlapping_lines": 0,
+        "diff": false,
+        "hint": false
+      },
+      "pyomo__pyomo-3541": {
+        "chars": 4501,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "pytest-dev__pyfakefs-1163": {
+        "chars": 821,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "sdv-dev__rdt-762": {
+        "chars": 1450,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "sdv-dev__rdt-832": {
+        "chars": 1201,
+        "overlapping_lines": 2,
+        "diff": false,
+        "hint": false
+      },
+      "stfc__psyclone-2309": {
+        "chars": 407,
+        "overlapping_lines": 1,
+        "diff": false,
+        "hint": false
+      },
+      "yt-project__unyt-72": {
+        "chars": 1534,
+        "overlapping_lines": 5,
+        "diff": false,
+        "hint": false
+      }
+    },
+    "pool_filternorm": 125,
+    "training_filternorm": 114
+  },
+  "pool": {
+    "tasks": 221,
+    "repositories": 65,
+    "max_per_repo": 10,
+    "one_task_repositories": 25,
+    "coverage": {
+      "mean_seconds": {
+        "min": 0.1895,
+        "median": 1.0696,
+        "max": 7.7577
+      },
+      "changed_lines": {
+        "min": 1,
+        "median": 15,
+        "max": 223
+      },
+      "editable": {
+        "min": 1,
+        "median": 1,
+        "max": 8
+      },
+      "f2p": {
+        "min": 1,
+        "median": 1,
+        "max": 16
+      },
+      "p2p": {
+        "min": 1,
+        "median": 25,
+        "max": 906
+      },
+      "turns": {
+        "min": 4,
+        "median": 5,
+        "max": 14
+      },
+      "edits": {
+        "min": 1,
+        "median": 2,
+        "max": 11
+      },
+      "max_action": {
+        "min": 33,
+        "median": 191,
+        "max": 648
+      },
+      "max_prompt": {
+        "min": 687,
+        "median": 1408,
+        "max": 6112
+      }
+    },
+    "edits": 694,
+    "partial": 26,
+    "transient_p2p_regression": 71,
+    "sandbox_python": {
+      "3.10.12": 201,
+      "3.8.2": 6,
+      "3.9.2": 14
+    },
+    "relevant_partially_editable": 93,
+    "scopes": {
+      "medium": 128,
+      "broad": 26,
+      "compact": 67
+    },
+    "multi_f2p": 89,
+    "multi_file": 65
+  },
+  "training": {
+    "tasks": 200,
+    "repositories": 65,
+    "max_per_repo": 10,
+    "one_task_repositories": 27,
+    "coverage": {
+      "mean_seconds": {
+        "min": 0.1895,
+        "median": 0.98325,
+        "max": 7.7577
+      },
+      "changed_lines": {
+        "min": 1,
+        "median": 15.0,
+        "max": 223
+      },
+      "editable": {
+        "min": 1,
+        "median": 1.0,
+        "max": 8
+      },
+      "f2p": {
+        "min": 1,
+        "median": 1.0,
+        "max": 16
+      },
+      "p2p": {
+        "min": 1,
+        "median": 25.0,
+        "max": 906
+      },
+      "turns": {
+        "min": 4,
+        "median": 5.0,
+        "max": 14
+      },
+      "edits": {
+        "min": 1,
+        "median": 2.0,
+        "max": 11
+      },
+      "max_action": {
+        "min": 39,
+        "median": 194.0,
+        "max": 560
+      },
+      "max_prompt": {
+        "min": 687,
+        "median": 1403.5,
+        "max": 6112
+      }
+    },
+    "edits": 623,
+    "partial": 25,
+    "transient_p2p_regression": 63,
+    "sandbox_python": {
+      "3.10.12": 182,
+      "3.8.2": 6,
+      "3.9.2": 12
+    },
+    "relevant_partially_editable": 87,
+    "scopes": {
+      "medium": 124,
+      "broad": 20,
+      "compact": 56
+    },
+    "multi_f2p": 88,
+    "multi_file": 59
+  },
+  "tokenizer": {
+    "tokenizers": "0.22.2",
+    "jinja2": "3.1.4",
+    "inputs": {
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+    }
+  },
+  "tri_state_grades": 1326,
+  "model_calls": 0,
+  "checks": "archive, two independent contracts, recorded probes, live public edit replay + tokenizer"
+}

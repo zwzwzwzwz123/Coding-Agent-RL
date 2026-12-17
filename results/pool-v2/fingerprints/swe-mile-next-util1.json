@@ -1,0 +1,26 @@
+{
+  "name": "swe-mile-next-util1",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-local/env/swe-mile-next-util1.json": "44e8c58a85c7c7847e411e35be6d79d8dc6d7f0719512e0d02e107008d73c8db",
+    "results/pool-local/env/swe-mile-next-util1-wheels.json": "9a196f66e58a59c274ef22d2970082318ae7825d7da0d467c3f1b92a8f812344",
+    "artifacts/pool-local/wheels/asttokens-2.4.1-py2.py3-none-any.whl": "051ed49c3dcae8913ea7cd08e46a606dba30b79993209636c4875bc1d637bc24",
+    "artifacts/pool-local/wheels/importlib_metadata-6.11.0-py3-none-any.whl": "f0afba6205ad8f8947c7d338b5342d5db2afbfd82f9cbef7879a9539cc12eb9b",
+    "artifacts/pool-local/wheels/iso8601-2.1.0-py3-none-any.whl": "aac4145c4dcb66ad8b648a02830f5e2ff6c24af20f4f482689be402db2429242",
+    "artifacts/pool-local/wheels/simplejson-3.19.3-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "f8efb03ca77bd7725dfacc9254df00d73e6f43013cf39bd37ef1a8ed0ebb5165",
+    "artifacts/pool-local/wheels/userpath-1.9.2-py3-none-any.whl": "2cbf01a23d655a1ff8fc166dfb78da1b641d1ceabf0fe5f970767d380b14e89d",
+    "artifacts/pool-local/wheels/zipp-3.19.1-py3-none-any.whl": "2828e64edb5386ea6a52e7ba7cdb17bb30a73a858f5eb6eb93d8d36f5ea26091",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-local/fingerprints/swe-mile-next-util1.json": "87bdd26e33ba88842a995a2e7a338ebac7635f3432886f2d31879d1d1bd85ad4"
+  },
+  "deps": {
+    "files": 21487,
+    "sha256": "9c917a9fe805de94fb3c9d3c83ac9987909138145948231e545804ed35163ada"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

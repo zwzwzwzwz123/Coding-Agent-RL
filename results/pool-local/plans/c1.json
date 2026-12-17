@@ -1,0 +1,404 @@
+{
+  "label": "c1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next",
+  "rows": [
+    {
+      "id": "amaranth-lang__amaranth-842",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "ea36c806630904aa5b5c18042207a62ca9045d12",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-687",
+      "repo": "alteryx/woodwork",
+      "base_commit": "f15380286c45c4569afebea3f51a92b6cfb17abb",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "pyomo__pyomo-2879",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "d7e7df54a221d34303997b07004b9e3ea166619c",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "sdv-dev__rdt-758",
+      "repo": "sdv-dev/RDT",
+      "base_commit": "deb0f7457fa395854aac89ec5e3224f461392e62",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "ipython__traitlets-630",
+      "repo": "ipython/traitlets",
+      "base_commit": "9f6276418d85aee49d12ab6495cf8a6acea8b961",
+      "cohort": "retained"
+    },
+    {
+      "id": "robotpy__cxxheaderparser-73",
+      "repo": "robotpy/cxxheaderparser",
+      "base_commit": "175815525f0e0c338eaace034b91067da27671cb",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mondeja__mkdocs-include-markdown-plugin-184",
+      "repo": "mondeja/mkdocs-include-markdown-plugin",
+      "base_commit": "c8ab8c35caeb58b87060a23b43590bfc59a06618",
+      "cohort": "retained"
+    },
+    {
+      "id": "pytest-dev__pyfakefs-1163",
+      "repo": "pytest-dev/pyfakefs",
+      "base_commit": "50e7ef4d377b3ad236d910c962e3222e3f50ad53",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mpmath__mpmath-902",
+      "repo": "mpmath/mpmath",
+      "base_commit": "04d79bd34c0543f023314960dd17e6440ee374c3",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "neogeny__tatsu-32",
+      "repo": "neogeny/TatSu",
+      "base_commit": "03c5c4fdbe0ad1a649a1c6a04913efc234122971",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "networkx__networkx-3072",
+      "repo": "networkx/networkx",
+      "base_commit": "5b491d1f9c0325b10d794fe65c0747a96cd51519",
+      "cohort": "retained"
+    },
+    {
+      "id": "dai-lab__copulas-100",
+      "repo": "DAI-Lab/Copulas",
+      "base_commit": "9753a9693b9c61088d912ec0970d6e253931154c",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-172",
+      "repo": "yt-project/unyt",
+      "base_commit": "14e4cdbeeaf6a27ff8a678a2f0a23d32bf8f1b64",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "amaranth-lang__amaranth-841",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "ea36c806630904aa5b5c18042207a62ca9045d12",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-1300",
+      "repo": "alteryx/woodwork",
+      "base_commit": "9460895575b50d9cb82438502ec955207eb546f6",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "pyomo__pyomo-3009",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "eb2628e0e8c9ede39fd697ad474deab33153f01b",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "robotpy__cxxheaderparser-50",
+      "repo": "robotpy/cxxheaderparser",
+      "base_commit": "44ab824ffd28e1056a589437e488d0c21d182c6a",
+      "cohort": "retained"
+    },
+    {
+      "id": "mondeja__mkdocs-include-markdown-plugin-177",
+      "repo": "mondeja/mkdocs-include-markdown-plugin",
+      "base_commit": "6c10d0032138c843ea06676b0c647dddcd6fb9e4",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "sdv-dev__rdt-762",
+      "repo": "sdv-dev/RDT",
+      "base_commit": "11bbe51d3932b247583a7e56774eeffef97a7096",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pytest-dev__pyfakefs-903",
+      "repo": "pytest-dev/pyfakefs",
+      "base_commit": "98f27359c99d755042f37b8f5542e3bc81f41dda",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "dai-lab__copulas-54",
+      "repo": "DAI-Lab/Copulas",
+      "base_commit": "e1f966a1775e63bc7fadf1b13bb0d2567a30ce78",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "ipython__traitlets-332",
+      "repo": "ipython/traitlets",
+      "base_commit": "6de87c05f03ea3b53eba65e081122d2c5ee2634b",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mpmath__mpmath-926",
+      "repo": "mpmath/mpmath",
+      "base_commit": "18b83d144d9e0b26c7b1d62c83adf5d5991a9b69",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "neogeny__tatsu-67",
+      "repo": "neogeny/TatSu",
+      "base_commit": "677e51bed96fd15ce689b76e6f60f7251975eff2",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yt-project__unyt-176",
+      "repo": "yt-project/unyt",
+      "base_commit": "eeefa00a2fddbf0dba6ab854e968ef43e31f851e",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "networkx__networkx-3365",
+      "repo": "networkx/networkx",
+      "base_commit": "d35b211b64def881b55b812c6b10bbeb5ce0d440",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "amaranth-lang__amaranth-1059",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "e9299ccd0e3d3a32cdeb79810c29ae2458f67a23",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-640",
+      "repo": "alteryx/woodwork",
+      "base_commit": "7bde24e9c9b5c5a0e228b4c62c094fced9901c3b",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "pyomo__pyomo-3588",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "175353ce8fac5b38728007b0d7f5e1c1335dddf3",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "sdv-dev__rdt-753",
+      "repo": "sdv-dev/RDT",
+      "base_commit": "9f37fb4db6d16e5d72e42cc7fa1ba100f3878e0a",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pytest-dev__pyfakefs-985",
+      "repo": "pytest-dev/pyfakefs",
+      "base_commit": "a1621df9e14f566fcdf183ed4622ec86b16b1cc8",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mondeja__mkdocs-include-markdown-plugin-51",
+      "repo": "mondeja/mkdocs-include-markdown-plugin",
+      "base_commit": "bec59161b2c7d12afad2943e6d75a393cf52185b",
+      "cohort": "retained"
+    },
+    {
+      "id": "robotpy__cxxheaderparser-28",
+      "repo": "robotpy/cxxheaderparser",
+      "base_commit": "7f6ae6bcbf41f97b7d4be5bfda699ba277f02844",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mpmath__mpmath-904",
+      "repo": "mpmath/mpmath",
+      "base_commit": "6560982f1f2474824e758bd2df0070280befece3",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "neogeny__tatsu-103",
+      "repo": "neogeny/TatSu",
+      "base_commit": "27f5a1a90578d898a07d347d8df547bb52b912ad",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yt-project__unyt-59",
+      "repo": "yt-project/unyt",
+      "base_commit": "52c91097e6c169b0dc7569c2dc7b9f71c7c710d0",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "ipython__traitlets-274",
+      "repo": "ipython/traitlets",
+      "base_commit": "146cef48cac8620838500049d65eb51d98f9e522",
+      "cohort": "retained"
+    },
+    {
+      "id": "amaranth-lang__amaranth-1570",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "cf4a29d3a29fd316207aa77c5b63f991a4e81756",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pyomo__pyomo-3497",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "093efa2a55b7535ea0e40c068fcfe9cbbef3974f",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "sdv-dev__rdt-942",
+      "repo": "sdv-dev/RDT",
+      "base_commit": "b2dcd5bbff0b2b89af833f55bd9f3bb089266a43",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "alteryx__woodwork-1862",
+      "repo": "alteryx/woodwork",
+      "base_commit": "762e08f787c9af8cd29d0fde0d481d5bd3a5570d",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mondeja__mkdocs-include-markdown-plugin-214",
+      "repo": "mondeja/mkdocs-include-markdown-plugin",
+      "base_commit": "6889f54a0001294be5199d0a4f4a94d90934682b",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pytest-dev__pyfakefs-983",
+      "repo": "pytest-dev/pyfakefs",
+      "base_commit": "c3a1cc8d43ec17630404deb33c641b2012e652ac",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "neogeny__tatsu-35",
+      "repo": "neogeny/TatSu",
+      "base_commit": "4dcfba04d700e858c2c3ae1fdb258e6d5bbce2ab",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-80",
+      "repo": "yt-project/unyt",
+      "base_commit": "102c2dafc2bc8d4b116baed4bc2e57c68d0f84bc",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mpmath__mpmath-828",
+      "repo": "mpmath/mpmath",
+      "base_commit": "b74bacfcd2de7fa806d089791c266b56bd95880f",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "amaranth-lang__amaranth-814",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "fcbc8bd46fe291365f628a9993149c9eb8352e4f",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pyomo__pyomo-2619",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "6d9db0f6b4ac90c39bd7a1a19afab6b481ce2325",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-685",
+      "repo": "alteryx/woodwork",
+      "base_commit": "e73e1293bd34ecec41acbc2abe6730edb8191c7e",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "sdv-dev__rdt-970",
+      "repo": "sdv-dev/RDT",
+      "base_commit": "a5fcb832e6f610c49fb6a474c2e4d47fcdcfa426",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "mondeja__mkdocs-include-markdown-plugin-53",
+      "repo": "mondeja/mkdocs-include-markdown-plugin",
+      "base_commit": "6a7dd98e9639d7e3b6ab3d67a2c065d7f6309b92",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "neogeny__tatsu-320",
+      "repo": "neogeny/TatSu",
+      "base_commit": "8584cd51224e7787f6ea8c46b1d0e4aff69b1f96",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-31",
+      "repo": "yt-project/unyt",
+      "base_commit": "8b7fafc617773ac9ab94f57eee55b85c29ae192e",
+      "cohort": "retained"
+    },
+    {
+      "id": "amaranth-lang__amaranth-798",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "2a45d0e9adebbb0985e26e1c4c1847de24b3fbef",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pyomo__pyomo-2685",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "a664500845e2f5e3f5abe9a0f77d7d3fd1c405c7",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-1001",
+      "repo": "alteryx/woodwork",
+      "base_commit": "950562de50fb3b5b15fcb77024d17895b8c620dc",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "neogeny__tatsu-101",
+      "repo": "neogeny/TatSu",
+      "base_commit": "0b8b13530e9da7a6979aaa038b80316893e25f94",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-58",
+      "repo": "yt-project/unyt",
+      "base_commit": "ef43c2728d63cfa575ee10a239dcd2a636c2ba06",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "amaranth-lang__amaranth-1420",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "94becb521ab7537f05d6facb1e32ea3e99a94873",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pyomo__pyomo-2643",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "e49b973b3b8109e1855b927ee9980dafa11f9806",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-651",
+      "repo": "alteryx/woodwork",
+      "base_commit": "2b4486f3a4aa825300c7850dc8efd30838965bcc",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "neogeny__tatsu-83",
+      "repo": "neogeny/TatSu",
+      "base_commit": "4aa9636ab1a77a24a5b60eeb06575aee5cf20dd7",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "amaranth-lang__amaranth-1163",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "c30585b47b6e0d85aef576e852873b1d9012c9ad",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pyomo__pyomo-3069",
+      "repo": "Pyomo/pyomo",
+      "base_commit": "835a2dfc935824956db6b89d4c963f2812c0b761",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "alteryx__woodwork-1184",
+      "repo": "alteryx/woodwork",
+      "base_commit": "83160eeb42f980bfd182a267e7a1fdd2e52dfcfe",
+      "cohort": "retained"
+    },
+    {
+      "id": "neogeny__tatsu-97",
+      "repo": "neogeny/TatSu",
+      "base_commit": "9cae439febc26e686260a0a6c04e805f7f97a45c",
+      "cohort": "retained"
+    }
+  ]
+}

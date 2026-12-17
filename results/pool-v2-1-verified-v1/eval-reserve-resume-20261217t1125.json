@@ -1,0 +1,89 @@
+{
+  "version": "pool-v2-1-verified-v1 reserve-panel recovery",
+  "created_at": "2026-12-17T11:27:29+08:00",
+  "cause": "SSH reset during full reserve task 8; original run retained",
+  "source_run": "runs/pool-v2-1-verified-v1-full-reserve",
+  "recovery_run": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125",
+  "completed_groups_copied": 7,
+  "rollouts_reused": 28,
+  "reused_successes": 3,
+  "first_remaining_task_index": 7,
+  "first_remaining_task": "tornadoweb__tornado-3489",
+  "first_remaining_seed": 825021,
+  "settings_match_frozen_plan": true,
+  "policy": "a2418378bd255c1be03b8a573c906d358b0b283f37f17c38de0f318cb6ae66cf",
+  "copied_files": [
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/config.json",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/config.json",
+      "bytes": 478,
+      "sha256": "c77ff4df07b0fd9f220e859faeef4e945e69c9ab56b6a22462ad7686ccf73699"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/events.jsonl",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/events.jsonl",
+      "bytes": 1565,
+      "sha256": "125ce4d7e4e457015d0357161191a0298e2c6f0a0b929d98c83aa6ab80844442"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full-000-brazilian-utils__brutils-python-89.json.gz",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full-000-brazilian-utils__brutils-python-89.json.gz",
+      "bytes": 68896,
+      "sha256": "da222f21c36449a1b6f6f4ae90aa1516686a6480a437593d9e8ac21f095101c7"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full-001-crossgl__crosstl-95.json.gz",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full-001-crossgl__crosstl-95.json.gz",
+      "bytes": 128773,
+      "sha256": "5af9cf6d260d71893a54d1a48d7ab9052dc9eedc9db7ebc9032454bce6d1d762"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full-002-digitalocean__pynetbox-138.json.gz",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full-002-digitalocean__pynetbox-138.json.gz",
+      "bytes": 116410,
+      "sha256": "48c4b4bc16232229e0e469a83084dfdabbd8d5c0c599b99ee217a200bb9d741a"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full-003-glotzerlab__signac-185.json.gz",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full-003-glotzerlab__signac-185.json.gz",
+      "bytes": 49183,
+      "sha256": "92205c3077ba7fcf75364b1bc38156906ae5240f20cf6406bc54bda4398907e5"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full-004-pymodbus-dev__pymodbus-1533.json.gz",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full-004-pymodbus-dev__pymodbus-1533.json.gz",
+      "bytes": 58982,
+      "sha256": "087b2f20ab7055ea0d4213351857a1a5349838d6ab4b3e5f0bb93d1f615caced"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full-005-pymodbus-dev__pymodbus-1547.json.gz",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full-005-pymodbus-dev__pymodbus-1547.json.gz",
+      "bytes": 229356,
+      "sha256": "c14aa9e10a32a75a51761859a921963ee91b9a07f8abab225ef6b39d6cf50eb3"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full-006-python-semver__python-semver-261.json.gz",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full-006-python-semver__python-semver-261.json.gz",
+      "bytes": 79712,
+      "sha256": "259c6fb22ec627d5026b1d75b64d16d1a161ab568dfc4174b06a0312dcbbf094"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/full.json",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/full.json",
+      "bytes": 7270,
+      "sha256": "89b6d30b90c49f70e775739de18d105b126b0a3f87b402b31ed723d62fc4375b"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/split.json",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/split.json",
+      "bytes": 2095,
+      "sha256": "13f6630b976611a61c34cf132f88cc60ea833f314824437577e63e9bd683917e"
+    },
+    {
+      "source": "runs/pool-v2-1-verified-v1-full-reserve/worker.log",
+      "destination": "runs/pool-v2-1-verified-v1-full-reserve-resume-20261217t1125/worker.log",
+      "bytes": 3376,
+      "sha256": "896b36a6d3f5cd1c10f63cffed9b3ee8f9f48360be83a9b54ed30975fcce365d"
+    }
+  ]
+}

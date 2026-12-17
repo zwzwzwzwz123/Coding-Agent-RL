@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-sci38",
+  "parent_sha256": "76fdb8cd793caa39c66c19607f4ed31151a2274ac5bce46ed2bdd88de18c2e4c",
+  "pins": [
+    "jmespath==0.7.1"
+  ],
+  "wheels": {
+    "jmespath-0.7.1-py2.py3-none-any.whl": "cb99b58dcf853f791bec28aa016c121663b79ee6125c892297d773d7fd4dcecf"
+  },
+  "remove": [],
+  "omitted": []
+}

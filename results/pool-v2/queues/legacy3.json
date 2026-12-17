@@ -1,0 +1,29 @@
+[
+  [
+    "net2",
+    "net2",
+    [
+      "xknx__xknx-485"
+    ],
+    1
+  ],
+  [
+    "boto1",
+    "boto39",
+    [
+      "boto__botocore-572"
+    ],
+    1
+  ],
+  [
+    "leg4",
+    "py39",
+    [
+      "neogeny__tatsu-32",
+      "neogeny__tatsu-275",
+      "neogeny__tatsu-35",
+      "neogeny__tatsu-101"
+    ],
+    2
+  ]
+]

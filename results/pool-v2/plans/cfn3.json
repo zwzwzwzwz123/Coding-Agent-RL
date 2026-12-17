@@ -1,0 +1,68 @@
+{
+  "label": "cfn3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-cfn2",
+  "rows": [
+    {
+      "id": "aws-cloudformation__cfn-lint-3402",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "c446ec4cdf1f5227fb36bd68b2db9e63db94ad6a",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3965",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "b4d790dd57b324c20ea9031b4769ba4d75ecd691",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3169",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "fb55eeee02581aaaf40c9a7b87880c6db4a97aaa",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3629",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "374d5f5c3a5dff429c14d9dce2e709ac52527f3e",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3707",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "cf66b46cf9fdbb050a6e29438ca226757359af7d",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3854",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "6d083eb39b802592c5faba5a91c4782f7d831f8c",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-2466",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "50e36b696d88cbe0f2db569b985c088492c88823",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3653",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "5a3b04540efe1559fe807f99b6305222bbe294bc",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3920",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "5d9282d0ef73a24976e4977f6d6dfe143bdf779a",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3684",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "6376c63deba1abab6ac0087a77897f599c0e807a",
+      "cohort": "retained"
+    }
+  ]
+}

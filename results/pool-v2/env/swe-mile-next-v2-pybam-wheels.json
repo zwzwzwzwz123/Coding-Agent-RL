@@ -1,0 +1,18 @@
+{
+  "parent": "swe-mile-next-v2-mdao",
+  "parent_sha256": "05b60398a388967f6b2a872facc0e945c0115ee0fc839c834dbb4cc1cfc91e72",
+  "pins": [
+    "anytree==2.8.0",
+    "autograd==1.5",
+    "casadi==3.6.7",
+    "future==1.0.0",
+    "scikit-fem==8.1.0"
+  ],
+  "wheels": {
+    "anytree-2.8.0-py2.py3-none-any.whl": "14c55ac77492b11532395049a03b773d14c7e30b22aa012e337b1e983de31521",
+    "autograd-1.5-py3-none-any.whl": "a22a17e71c4a601359d544827762dd66d5ba50b287a8444d4f85ada1ee762ef6",
+    "casadi-3.6.7-cp310-none-manylinux2014_x86_64.whl": "1ab528f5ea04ef56e2676252cfc3a04023de5d1169578d1873ce403e23fb48d5",
+    "future-1.0.0-py3-none-any.whl": "929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216",
+    "scikit_fem-8.1.0-py3-none-any.whl": "c383b573d5003f34ca5723e0e6ebbf34a889204f687e2966a203ae4324a8b828"
+  }
+}

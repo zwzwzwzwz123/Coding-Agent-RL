@@ -2,6 +2,42 @@
 
 以下命令均从本项目根目录运行。实际使用 Windows 上的 WSL2 Ubuntu 22.04 控制器和一台远程 Linux GPU 服务器。无需调用第三方模型 API。旧的 SSH 授权有时间限制，重新连接前需取得服务器所有者授权。命令中的 SSH 别名及截止时间均由运行者在环境里设置。
 
+<a id="v21-resume"></a>
+
+## 当前版本 · v2.1 verified-v1 恢复入口
+
+正式实验和评估已经完成。下方各节继续保留早期版本命令。当前版本的 [v2.1 manifest](../results/pool-v2/v2.1/manifest.json) 记录源提交、环境与逐题证据哈希。[数据锁](../results/pool-v2/v2.1/lock.json) 和 [协议](../results/pretrain-audit/v1/protocol.json) 绑定内容。全量运行依赖本地归档，公开版提供 [索引](../results/pool-v2-1-verified-v1/archive-index.public.json) 和 [评估计划公开版](../results/pool-v2-1-verified-v1/evaluation-plan.public.json)。
+
+1. 控制器使用 Linux 或 WSL2 Ubuntu 22.04、Python 3.10、`bwrap`、`flock` 和 `prlimit`，且系统允许用户命名空间。安装 [requirements-controller.txt](../requirements-controller.txt) 到控制器环境，[requirements-tests.txt](../requirements-tests.txt) 用于隔离任务环境。模型进程实测使用 Ubuntu 22.04、Python 3.12.3 和 PyTorch 2.8.0+cu128，配合 [requirements-worker.txt](../requirements-worker.txt)。
+2. 准备 `SWE-MILE/` 上游 checkout，固定到 `346d85233c698227d320e3d14e9fe9df65e223ee`。参考 [数据工程的复现入口](data-engineering.md#v21-data-evidence)，恢复冻结的 `data/`、归档 `artifacts/` 及 `MILE_CACHE` 指向的依赖目录。原始源分片及校验值见 [mile/prepare.py](../mile/prepare.py)。使用[索引](../results/pool-v2-1-verified-v1/archive-index.public.json)中标出的本地评估计划、题意审计和早期 pilot 表原件做完整校验。公开副本可用于阅读。
+
+   上游协议绑定文件的原始字节。若需要在新目录重新获取上游，使用以下命令保留当时的 CRLF checkout。既有上游目录应先核对哈希；不要在原归档中转换换行。
+
+   ~~~bash
+   git clone -c core.autocrlf=true --no-checkout https://github.com/CcQunResearch/SWE-MILE.git SWE-MILE
+   git -C SWE-MILE checkout --detach 346d85233c698227d320e3d14e9fe9df65e223ee
+   ~~~
+
+   父版和评估计划还绑定了少量采用 CRLF 的本项目配置。仓库属性保留它们的原始字节，使 Linux checkout 也能匹配同一哈希。
+
+3. 在已有归档的仓库根目录执行下列离线命令。只查模型元数据、控制器路由和检查点，不运行模型。
+
+```bash
+export MILE_CACHE="$HOME/.local/share/swe-mile-next"
+export PYTHONPATH="$MILE_CACHE/tools-deps:$PWD:$PWD/SWE-MILE:$PWD/scripts"
+python3 -B scripts/model.py --metadata-only --check
+python3 -B scripts/verified_controller.py verify
+python3 -B scripts/checkpoints.py --offline \
+  pool-v2-1-verified-v1-full pool-v2-1-verified-v1-zero
+bash -n scripts/verified_eval_queue.sh
+```
+
+缺少基座全量权重时，未来可在允许下载的环境执行 `python3 -B scripts/model.py`，从固定的 Hugging Face revision 补齐两份分片。随后用 `python3 -B scripts/model.py --check` 核对完整文件。恢复只读分析可先使用公开逐题表和优化统计，按 [实验报告](phase1-report.md) 中的索引定位。
+
+若将来获准复跑，先准备所需原件和新的合法运行预算，依照 `MILE_WORKER`、`MILE_STOP_AT` 的运行约定。正式训练入口为 `python3 -B scripts/verified_controller.py train --arm full` 和 `python3 -B scripts/verified_controller.py train --arm zero`，串行使用。当前已完成的运行目录仅用于恢复或复核。从头重复实验建立独立工作副本和输出目录。评估入口 [verified_eval_queue.sh](../scripts/verified_eval_queue.sh) 绑定既定题单、种子和最终检查点。两次历史中断的恢复脚本和原因可在 [HANDOFF](../HANDOFF.md) 查到。
+
+
+
 ## 1　控制器
 
 使用 Ubuntu 22.04 自带的 Python 3.10，准备 git、pip、prlimit、flock、bubblewrap。系统须允许用户命名空间。安装脚本将控制器和运行任务的依赖分开装在用户缓存目录。控制器不需要安装 torch、Ray、VERL 或 Docker。
@@ -33,7 +69,7 @@ python3 scripts/manifest.py
 
 ```bash
 : "${MILE_HOST:?请设置已授权的 SSH 主机别名}"
-export MILE_WORKDIR=/root/autodl-tmp/mile
+export MILE_WORKDIR=/path/to/authorized-worker
 ssh "$MILE_HOST" "mkdir -p '$MILE_WORKDIR'/mile '$MILE_WORKDIR'/scripts '$MILE_WORKDIR'/logs"
 scp mile/{__init__,worker,preflight}.py "$MILE_HOST:$MILE_WORKDIR/mile/"
 scp scripts/{model,load_adapter,audit}.py "$MILE_HOST:$MILE_WORKDIR/scripts/"

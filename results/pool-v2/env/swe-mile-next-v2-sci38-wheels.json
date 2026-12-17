@@ -1,0 +1,27 @@
+{
+  "parent": "swe-mile-next-v2-py39",
+  "parent_sha256": "d68fe7cf25d584de175bc128620abaa6a4f6ae57e096c6137debdddd72ebf45c",
+  "pins": [],
+  "wheels": {},
+  "deb": {
+    "focal/python3.8-minimal_3.8.2-1ubuntu1_amd64.deb": "b3f1fe647f9af294a184449845ea7f9b5f144c7e9fbfc8b7daf77288af86f131",
+    "focal/libpython3.8-minimal_3.8.2-1ubuntu1_amd64.deb": "70686b82fdbc4dd1514c30bdff299ab6bc4f6e4a3a0d3f50c324d64720d25378",
+    "focal/libpython3.8-stdlib_3.8.2-1ubuntu1_amd64.deb": "6e455e429ee3dec44cf1440ea91c9cde4c03cf5e4a06e54b0d5b5d8b95b7de03",
+    "focal/libssl1.1_1.1.1f-1ubuntu2_amd64.deb": "09ee28588a1fb5613ddc6c26a992d5a76931b3cf22c022930da413a5e580599e",
+    "focal/libffi7_3.3-4_amd64.deb": "4584aa8fef1bf5086168ce2f7078cd2ebd78fdc4cc0d86d958d795d4e0b0f50d",
+    "focal/libmpdec2_2.4.2-3_amd64.deb": "4e624c616de0fa1dea3571291b05b3d6fe5f75d8667b278f9503b1eca36ffbcf",
+    "focal/python3-regex_0.1.20190819-2build1_amd64.deb": "99f9225a2a1ad8a047130b8f200deaf3b7bed2f9ec061037b26ad4393a4ade22",
+    "focal/python3-pyrsistent_0.15.5-1build1_amd64.deb": "dbd54a3da7f5f9058802be525ced29bc08d8b11f6355a67d6d124417cbc66ac3",
+    "focal/python3-yaml_5.3.1-1_amd64.deb": "72888c0f86d35dffbebd7b553ed0bfededa1d1f9cf451d54194f9b931a29967e",
+    "focal/python3-markupsafe_1.1.0-1build2_amd64.deb": "57645c91b2ca8ad5c3766034f11430c8b9aa708d36431eab753e1ee1f87eea6f",
+    "focal/python3-numpy_1.17.4-5ubuntu3_amd64.deb": "cfd0f29cf1555a0d8f73ddfcdf45e444b1861af68482e3aeb51a859745e42511",
+    "focal/python3-pandas_0.25.3+dfsg-7_all.deb": "d6e2be2d396f43edafb31b08616bf3b3af8894e3017071d4d706ff5bb467d22d",
+    "focal/python3-pandas-lib_0.25.3+dfsg-7_amd64.deb": "4834c708d572d5b0bc3d7f51ebbae45bba851af9f460594b8db7d0859af812c6",
+    "python3-decorator_4.4.2-2_all.deb": "ad81bca4874bd0a622422b7f007c411c1fb416acff21dbc1613bf2df563f0dc4",
+    "python3-nose_1.3.7-7_all.deb": "0a02610fb7afeec201fb581ab52b3513fe24ccaa47533d8989ac8e20e05a41d0",
+    "python3-chardet_4.0.0-1_all.deb": "25327c2d577baa5275052732324d1c426f08ddba24daf852240a16b6c7de05bb",
+    "libblas3_3.9.0-3+deb11u1_amd64.deb": "33b954eb94ff87e9845b68f56578bd3cde7e6ec3850c459f7061868f9137f280",
+    "liblapack3_3.9.0-3+deb11u1_amd64.deb": "f1fce73017d6bb3118496f6ea2ea1023d2359a99f3e1b7c14195910a615e7ce7",
+    "libgfortran5_10.2.1-6_amd64.deb": "6fe41d04ea9ef8c5c684b14585caa7a4a7e04ad6805d59cdd29016960b737123"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "pytest": [
+    "-p",
+    "pytest_asyncio.plugin"
+  ]
+}

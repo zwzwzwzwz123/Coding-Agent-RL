@@ -1,0 +1,30 @@
+{
+  "name": "swe-mile-next-web1",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-local/env/swe-mile-next-web1.json": "3d39b316d36b3cc7a636f84b17485abaa5a682fab0e806a94285067c0722aed4",
+    "results/pool-local/env/swe-mile-next-web1-wheels.json": "e6a6edbafd5bdbf17553868930a412c93941d90cee7e7a9e025bfb85e3f46b81",
+    "artifacts/pool-local/wheels/apispec-5.2.2-py3-none-any.whl": "f5f0d6b452c3e4a0e0922dce8815fac89dc4dbc758acef21fb9e01584d6602a5",
+    "artifacts/pool-local/wheels/Flask_Cors-3.0.10-py2.py3-none-any.whl": "74efc975af1194fc7891ff5cd85b0f7478be4f7f59fe158102e91abb72bb4438",
+    "artifacts/pool-local/wheels/Flask_HTTPAuth-4.7.0-py3-none-any.whl": "a237e4c8ec1d339298a0eb88e5af2ca36117949b621631649462800e57e1ba37",
+    "artifacts/pool-local/wheels/flask_marshmallow-0.14.0-py2.py3-none-any.whl": "2adcd782b5a4a6c5ae3c96701f320d8ca6997995a52b2661093c56cc3ed24754",
+    "artifacts/pool-local/wheels/Flask-2.1.3-py3-none-any.whl": "9013281a7402ad527f8fd56375164f3aa021ecfaff89bfe3825346c24f87e04c",
+    "artifacts/pool-local/wheels/itsdangerous-2.1.2-py3-none-any.whl": "2c2349112351b88699d8d4b6b075022c0808887cb7ad10069318a8b0bc88db44",
+    "artifacts/pool-local/wheels/marshmallow_oneofschema-3.0.1-py2.py3-none-any.whl": "bd29410a9f2f7457a2b428286e2a80ef76b8ddc3701527dc1f935a88914b02f2",
+    "artifacts/pool-local/wheels/marshmallow-3.19.0-py3-none-any.whl": "93f0958568da045b0021ec6aeb7ac37c81bfcccbb9a0e7ed8559885070b3a19b",
+    "artifacts/pool-local/wheels/webargs-8.2.0-py3-none-any.whl": "6746327faf549533bf30be7333f99541b6c60a85f23acf1bb0bea68498e3bcd7",
+    "artifacts/pool-local/wheels/Werkzeug-2.2.3-py3-none-any.whl": "56433961bc1f12533306c624f3be5e744389ac61d722175d543e1751285da612",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-local/fingerprints/swe-mile-next-web1.json": "86399f6e2922003e46dbde526a4dd840d7c6f61a83e6172eb642763e8f0fedb7"
+  },
+  "deps": {
+    "files": 21581,
+    "sha256": "9126162b1f77fd7e87bfc26a0f1bf1de98b2a4d094eea5c60900c61a10398f72"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

@@ -1,0 +1,14 @@
+{
+  "label": "sc38c",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-sc38",
+  "rows": [
+    {
+      "id": "pvlib__pvlib-python-304",
+      "repo": "pvlib/pvlib-python",
+      "base_commit": "be65117d9cc14f8afc9b2c0a629fe54573771062",
+      "cohort": "retained"
+    }
+  ]
+}

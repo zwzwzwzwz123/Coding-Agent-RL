@@ -1,0 +1,31 @@
+{
+  "name": "swe-mile-next-v2-pyana4",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-pyana4.json": "acf3051af11a1e0b03f7bbb3ab0f83d3e4ba1d36217d45036bc6108715e81d22",
+    "results/pool-v2/env/swe-mile-next-v2-pyana4-wheels.json": "fcc06e4ea9680d9eb47e4f55e95868d46f927c5d12acbcc28bde654064ae93b5",
+    "artifacts/pool-v2/sources/codemod-1.0.0.tar.gz": "06e8c75f2b45210dd8270e30a6a88ae464b39abd6d0cab58a3d7bfd1c094e588",
+    "results/pool-v2/env/swe-mile-next-v2-pyana3.json": "927161a96b61cef46dcfe26f92adfe69e5c69e92d2cc35900b61b7bc873ae6aa",
+    "results/pool-v2/env/swe-mile-next-v2-pyana3-wheels.json": "cc2f49b2e1d7f7e166cb1551e48778ad28b432ab2114d5c25b5eb2ac7d7d5948",
+    "artifacts/pool-local/wheels/mypy_extensions-1.0.0-py3-none-any.whl": "4392f6c0eb8a5668a69e23d168ffa70f0be9ccfd32b5cc2d26a34ae5b844552d",
+    "artifacts/pool-local/wheels/typing_inspect-0.9.0-py3-none-any.whl": "9ee6fc59062311ef8547596ab6b955e1b8aa46242d854bfc78f4f6b0eff35f9f",
+    "results/pool-v2/env/swe-mile-next-v2-pyana.json": "5b31e6305d2c224ee12f5ac85535fef35926e541bf8151bc0a2cd0648c8ca705",
+    "results/pool-v2/env/swe-mile-next-v2-pyana-wheels.json": "5909729cfd314d60189e71c6c15e2f75a1d5680081808972244a205860579c36",
+    "artifacts/pool-local/wheels/ast_decompiler-0.7.0-py3-none-any.whl": "5ebd37ba129227484daff4a15dd6056d87c488fa372036dd004ee84196b207d3",
+    "artifacts/pool-local/wheels/asynq-1.5.1-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "f2a809aa5d5968f45900599edbc3de6a74a3312f7c6e02e9fee6704b76675643",
+    "artifacts/pool-local/wheels/importlib_resources-5.10.0-py3-none-any.whl": "ee17ec648f85480d523596ce49eae8ead87d5631ae1551f913c0100b5edd3437",
+    "artifacts/pool-local/wheels/qcore-1.10.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "0365b778c2114595580ebb1bc772d0de4682af71e194385a109c575b1acefef8",
+    "artifacts/pool-local/wheels/typeshed_client-2.5.1-py3-none-any.whl": "8cc254766b38f949effd3c9d4e0934d706d787127d7aedcabc648e4f094f7292",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 22172,
+    "sha256": "bf8cfc20acc1e422034ff81904e9a67f230fb6fac5c7e43a0212ed6785e65494"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

@@ -1,0 +1,23 @@
+{
+  "split": "configs/split-pool-v2.json",
+  "seed": 314159,
+  "eval_seed": 824321,
+  "turns": 15,
+  "context": 10240,
+  "max_new": 768,
+  "temperature": 1,
+  "eval_temperature": 0.6,
+  "k": 6,
+  "eval_k": 4,
+  "lr": 5e-05,
+  "kl": 0.001,
+  "epochs": 2,
+  "lam": 0,
+  "max_updates": 200,
+  "passes": 1,
+  "dynamic": true,
+  "stable_test_timings": true,
+  "scale_recheck": true,
+  "scaffold": "guided",
+  "stable_repr": true
+}

@@ -1,0 +1,34 @@
+{
+  "name": "swe-mile-next-v2-pybam",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-pybam.json": "df7a08800c84fb20c24ba756665e75283deda86c62850d893d52bd11cde4cf5b",
+    "results/pool-v2/env/swe-mile-next-v2-pybam-wheels.json": "e17300ef8bdfb2d6ff54fa1dd1d3b4c81c7c8534e95b4f724a826c2994eccad4",
+    "artifacts/pool-local/wheels/anytree-2.8.0-py2.py3-none-any.whl": "14c55ac77492b11532395049a03b773d14c7e30b22aa012e337b1e983de31521",
+    "artifacts/pool-local/wheels/autograd-1.5-py3-none-any.whl": "a22a17e71c4a601359d544827762dd66d5ba50b287a8444d4f85ada1ee762ef6",
+    "artifacts/pool-local/wheels/casadi-3.6.7-cp310-none-manylinux2014_x86_64.whl": "1ab528f5ea04ef56e2676252cfc3a04023de5d1169578d1873ce403e23fb48d5",
+    "artifacts/pool-local/wheels/future-1.0.0-py3-none-any.whl": "929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216",
+    "artifacts/pool-local/wheels/scikit_fem-8.1.0-py3-none-any.whl": "c383b573d5003f34ca5723e0e6ebbf34a889204f687e2966a203ae4324a8b828",
+    "results/pool-v2/env/swe-mile-next-v2-mdao.json": "05b60398a388967f6b2a872facc0e945c0115ee0fc839c834dbb4cc1cfc91e72",
+    "results/pool-v2/env/swe-mile-next-v2-mdao-wheels.json": "e4eb30e49addb142b5760f94c57f94f25d4f4a33949d110568e0b60df86da2e0",
+    "artifacts/pool-local/wheels/contourpy-1.1.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "462c59914dc6d81e0b11f37e560b8a7c2dbab6aca4f38be31519d442d6cde1a1",
+    "artifacts/pool-local/wheels/cycler-0.12.1-py3-none-any.whl": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+    "artifacts/pool-local/wheels/fonttools-4.53.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "a1c7c5aa18dd3b17995898b4a9b5929d69ef6ae2af5b96d585ff4005033d82f0",
+    "artifacts/pool-local/wheels/kiwisolver-1.4.5-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl": "ec20916e7b4cbfb1f12380e46486ec4bcbaa91a9c448b97023fde0d5bbf9e4ff",
+    "artifacts/pool-local/wheels/matplotlib-3.7.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "1210b7919b4ed94b5573870f316bca26de3e3b07ffdb563e79327dc0e6bba515",
+    "artifacts/pool-local/wheels/parameterized-0.9.0-py2.py3-none-any.whl": "4e0758e3d41bea3bbd05ec14fc2c24736723f243b28d702081aef438c9372b1b",
+    "artifacts/pool-local/wheels/pillow-10.4.0-cp310-cp310-manylinux_2_28_x86_64.whl": "a985e028fc183bf12a77a8bbf36318db4238a3ded7fa9df1b9a133f1cb79f8fc",
+    "artifacts/pool-local/wheels/requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 25250,
+    "sha256": "fe333c83f1200576f06dad4e804a1f22c7e55ba719c06fa2c0d69bd5a59549f7"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

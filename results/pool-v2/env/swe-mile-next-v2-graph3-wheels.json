@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-graph2",
+  "parent_sha256": "0725a80c7c341a7db1acc069ceacb72ee98af9b3be748eefced494903c605291",
+  "pins": [
+    "autoflake==2.2.1"
+  ],
+  "wheels": {
+    "autoflake-2.2.1-py3-none-any.whl": "265cde0a43c1f44ecfb4f30d95b0437796759d07be7706a2f70e4719234c0f79"
+  }
+}

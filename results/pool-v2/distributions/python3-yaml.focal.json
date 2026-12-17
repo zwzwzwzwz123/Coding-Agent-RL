@@ -1,0 +1,7 @@
+{
+  "Package": "python3-yaml",
+  "Version": "5.3.1-1",
+  "Depends": "python3 (<< 3.9), python3 (>= 3.8~), python3:any, libc6 (>= 2.14), libyaml-0-2",
+  "Filename": "pool/main/p/pyyaml/python3-yaml_5.3.1-1_amd64.deb",
+  "SHA256": "72888c0f86d35dffbebd7b553ed0bfededa1d1f9cf451d54194f9b931a29967e"
+}

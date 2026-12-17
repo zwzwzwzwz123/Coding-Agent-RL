@@ -1,0 +1,826 @@
+{
+  "summary": {
+    "python": "3.10.12",
+    "requirements": "4c889dc6a597b82e794633ba2b2c5c308a47cb56abda964e1a27d3bdaeea84b6",
+    "dependencies": {
+      "files": 21362,
+      "sha256": "8c5baa1475869f4caaec6a4dafd831c9fcd61d609b763e71782bb3a71f266f91"
+    },
+    "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+    "categories": {
+      "unknown": 19,
+      "model_syntax": 2
+    },
+    "states": 38,
+    "matching_edits": 38,
+    "matching_terminals": 21,
+    "controls": 42,
+    "decisions_changed": 0
+  },
+  "rechecks": [
+    {
+      "arm": "full",
+      "name": "train-00-000-kayak__pypika-96",
+      "slot": 3,
+      "task": "kayak__pypika-96",
+      "category": "unknown",
+      "trace_sha256": "0c7c806998f81a2dc199cee0139ed4edc9cf835e70945b42867250f5b4daf427",
+      "commit": "d0e14405648a4e412a4c0f6621ceb4c1d1ae500b",
+      "archive": "c606d4d7687de50415e299e41ec54bfb87a635f74ba5447edb3c8ea6b3a96d53",
+      "interrupted": [
+        {
+          "turn": 9,
+          "state": "8dc55897f49d5f9d2747595c8fa34312523f02c148cf70894ed2f7c1ce1ee414",
+          "rc": 2,
+          "missing": 39,
+          "exception": "TypeError",
+          "same_as_history": true,
+          "log_sha256": "3177d9b0859043cf149f10295cc44b6b5d1f4ad90595e578396861646a40dfff"
+        }
+      ],
+      "baseline": "87a943d76b52da7f3b147eebb7301f33f321a1e3e0ef47c3a929e9a3a2287129",
+      "terminal": {
+        "state": "320c8bf93b66dd2d8d3ab897c0d6983c61a05b4349ba714bd722c7b36d537881",
+        "rc": 0,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "f664045a34eb8a05ee0374860a42824b3e2f5785dea91431bce5a32e9dc52f4f"
+      },
+      "reset": "8eec5c1578dea90b7637511a7ec54f9ae437ce9deabf0e255f71386a0d6d8a66"
+    },
+    {
+      "arm": "full",
+      "name": "train-00-001-more-itertools__more-itertools-412",
+      "slot": 5,
+      "task": "more-itertools__more-itertools-412",
+      "category": "model_syntax",
+      "trace_sha256": "b3e94c918d72123bd2ce94a3e58a7e99b25c0b448236697210e4d7fe3e791609",
+      "commit": "c0465331cbc0d882cd7dce5c0bd19aaf46dfb968",
+      "archive": "f8c8cce02a97243eada72e27a501e2f5f76c38ec086eb64c7bc02c279d96684b",
+      "interrupted": [
+        {
+          "turn": 7,
+          "state": "0951f3e1e3896eb2209d56d62bda59e8a797d34dd961e71c75e61975f839555a",
+          "rc": 2,
+          "missing": 323,
+          "exception": "SyntaxError",
+          "same_as_history": true,
+          "log_sha256": "98f64b5cb6caf094680baf49cdda39d68383288ce934b8941648bbb1e4ddd7b0"
+        },
+        {
+          "turn": 8,
+          "state": "41217b67bee53a9d8cc8c1f9b53fc5a271c9d93d1198057272c6c10d583df196",
+          "rc": 2,
+          "missing": 323,
+          "exception": "SyntaxError",
+          "same_as_history": true,
+          "log_sha256": "bd69d8b2a0d646699f0aa3c6ffe571fcd08ca01c5c6553dfb9ce42d6955a30ad"
+        }
+      ],
+      "baseline": "88db0a4bb59ea00c8cbb66885bfa24b9df58a832451054c6af2d8d89d0ae8a39",
+      "terminal": {
+        "state": "be2d80a33c52ef6d57e8dea78011e603f453b923246d9e42a97b6211aebabca4",
+        "rc": 0,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "fce873c3f2244f2c4615dd59fded98c8d7b1744276079f04b65f7f8d47f0c2fe"
+      },
+      "reset": "2230320d67268dd563041daf1cbd55b563dd385ec6e476c3ba710d421e925be6"
+    },
+    {
+      "arm": "full",
+      "name": "train-00-031-laspy__laspy-327",
+      "slot": 4,
+      "task": "laspy__laspy-327",
+      "category": "unknown",
+      "trace_sha256": "e0222d31a85f5a0c9ea6a674c8750c5004c44d3849de48e6a42042d3a1bccc7d",
+      "commit": "9a4fe6b3137ea35c0dd99452b997f9a3e23e5e14",
+      "archive": "d764e9175b48bd2d905ada4ec73ed6a4e51a67776e74c7e8ad9c2965a067efbc",
+      "interrupted": [
+        {
+          "turn": 13,
+          "state": "98087c828c091f59d2a241aa0f048b049d39bde8a4a3895848597e181ff1ec85",
+          "rc": 4,
+          "missing": 41,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "ce70dd11e4921db62987da721a86e28e02a092a155e6cd07bd95ca2849218403"
+        }
+      ],
+      "baseline": "3ad6e6691a94d96630a5570ff4d9c8e863f01a5bd3481dc8dbcf12a27116ecc5",
+      "terminal": {
+        "state": "b74ce295b2a3c26e46be38e6068dd54ca5375eb789c55e4fb4299a5c32058702",
+        "rc": 1,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "e133c240cad7e694c725acf69526a9601c6bd0e3ceb7094b211c25bf8590cad5"
+      },
+      "reset": "9da0e849a79327660d06d2c9cf769f9c20040368e3971a386a76d01c98aa48ce"
+    },
+    {
+      "arm": "full",
+      "name": "train-00-033-pyomo__pyomo-2504",
+      "slot": 6,
+      "task": "pyomo__pyomo-2504",
+      "category": "unknown",
+      "trace_sha256": "38706f50b739975365e18e83e50fb613fcd2dabd69fcf1a1b8fcc69caee51ab0",
+      "commit": "a4f58ab133e98a25004dfb929e937ec4cedb0a9f",
+      "archive": "09b39f0d216998e6bd6a07d50069aae745ea87c31d499df410c98e0942402a4d",
+      "interrupted": [
+        {
+          "turn": 9,
+          "state": "3235747704cff178c06b790f2d140e5da71461b3e36b4989352c68295bc3b197",
+          "rc": 2,
+          "missing": 70,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "687fbf23422cbe7b249061fbdbade06d454b56f9993bdc1b3e9a138f8a5e7053"
+        },
+        {
+          "turn": 14,
+          "state": "5eea909b6ad3f9c9951abbde8154c0d0f87a1d78fe4ea4e4887b22d76fc99190",
+          "rc": 2,
+          "missing": 70,
+          "exception": "IndentationError",
+          "same_as_history": true,
+          "log_sha256": "3b0c3b448fd68fb51d3a26c077a7c9bc1f47ecfbe1ebf71325326bf6a524786c"
+        }
+      ],
+      "baseline": "cb782f689bf728a918351fa70e5f07d212873b5e5709f81f680df6624ad296ea",
+      "terminal": {
+        "state": "5eea909b6ad3f9c9951abbde8154c0d0f87a1d78fe4ea4e4887b22d76fc99190",
+        "rc": 2,
+        "missing": 70,
+        "exception": "IndentationError",
+        "same_as_history": true,
+        "log_sha256": "1d611417d5b0592d15f2176c8a2953347f3d9203765b8c88e14b513d8182887b"
+      },
+      "reset": "cb782f689bf728a918351fa70e5f07d212873b5e5709f81f680df6624ad296ea"
+    },
+    {
+      "arm": "full",
+      "name": "train-00-036-kayak__pypika-135",
+      "slot": 3,
+      "task": "kayak__pypika-135",
+      "category": "unknown",
+      "trace_sha256": "a0cdc2521d404d9ae5ed2764bb78ce3f2665904c812f7a2b6913514cf950bbe5",
+      "commit": "081a3d339b920e6730bf5ca6e038c8c1f7fc99d2",
+      "archive": "6383f7c1a9865497ed00ff9226c1dd83d3c692d30eb9c4e7864c9a875dc0ec79",
+      "interrupted": [
+        {
+          "turn": 11,
+          "state": "5e3c9215a7b61fa84d4d4192dcf5d7584fbbd71bc6825fd3bcd9f6da5a88ab2b",
+          "rc": 2,
+          "missing": 82,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "233f16c874ec60925ccdeb70d62991de068a82e2a744681ec202cb574c6af1b8"
+        }
+      ],
+      "baseline": "5fcee310c211d3c59811a24c5f09ce07130f69eb1bb06b66ce94a2971abb91a3",
+      "terminal": {
+        "state": "0064101c47fd83a8ca9b2fbba18070e95c4028557a30c1071b2253884590234a",
+        "rc": 1,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "5fcee310c211d3c59811a24c5f09ce07130f69eb1bb06b66ce94a2971abb91a3"
+      },
+      "reset": "ae266df96624e62c8777f8b647fb653e34e6bde3eeaeffe2d681b7e59b76696b"
+    },
+    {
+      "arm": "full",
+      "name": "train-00-053-wtforms__wtforms-808",
+      "slot": 2,
+      "task": "wtforms__wtforms-808",
+      "category": "model_syntax",
+      "trace_sha256": "9a1118dde3556d19ce45d42e020eb8f23b0ca1514228d856ef9426b11dd5af6a",
+      "commit": "e205a991470f2054148734f6aa67ca49964b76ee",
+      "archive": "9338108e0de671e0a07074d28d8851748e9bec9bd39652fe51979f3bba417a78",
+      "interrupted": [
+        {
+          "turn": 3,
+          "state": "42d4c39191750d84debd8cae07568e7fd961646f2fbeaef03d971a3c619134e7",
+          "rc": 4,
+          "missing": 5,
+          "exception": "SyntaxError",
+          "same_as_history": true,
+          "log_sha256": "60121c8289bf8430fb4ffed43db4686a6b42b3607cd4f8d0a7a24fea80327eb1"
+        }
+      ],
+      "baseline": "c6cba2dc5ed591d9aa7531f9d1660c2acf5ce5d492f6101ed7a44b3d149e1196",
+      "terminal": {
+        "state": "42d4c39191750d84debd8cae07568e7fd961646f2fbeaef03d971a3c619134e7",
+        "rc": 4,
+        "missing": 5,
+        "exception": "SyntaxError",
+        "same_as_history": true,
+        "log_sha256": "60121c8289bf8430fb4ffed43db4686a6b42b3607cd4f8d0a7a24fea80327eb1"
+      },
+      "reset": "c6cba2dc5ed591d9aa7531f9d1660c2acf5ce5d492f6101ed7a44b3d149e1196"
+    },
+    {
+      "arm": "full",
+      "name": "train-00-054-sdv-dev__rdt-654",
+      "slot": 6,
+      "task": "sdv-dev__rdt-654",
+      "category": "unknown",
+      "trace_sha256": "beb7d83a5abdfde944c397f4923382cbfd536194c18e48d827122344ca6d0120",
+      "commit": "0055246a1515aaea964c1e12f26e255a524b968e",
+      "archive": "2569418eec886f1e7885584a91fd2c094ba86e19e751c00f7f217456887b567f",
+      "interrupted": [
+        {
+          "turn": 9,
+          "state": "b3a1249c516cc6b53872002cba59a6820433019ad01bf6c8374ca3d997bfd6d3",
+          "rc": 2,
+          "missing": 9,
+          "exception": "ImportError",
+          "same_as_history": true,
+          "log_sha256": "698831a9ddc83bd61ab74958233d661662276bd0521d9ee2902a47a3f38731b8"
+        },
+        {
+          "turn": 11,
+          "state": "383395ffe8dc85f542ba1d9e8389b2a83565f7d428fe7db05fbc23bc9b1a76f7",
+          "rc": 2,
+          "missing": 9,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "99ed1aec43b55b1f3eb2f7e6467984eb3b8b492c6ea1a51e173989673ec69f4a"
+        },
+        {
+          "turn": 15,
+          "state": "2bcb64ca7a16359348d37150bb014135a401dd9d57abcd603d8a20f9642e8543",
+          "rc": 2,
+          "missing": 9,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "8d6bfee3d06fa1480389c946d850b08916e3104a3b025a86bd7747ebde9c9b01"
+        }
+      ],
+      "baseline": "c8430463d3c7c44afcff267b54649519456a04573783abe3cd31a38aa95d3637",
+      "terminal": {
+        "state": "2bcb64ca7a16359348d37150bb014135a401dd9d57abcd603d8a20f9642e8543",
+        "rc": 2,
+        "missing": 9,
+        "exception": "NameError",
+        "same_as_history": true,
+        "log_sha256": "772a00bc5fec1d6da3ee56eecfcaea6a9f13fc29f6b8b10c5d3b29c0560bd459"
+      },
+      "reset": "b29cbff1b907b002ac2a7991734eb935e155ad16c05e455bfadd5795d366726e"
+    },
+    {
+      "arm": "full",
+      "name": "train-01-041-kayak__pypika-112",
+      "slot": 1,
+      "task": "kayak__pypika-112",
+      "category": "unknown",
+      "trace_sha256": "9602d8f84aec6436c510dcfbcf9f0ad2459bc68ac4314e32d2a5b368d8ebbc70",
+      "commit": "db70dad853486ea021b28c9fe581ba1f25fed28c",
+      "archive": "741c50a1722ea27a7e70f356f08e10445e8033aff479e1653aa5db7a785c18da",
+      "interrupted": [
+        {
+          "turn": 9,
+          "state": "c129ad402127b63db1a165e405a8010c2afd2a871792c0cedc380d6a2a710f62",
+          "rc": 2,
+          "missing": 46,
+          "exception": "ImportError",
+          "same_as_history": true,
+          "log_sha256": "ac218b918647272a350011cecc19759ffc00f12811b94647b8209688d58b8224"
+        }
+      ],
+      "baseline": "56262ef0b4d1364942d5d588338bcc476093d38ef117b8dbb969222da86c8b60",
+      "terminal": {
+        "state": "c129ad402127b63db1a165e405a8010c2afd2a871792c0cedc380d6a2a710f62",
+        "rc": 2,
+        "missing": 46,
+        "exception": "ImportError",
+        "same_as_history": true,
+        "log_sha256": "ac218b918647272a350011cecc19759ffc00f12811b94647b8209688d58b8224"
+      },
+      "reset": "56262ef0b4d1364942d5d588338bcc476093d38ef117b8dbb969222da86c8b60"
+    },
+    {
+      "arm": "full",
+      "name": "train-01-037-yt-project__unyt-72",
+      "slot": 6,
+      "task": "yt-project__unyt-72",
+      "category": "unknown",
+      "trace_sha256": "ec1a55eb3471070fc74d64a395540275f6f1be2f252e96dedfbfcec3477fa236",
+      "commit": "ad9de36ec51461f005308c19a0c05e1ca4237ff6",
+      "archive": "6d38acfc8916e5e7d66688e511e49879db310119689d4526a64bccc9cf2b1a20",
+      "interrupted": [
+        {
+          "turn": 4,
+          "state": "b42b56350d5588f99b522675847bb7822bca5feecc3bd403be4ac3af43532440",
+          "rc": 2,
+          "missing": 5,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "15a6a3115bfc04be0a19f7515a39137d85cb3082b2d6ce8e1ef135ba72d2f58a"
+        },
+        {
+          "turn": 5,
+          "state": "7f939f138c52cbf019aba15fbf1bb8452ac1f61e231618080973299b53e5bb37",
+          "rc": 2,
+          "missing": 5,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "7b9a853d7d1a26b4c102d3eb4fc974b500a1d1a5f72cf0a814f7245fa1698df0"
+        },
+        {
+          "turn": 8,
+          "state": "f2ce9d14a813a4c949e65b2c2c58eee2572985f02bc4f695f76d40e37ea2fc77",
+          "rc": 2,
+          "missing": 5,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "4e1aa16fed4c008f46bd624fdd439e8606b69aa0651105fc22bfaf78b703f343"
+        },
+        {
+          "turn": 9,
+          "state": "99faaa892e8a0297f012a63407c703509d1dc5d9b33eb0e19dfc47650a4be951",
+          "rc": 2,
+          "missing": 5,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "5c4d76c31a9d8364370a0ee76041b272bc142d9330deb67a5693da272e6f13f3"
+        },
+        {
+          "turn": 10,
+          "state": "7143920a469b13e63b4910ce676ce488d2b95dde4f5213fa4280e1df5da37909",
+          "rc": 2,
+          "missing": 5,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "5c4d76c31a9d8364370a0ee76041b272bc142d9330deb67a5693da272e6f13f3"
+        },
+        {
+          "turn": 11,
+          "state": "fdcb8bb248683896d998380412ac40f02f9c485cf79f51c884e2769296992ce7",
+          "rc": 2,
+          "missing": 5,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "ce0a5ffb21d38eff0d8da3209fa0d6fa53aa63fc7f4d24f26f25fe8305c51360"
+        }
+      ],
+      "baseline": "f31320c2299f3c0cef8db92af845d86dd9a2b8c8514ca11f2ab4f06f2c754728",
+      "terminal": {
+        "state": "fdcb8bb248683896d998380412ac40f02f9c485cf79f51c884e2769296992ce7",
+        "rc": 2,
+        "missing": 5,
+        "exception": "AttributeError",
+        "same_as_history": true,
+        "log_sha256": "5c4d76c31a9d8364370a0ee76041b272bc142d9330deb67a5693da272e6f13f3"
+      },
+      "reset": "fbb0a8b8c5683398094eef23f77a33282fceb39e155f9279a634ae8d1a3eaf72"
+    },
+    {
+      "arm": "full",
+      "name": "train-01-004-pypa__packaging-499",
+      "slot": 4,
+      "task": "pypa__packaging-499",
+      "category": "unknown",
+      "trace_sha256": "e0f780cce76a6b718c3206a5978703e818c9ccd09d3046d0c3ab363a48371f60",
+      "commit": "4395da09ff8352bb9ced44b9e4fc232cb1ac2fa1",
+      "archive": "0c06f60c63dfdf3de6608df2a74187afb8ae6fe572483988c4bd892ef7973e08",
+      "interrupted": [
+        {
+          "turn": 9,
+          "state": "ba388d6d83ddd52cbdd2cbb64f26634a9d2c8500c99e740732b620e0027352a2",
+          "rc": 2,
+          "missing": 124,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "ffa83f164759ecfdf20b29c9f05ed58abb67935e4af9470fdd71e73cf9462467"
+        },
+        {
+          "turn": 10,
+          "state": "e5567e35fe9419590bd03fc495f6fe17b1652db777f224eddf9ca0b23ecfc564",
+          "rc": 2,
+          "missing": 124,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "121f1d6e6bdb32ef3e89973b89f0f558405545c0fe872f4aded385eb9511be16"
+        }
+      ],
+      "baseline": "e2273188a0cf55b8b5447c48d71b9a47b01507bb801cc532b8cf0758c6e2779c",
+      "terminal": {
+        "state": "e5567e35fe9419590bd03fc495f6fe17b1652db777f224eddf9ca0b23ecfc564",
+        "rc": 2,
+        "missing": 124,
+        "exception": "NameError",
+        "same_as_history": true,
+        "log_sha256": "5670823cedbf2857cc98e3cb01a26bf83f703f74d4f212ee1e7733d5ac144645"
+      },
+      "reset": "0b191e8558791b9a4359adb5eebce97aa5cbaadfc7dd97c7f35ae9a4d0f99784"
+    },
+    {
+      "arm": "zero",
+      "name": "train-00-000-kayak__pypika-96",
+      "slot": 3,
+      "task": "kayak__pypika-96",
+      "category": "unknown",
+      "trace_sha256": "0c253c147a05269ab1f8ad95f349e3b35a8421933d320b37db3888cd197ce20f",
+      "commit": "d0e14405648a4e412a4c0f6621ceb4c1d1ae500b",
+      "archive": "c606d4d7687de50415e299e41ec54bfb87a635f74ba5447edb3c8ea6b3a96d53",
+      "interrupted": [
+        {
+          "turn": 9,
+          "state": "8dc55897f49d5f9d2747595c8fa34312523f02c148cf70894ed2f7c1ce1ee414",
+          "rc": 2,
+          "missing": 39,
+          "exception": "TypeError",
+          "same_as_history": true,
+          "log_sha256": "3b939858faf5a0b5088400c3250738b448893c4dfeca6071235d7b7855b48ee6"
+        }
+      ],
+      "baseline": "8eec5c1578dea90b7637511a7ec54f9ae437ce9deabf0e255f71386a0d6d8a66",
+      "terminal": {
+        "state": "320c8bf93b66dd2d8d3ab897c0d6983c61a05b4349ba714bd722c7b36d537881",
+        "rc": 0,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "f664045a34eb8a05ee0374860a42824b3e2f5785dea91431bce5a32e9dc52f4f"
+      },
+      "reset": "65410d99a97cadc8ab7715d82ee3bc77c062bb57247c1952fc6547dbd2b4dcf4"
+    },
+    {
+      "arm": "zero",
+      "name": "train-00-018-sdv-dev__rdt-776",
+      "slot": 5,
+      "task": "sdv-dev__rdt-776",
+      "category": "unknown",
+      "trace_sha256": "ec0a89777905e6cf7422872db647c783d6c2ec7324b22d23515d2eb38d351e2c",
+      "commit": "2eaf2c56fed2b8af3f45ebed3a1d01fccd348cc1",
+      "archive": "0e5f9e50917a466033c515bbcefc1c6943ab98beeb8953f6a3c5380ff629ea3b",
+      "interrupted": [
+        {
+          "turn": 8,
+          "state": "00fc80fccc9dc34be0be71dad0a622323cff79cf1d36822331a1c7aafb490321",
+          "rc": 2,
+          "missing": 17,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "95be2071c0f7e292b325d3abe596aee5fcc6e7d4a652d475fb86aaa81ef49338"
+        }
+      ],
+      "baseline": "b9b750eae9e578be5953ba0a7f226104845f436f40862ca96fe6e9244a1574f1",
+      "terminal": {
+        "state": "d1c46d5819da43f7b2ad5bb00509bb0555ba5f615cf2415f319a942f2a5f9e2c",
+        "rc": 1,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "30bd526205fb59a25f9a6b373d984873e7f3ffda8d66393301d229e22c5d0f69"
+      },
+      "reset": "439c8140e7a7cdf1d4d42cf773056362f5a62ff6ae31d2200d21aa333bf67048"
+    },
+    {
+      "arm": "zero",
+      "name": "train-00-036-kayak__pypika-135",
+      "slot": 3,
+      "task": "kayak__pypika-135",
+      "category": "unknown",
+      "trace_sha256": "5ce38eaa04709cd3f9690523fba8d739ac1b42253a7ac307ff02df56f2aa1e2d",
+      "commit": "081a3d339b920e6730bf5ca6e038c8c1f7fc99d2",
+      "archive": "6383f7c1a9865497ed00ff9226c1dd83d3c692d30eb9c4e7864c9a875dc0ec79",
+      "interrupted": [
+        {
+          "turn": 12,
+          "state": "9885a5919f860ef8f31f5d183687054ffcbe7f666b1da0f2e25c6186d357d4cf",
+          "rc": 2,
+          "missing": 82,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "81fb8b9511e923b8e4c020ecfe6b1d6af80be0fe9fbeca2b4e967edaacc6fc27"
+        },
+        {
+          "turn": 15,
+          "state": "9885a5919f860ef8f31f5d183687054ffcbe7f666b1da0f2e25c6186d357d4cf",
+          "rc": 2,
+          "missing": 82,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "81fb8b9511e923b8e4c020ecfe6b1d6af80be0fe9fbeca2b4e967edaacc6fc27"
+        }
+      ],
+      "baseline": "5fcee310c211d3c59811a24c5f09ce07130f69eb1bb06b66ce94a2971abb91a3",
+      "terminal": {
+        "state": "9885a5919f860ef8f31f5d183687054ffcbe7f666b1da0f2e25c6186d357d4cf",
+        "rc": 2,
+        "missing": 82,
+        "exception": "NameError",
+        "same_as_history": true,
+        "log_sha256": "ee8ef8ba0363068fcc5178f762946ac7cedcf982af3081a1d96f295f93e648be"
+      },
+      "reset": "5fcee310c211d3c59811a24c5f09ce07130f69eb1bb06b66ce94a2971abb91a3"
+    },
+    {
+      "arm": "zero",
+      "name": "train-00-037-yt-project__unyt-72",
+      "slot": 1,
+      "task": "yt-project__unyt-72",
+      "category": "unknown",
+      "trace_sha256": "014cbec4b4ef515510341a86f2b8698e4c05f3b7d509e74a628899e68b3f19d9",
+      "commit": "ad9de36ec51461f005308c19a0c05e1ca4237ff6",
+      "archive": "6d38acfc8916e5e7d66688e511e49879db310119689d4526a64bccc9cf2b1a20",
+      "interrupted": [
+        {
+          "turn": 3,
+          "state": "c73e204aa55f28827ca2bd397a16175d8baad7f48fd5472fda2baf6e122ce1e8",
+          "rc": 2,
+          "missing": 5,
+          "exception": "KeyError",
+          "same_as_history": true,
+          "log_sha256": "2a33cd4ebb21aeb5df8f4dfadb808b293737028729a1d964d0fc1c4d1645acef"
+        }
+      ],
+      "baseline": "24a278b9f4415a96b19178128ec5ed21a13198ea6eadbd8be22ef6cb43c02c19",
+      "terminal": {
+        "state": "8794f55c75efe5a8e254f8e81e582dc83256bc44554910cf5acaa599500ad36d",
+        "rc": 1,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "48cd76e01b3cf7e0d664aa84ce1e6425e81faae168f446a6934d1ea878f28ef9"
+      },
+      "reset": "fc56a2812a1e8c139861860759b8622fe2cb03307ca15f5fd87269bf51cd6ff5"
+    },
+    {
+      "arm": "zero",
+      "name": "train-00-037-yt-project__unyt-72",
+      "slot": 4,
+      "task": "yt-project__unyt-72",
+      "category": "unknown",
+      "trace_sha256": "014cbec4b4ef515510341a86f2b8698e4c05f3b7d509e74a628899e68b3f19d9",
+      "commit": "ad9de36ec51461f005308c19a0c05e1ca4237ff6",
+      "archive": "6d38acfc8916e5e7d66688e511e49879db310119689d4526a64bccc9cf2b1a20",
+      "interrupted": [
+        {
+          "turn": 2,
+          "state": "76f69da2ccc18ff7bd20850102ff85e031405e3da81e19b2f123cc5f8d0462fa",
+          "rc": 2,
+          "missing": 5,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "8b4d742312a8ffc0626b92a91a7340668f88bc4dbf703eb9ab6715edbf082e7f"
+        }
+      ],
+      "baseline": "272d036b5afe1f21dee536285c90a97389df8d3f13146f6a7764200556fbb4b8",
+      "terminal": {
+        "state": "92a222dd6bbedad6114c08cd6841eeca488c10e93ee2e1f09f511a7d65c3bf02",
+        "rc": 1,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "d77aa1e96dbbbc95fd8bc0036f6d76076ec308c5159791f26a3923d733673d84"
+      },
+      "reset": "1c3ba912be8f193e479ba8a4ea65c281fb4c1d3a7e9bd3fae07fb7cc5a071238"
+    },
+    {
+      "arm": "zero",
+      "name": "train-00-054-sdv-dev__rdt-654",
+      "slot": 6,
+      "task": "sdv-dev__rdt-654",
+      "category": "unknown",
+      "trace_sha256": "6f9bc2f05c12baf14475183df08757b663438c45af3d48d84c89f0522848d89e",
+      "commit": "0055246a1515aaea964c1e12f26e255a524b968e",
+      "archive": "2569418eec886f1e7885584a91fd2c094ba86e19e751c00f7f217456887b567f",
+      "interrupted": [
+        {
+          "turn": 7,
+          "state": "514e655f20d75a32c83fb382688b65516bfccf302abdd54d5a199a7b902e6841",
+          "rc": 2,
+          "missing": 9,
+          "exception": "UnboundLocalError",
+          "same_as_history": true,
+          "log_sha256": "8722cabc02986bad83d7d50c4432789a470280961815246605a0b697f036949c"
+        },
+        {
+          "turn": 8,
+          "state": "70790997e7dd5f44ded253d39d8b7cec66ebbfa976ae689f8821fc07f144dae8",
+          "rc": 2,
+          "missing": 9,
+          "exception": "IndentationError",
+          "same_as_history": true,
+          "log_sha256": "3342e2cec98bee9b1b17fb979af03c1f395b4584aaa94648e8776cdcd12e12c9"
+        }
+      ],
+      "baseline": "2a2a86d4efe65677c166bb153a977de9b4fbf5a73b314532efcfb8575e0e19b8",
+      "terminal": {
+        "state": "70790997e7dd5f44ded253d39d8b7cec66ebbfa976ae689f8821fc07f144dae8",
+        "rc": 2,
+        "missing": 9,
+        "exception": "IndentationError",
+        "same_as_history": true,
+        "log_sha256": "28836098fe29355c3662ac6c488a7e94d464ac2fadbc5467103aab05149016be"
+      },
+      "reset": "bc4e869b438d44f194868650ef21889d2f5cd7732330687f3ef764bc225643a7"
+    },
+    {
+      "arm": "zero",
+      "name": "train-01-033-pyomo__pyomo-2504",
+      "slot": 5,
+      "task": "pyomo__pyomo-2504",
+      "category": "unknown",
+      "trace_sha256": "f7516468b5cb1d92ae0f0b484df59c78ac5e9921a2c69b0a9bc0c5363274f01c",
+      "commit": "a4f58ab133e98a25004dfb929e937ec4cedb0a9f",
+      "archive": "09b39f0d216998e6bd6a07d50069aae745ea87c31d499df410c98e0942402a4d",
+      "interrupted": [
+        {
+          "turn": 11,
+          "state": "d7d624f9a0683e6c199c27fa112063e2577dd7665202c3617464479a8cbb27e5",
+          "rc": 2,
+          "missing": 70,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "60b1903455014be33559f7395cf1e82983b549c0a433d670e1fd519f5a305a4c"
+        },
+        {
+          "turn": 13,
+          "state": "005fb2976f2a61ada1447bc049bcf6272229ff684cc5eb79b9550b50b8c4a1d6",
+          "rc": 2,
+          "missing": 70,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "74dd41deeb0d632ac32b5c68d0235ed780d0eb47b40dd6013125ed347af9981e"
+        }
+      ],
+      "baseline": "afb5334c496afc7fd5f4b761338c3c2da05d1a0850a68c617301e43d029df808",
+      "terminal": {
+        "state": "053dd7dc6258582dc8e1023c1dbb08d5f19c8273bda00559906fe590a32923f4",
+        "rc": 0,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "1f79c9b80ee8224a088d200f6af8c0f59197e991c3257da60bdbab5491fa3bb1"
+      },
+      "reset": "cb782f689bf728a918351fa70e5f07d212873b5e5709f81f680df6624ad296ea"
+    },
+    {
+      "arm": "zero",
+      "name": "train-01-037-yt-project__unyt-72",
+      "slot": 1,
+      "task": "yt-project__unyt-72",
+      "category": "unknown",
+      "trace_sha256": "f506a7ec604d687ecd19a640c35988d3e06b0efd874361b7d0dc4b36703971db",
+      "commit": "ad9de36ec51461f005308c19a0c05e1ca4237ff6",
+      "archive": "6d38acfc8916e5e7d66688e511e49879db310119689d4526a64bccc9cf2b1a20",
+      "interrupted": [
+        {
+          "turn": 4,
+          "state": "a625146a3a25711f035f1d1a2829194c36e1f1295707cdb37f1788f63b90db93",
+          "rc": 2,
+          "missing": 5,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "ecfdd431c49b039bdf042a372aa9b23315b8248265e8d6bb5df369e6718ce00a"
+        },
+        {
+          "turn": 7,
+          "state": "60dd6c1022d12c8f59bdf93b2e229c0f4174939966bf3a959b4dfca9f262ab22",
+          "rc": 2,
+          "missing": 5,
+          "exception": "KeyError",
+          "same_as_history": true,
+          "log_sha256": "4c1a300e864d8d38273fcd1118e123cacb704f263690f93b7cfae9a5f2689e83"
+        },
+        {
+          "turn": 12,
+          "state": "d9602dac4226125201ceb48875ba856315d3ad75dc52ff38d700ab5c5190771e",
+          "rc": 2,
+          "missing": 5,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "cb8a1aefb7bb6b982ec2395c0b1ec4d927f1c1b166a84f59896094144e426502"
+        },
+        {
+          "turn": 14,
+          "state": "983da77f85f0377135d082cca6bbed66651811c5e2be5c7b719c3b69dbd52ae8",
+          "rc": 2,
+          "missing": 5,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "ecfdd431c49b039bdf042a372aa9b23315b8248265e8d6bb5df369e6718ce00a"
+        }
+      ],
+      "baseline": "d566cdce6f381559d5bdafb7e565b340df3292eb6d69053cdd5a43988d2cc03a",
+      "terminal": {
+        "state": "983da77f85f0377135d082cca6bbed66651811c5e2be5c7b719c3b69dbd52ae8",
+        "rc": 2,
+        "missing": 5,
+        "exception": "AttributeError",
+        "same_as_history": true,
+        "log_sha256": "b7dfe76276b29510e10e1957e4c7660bedee5b21c87becb5aece69d42a29bb25"
+      },
+      "reset": "d1d8259d37d22d1b991314f14708a80ca3d2a8d287c395f8ceeef23956f55669"
+    },
+    {
+      "arm": "zero",
+      "name": "train-01-037-yt-project__unyt-72",
+      "slot": 2,
+      "task": "yt-project__unyt-72",
+      "category": "unknown",
+      "trace_sha256": "f506a7ec604d687ecd19a640c35988d3e06b0efd874361b7d0dc4b36703971db",
+      "commit": "ad9de36ec51461f005308c19a0c05e1ca4237ff6",
+      "archive": "6d38acfc8916e5e7d66688e511e49879db310119689d4526a64bccc9cf2b1a20",
+      "interrupted": [
+        {
+          "turn": 7,
+          "state": "3eba19fe4f121f6778d35125729db61887168cdb53846ed236b702914d52209c",
+          "rc": 2,
+          "missing": 5,
+          "exception": "KeyError",
+          "same_as_history": true,
+          "log_sha256": "fcd8ab2d32ff945daf8fcfaa466e7ddc702ea4c76c40d0e834770accea570a7b"
+        },
+        {
+          "turn": 10,
+          "state": "a90c378184d6022497bdb55ee81b35358e478f9c6f74e7c0106383e9ef4573bb",
+          "rc": 2,
+          "missing": 5,
+          "exception": "AttributeError",
+          "same_as_history": true,
+          "log_sha256": "82badbdf12c04586323e672c5606c56266cb8c38f488b735ea9edf9ae4e05a34"
+        }
+      ],
+      "baseline": "7d7f7c8882feacbcd83edd5b7608744309a93480a05a5d9be7a3a28ef2792484",
+      "terminal": {
+        "state": "7f76aa2e3af242f5d3fc416449fbd3be763876a579ffef89971b404aa8735532",
+        "rc": 1,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "04e76f0be3de39bdcc4432bc7fc392a0f16749c317ad14545e94dd99d9b596c0"
+      },
+      "reset": "fbb0a8b8c5683398094eef23f77a33282fceb39e155f9279a634ae8d1a3eaf72"
+    },
+    {
+      "arm": "zero",
+      "name": "train-01-036-kayak__pypika-135",
+      "slot": 4,
+      "task": "kayak__pypika-135",
+      "category": "unknown",
+      "trace_sha256": "efe349ff30859483473386d72d0947e6d2b810aa2850c1276d17b35bf5202176",
+      "commit": "081a3d339b920e6730bf5ca6e038c8c1f7fc99d2",
+      "archive": "6383f7c1a9865497ed00ff9226c1dd83d3c692d30eb9c4e7864c9a875dc0ec79",
+      "interrupted": [
+        {
+          "turn": 12,
+          "state": "4315529bdfe2cfd61811b0412916de649c95604e661273b234663884fea77e71",
+          "rc": 2,
+          "missing": 82,
+          "exception": "NameError",
+          "same_as_history": true,
+          "log_sha256": "ee8ef8ba0363068fcc5178f762946ac7cedcf982af3081a1d96f295f93e648be"
+        }
+      ],
+      "baseline": "5fcee310c211d3c59811a24c5f09ce07130f69eb1bb06b66ce94a2971abb91a3",
+      "terminal": {
+        "state": "4315529bdfe2cfd61811b0412916de649c95604e661273b234663884fea77e71",
+        "rc": 2,
+        "missing": 82,
+        "exception": "NameError",
+        "same_as_history": true,
+        "log_sha256": "81fb8b9511e923b8e4c020ecfe6b1d6af80be0fe9fbeca2b4e967edaacc6fc27"
+      },
+      "reset": "ae266df96624e62c8777f8b647fb653e34e6bde3eeaeffe2d681b7e59b76696b"
+    },
+    {
+      "arm": "zero",
+      "name": "train-01-018-sdv-dev__rdt-776",
+      "slot": 3,
+      "task": "sdv-dev__rdt-776",
+      "category": "unknown",
+      "trace_sha256": "f4f43b13c3f2bf20449283d75c4925037899bcfb69514c70a61d5414b16170f3",
+      "commit": "2eaf2c56fed2b8af3f45ebed3a1d01fccd348cc1",
+      "archive": "0e5f9e50917a466033c515bbcefc1c6943ab98beeb8953f6a3c5380ff629ea3b",
+      "interrupted": [
+        {
+          "turn": 7,
+          "state": "bd38576553378cb671a8bbf4ca83d443ac72cb6ede937f36a451504708e86f8a",
+          "rc": 2,
+          "missing": 17,
+          "exception": "TransformerProcessingError",
+          "same_as_history": true,
+          "log_sha256": "c93783a401f881bd7a12765523fd32a9dbeb8e03e40f5c3815cfdfe2b5d904c1"
+        }
+      ],
+      "baseline": "e5d9b656a0a82666b3aae62612fa6562ed784b2efacd72b4c7b4221f96a6d73e",
+      "terminal": {
+        "state": "77e62f0d3ad63e9e0677c01a8791e63921a76e7feaf64989444d17924d6f2f05",
+        "rc": 1,
+        "missing": 0,
+        "exception": null,
+        "same_as_history": true,
+        "log_sha256": "3707673d30258f6e3d6b53be2be266852c620b46806f51a00a64ea35e318b0fc"
+      },
+      "reset": "dd41eda2a646a84d1ecefd8ceb458c67a1ed1fd3409b9ae38587ee07f77a0622"
+    }
+  ]
+}

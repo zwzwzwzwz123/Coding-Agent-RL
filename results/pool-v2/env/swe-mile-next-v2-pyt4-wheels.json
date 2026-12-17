@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-pyt3",
+  "parent_sha256": "f715a74c51833027f98f4b0056a0e9551f31785cf8e67a07387239f90445f878",
+  "pins": [
+    "tomli-w==1.0.0"
+  ],
+  "wheels": {
+    "tomli_w-1.0.0-py3-none-any.whl": "9f2a07e8be30a0729e533ec968016807069991ae2fd921a78d42f429ae5f4463"
+  }
+}

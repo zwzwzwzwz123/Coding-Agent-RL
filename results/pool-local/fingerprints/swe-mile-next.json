@@ -1,0 +1,13 @@
+{
+  "packages": "results/next-pool/b-dependencies.json",
+  "packages_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "wheel_locks": {},
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "deps": {
+    "files": 21363,
+    "sha256": "33a08b4283ac27100b3d48caa8d7108566e7ac26c6b3725a1fb629e2cfd497e8"
+  }
+}

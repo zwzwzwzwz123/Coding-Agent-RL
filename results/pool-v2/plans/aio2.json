@@ -1,0 +1,38 @@
+{
+  "label": "aio2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-aio2",
+  "rows": [
+    {
+      "id": "aio-libs__aiohttp-5344",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "48a5e07ad833bd1a8fcb2ce6f85a41ad0cef9dc6",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "aio-libs__aiohttp-8027",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "64c4bc6a5620e138574a0c06783eee1f9a3e6203",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "aio-libs__aiohttp-8538",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "7108d6469d20dd48919d312b2c654aef867ebe51",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "aio-libs__aiohttp-11199",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "bd374b177ba0d13734ab240ba4fd5d229ea8ba05",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "aio-libs__aiohttp-8014",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "5f699bbbf98d3700921ec9a7d646d5f21e82e8c1",
+      "cohort": "retained"
+    }
+  ]
+}

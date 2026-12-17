@@ -1,0 +1,78 @@
+{
+  "version": "pool-v2-1-verified-v1",
+  "recorded_at": "2026-12-16T17:21:26.8734131+08:00",
+  "data_release_lock": "202a988f26f02bf9ec1572480d10497f46816fe3306e16b3b052174539340a1c",
+  "training_protocol": "verified-v1",
+  "protocol_sha256": "b2ee788bfb968392219367c4cf160a7b1baf56644113902b2a30f6507d5977b2",
+  "training": {
+    "split": "configs/split-pool-v2-1.json",
+    "split_sha256": "994474e9825c22e098604803a3650f69d12fd1c7c2b72e23725eda72f975756a",
+    "tasks": 200,
+    "repos": 64,
+    "seed": 314159,
+    "groups_per_arm": 200,
+    "rollouts_per_group": 6,
+    "turns": 15,
+    "max_new": 768,
+    "context": 10240,
+    "full_config_sha256": "2ebe919e1e8a54a6de2b2167d120549b36b7f89f60d4f5c9942dd9cbf188f2de",
+    "zero_config_sha256": "ed80ad3d0b933dc29cc38468c1ba19d6a6874e0634bc5c5f47c71260103090b4"
+  },
+  "evaluation": {
+    "criterion": "last accepted update",
+    "test_feedback_used_for_selection": false,
+    "main": {
+      "split": "configs/split-scale.json",
+      "split_sha256": "374d004b7b2ad0db2039b2fe0008885da1702a54f484eeebb710f9bd667cb201",
+      "tasks": 32,
+      "config": "configs/scale-full.json",
+      "seed": 824321,
+      "attempts_per_task": 4,
+      "turns": 15,
+      "context": 10240,
+      "max_new": 768,
+      "temperature": 0.6,
+      "baseline_source": "runs/scale-full/base",
+      "baseline_policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+      "reuse_only_if_initial_policy_matches": true,
+      "config_sha256": "d7159e7a20599aef9e461453102c8d7230d063c85a3838584aa0f8f00f7a70a4",
+      "prior_trace_groups_validated": 32
+    },
+    "reserve": {
+      "split": "configs/split-reserve.json",
+      "split_sha256": "13f6630b976611a61c34cf132f88cc60ea833f314824437577e63e9bd683917e",
+      "tasks": 9,
+      "config": "configs/scale-reserve.json",
+      "seed": 824321,
+      "attempts_per_task": 4,
+      "turns": 15,
+      "context": 10240,
+      "max_new": 768,
+      "temperature": 0.6,
+      "baseline_source": "runs/scale-reserve/base",
+      "baseline_policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+      "reuse_only_if_initial_policy_matches": true,
+      "config_sha256": "c77ff4df07b0fd9f220e859faeef4e945e69c9ab56b6a22462ad7686ccf73699",
+      "prior_trace_groups_validated": 9
+    },
+    "aggregation": "scripts/compare.py with exact matching tasks, seeds, budgets, and prompt equality",
+    "note": "The 32-task and 9-task evaluation splits were frozen before this training. Their earlier base results will be reused only after full trace validation and initial policy equality. These are repeated evaluations of existing holdouts, so the reserve set is reported separately and neither set is called a fresh unseen benchmark."
+  },
+  "instance": {
+    "gpu": "NVIDIA RTX 6000D",
+    "memory_mib": 85651,
+    "model": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "existing_model_reused": true,
+    "existing_outputs_untouched": true,
+    "platform_price_available": false
+  },
+  "publication": {
+    "original_path": "results/pool-v2-1-verified-v1/evaluation-plan.json",
+    "original_sha256": "9f91a4eaa4a47ed9d2fc65ca7e6961c55c1608a77d96823e2f7a643d6f205147",
+    "omitted_fields": [
+      "instance.remote_workdir"
+    ],
+    "use_original_for_locked_recovery": true
+  }
+}

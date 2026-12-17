@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-janitor",
+  "parent_sha256": "4c9c74eda13589edc8cc5f182020625e025cc430a1c8f1077e62dc04625e6cfb",
+  "pins": [
+    "multipledispatch==1.0.0"
+  ],
+  "wheels": {
+    "multipledispatch-1.0.0-py3-none-any.whl": "0c53cd8b077546da4e48869f49b13164bebafd0c2a5afceb6bb6a316e7fb46e4"
+  }
+}

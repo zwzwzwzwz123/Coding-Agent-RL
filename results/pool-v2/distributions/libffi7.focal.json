@@ -1,0 +1,7 @@
+{
+  "Package": "libffi7",
+  "Version": "3.3-4",
+  "Depends": "libc6 (>= 2.14)",
+  "Filename": "pool/main/libf/libffi/libffi7_3.3-4_amd64.deb",
+  "SHA256": "4584aa8fef1bf5086168ce2f7078cd2ebd78fdc4cc0d86d958d795d4e0b0f50d"
+}

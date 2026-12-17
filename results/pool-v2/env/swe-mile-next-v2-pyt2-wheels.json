@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-pyt",
+  "parent_sha256": "822f71670add82afb671555f01519d1f6570bf02f334d59067b98e53883ffdf8",
+  "pins": [
+    "click-default-group==1.2.4"
+  ],
+  "wheels": {
+    "click_default_group-1.2.4-py2.py3-none-any.whl": "9b60486923720e7fc61731bdb32b617039aba820e22e1c88766b1125592eaa5f"
+  }
+}

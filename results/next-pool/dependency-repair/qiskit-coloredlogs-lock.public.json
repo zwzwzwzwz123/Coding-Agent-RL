@@ -1,0 +1,44 @@
+{
+  "group": "qiskit-coloredlogs",
+  "tasks": {
+    "qiskit-community__ecosystem-159": {
+      "repo": "qiskit-community/ecosystem",
+      "original_reason": "base-execution",
+      "original_first_sha256": "2c78f9e1bc9970834859051585eca4af0384bf0e1a5645f6df87e02e752f02f4",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "relevant_files": [
+        "ecosystem/daos/jsondao.py"
+      ]
+    }
+  },
+  "packages": [
+    {
+      "spec": "tinydb==4.5.1",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "tinydb==4.5.1",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "coloredlogs==15.0.1",
+      "task": "qiskit-community__ecosystem-159",
+      "file": "requirements.txt",
+      "line": "coloredlogs==15.0.1",
+      "archive_path": "ecosystem-1cd1a55a9f2c0bbd19371e7c916b108dc5502311/requirements.txt",
+      "archive_sha256": "37d56c8a8f2bc8c145d2375b7e82ca57226460a2e6b94228533c7510d6356c80",
+      "file_sha256": "abad6d291a9fe78ecfa9750c3478c72a366f9559a877d17771f0780f5a8fd39b"
+    },
+    {
+      "spec": "humanfriendly==10.0",
+      "task": "qiskit-community__ecosystem-159",
+      "derived_from": "coloredlogs==15.0.1",
+      "constraint": "humanfriendly>=9.1",
+      "source_type": "pinned-transitive-constraint"
+    }
+  ],
+  "base_dependencies_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "base_environment": "$HOME/.local/share/swe-mile-next",
+  "repair_environment": "$HOME/.local/share/swe-mile-next-repair-qiskit-coloredlogs"
+}

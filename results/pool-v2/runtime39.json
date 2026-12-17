@@ -1,0 +1,44 @@
+{
+  "interpreter": "409276cb52787e20907912730020ca0f84204a375c30a79fcb494ffde0e0f116",
+  "packages": {
+    "libffi7": {
+      "Package": "libffi7",
+      "Version": "3.3-6",
+      "Filename": "pool/main/libf/libffi/libffi7_3.3-6_amd64.deb",
+      "SHA256": "30ca89bfddae5fa6e0a2a044f22b6e50cd17c4bc6bc850c579819aeab7101f0f"
+    },
+    "libmpdec3": {
+      "Package": "libmpdec3",
+      "Version": "2.5.1-1",
+      "Filename": "pool/main/m/mpdecimal/libmpdec3_2.5.1-1_amd64.deb",
+      "SHA256": "816404866f754d5662d69db50072018dccb78cf372fc38e0be961fab0f57d741"
+    },
+    "libssl1.1": {
+      "Package": "libssl1.1",
+      "Version": "1.1.1w-0+deb11u1",
+      "Filename": "pool/main/o/openssl/libssl1.1_1.1.1w-0+deb11u1_amd64.deb",
+      "SHA256": "aadf8b4b197335645b230c2839b4517aa444fd2e8f434e5438c48a18857988f7"
+    },
+    "libpython3.9-minimal": {
+      "Package": "libpython3.9-minimal",
+      "Version": "3.9.2-1",
+      "Filename": "pool/main/p/python3.9/libpython3.9-minimal_3.9.2-1_amd64.deb",
+      "SHA256": "594283526d67e03e3c4e96534f6bfe5da1bf41da5d49360553c9b79fbf08c4ab"
+    },
+    "libpython3.9-stdlib": {
+      "Package": "libpython3.9-stdlib",
+      "Version": "3.9.2-1",
+      "Filename": "pool/main/p/python3.9/libpython3.9-stdlib_3.9.2-1_amd64.deb",
+      "SHA256": "32ac64d959ac2dbc5bb289532fc9834dab8f671b5455695a3a9315aad973c65b"
+    },
+    "python3.9-minimal": {
+      "Package": "python3.9-minimal",
+      "Version": "3.9.2-1",
+      "Filename": "pool/main/p/python3.9/python3.9-minimal_3.9.2-1_amd64.deb",
+      "SHA256": "5d6003c5c20223a2547ac4976e09a9ec778dbe351507a6292bef3b60df5f4aa7"
+    }
+  },
+  "release": "7917d4598768bfc4a25776eb0f6bf2f7d1f13301c2dc1e16467ef170dd752d40",
+  "index": "1c3405444297ead864711c18e64bce4810db63b48340a2f9d81182d9f235ad71",
+  "path": "swe-mile-runtime-39"
+}

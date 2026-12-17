@@ -1,0 +1,32 @@
+{
+  "label": "bandit1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-bandit",
+  "rows": [
+    {
+      "id": "pycqa__bandit-1094",
+      "repo": "PyCQA/bandit",
+      "base_commit": "7129108b1910897a5f36dea052d10cf721392a56",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__bandit-633",
+      "repo": "PyCQA/bandit",
+      "base_commit": "5d8815642af4ab243baefc2463712c84d74b7ebc",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__bandit-765",
+      "repo": "PyCQA/bandit",
+      "base_commit": "6d6ec6d550ef3ce1c7b6b04a56931bac65e94f71",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__bandit-766",
+      "repo": "PyCQA/bandit",
+      "base_commit": "d1622bf0432f0205e0035bcf87f3e22346ccd386",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

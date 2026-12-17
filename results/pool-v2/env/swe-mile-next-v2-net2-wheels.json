@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-net",
+  "parent_sha256": "a53d310dcaa9adda96d080d6b8a6c16eb92adc3beed467f3fbb5b8de76fb483f",
+  "pins": [
+    "voluptuous==0.12.1"
+  ],
+  "wheels": {
+    "voluptuous-0.12.1-py3-none-any.whl": "8ace33fcf9e6b1f59406bfaf6b8ec7bcc44266a9f29080b4deb4fe6ff2492386"
+  },
+  "remove": [],
+  "omitted": []
+}

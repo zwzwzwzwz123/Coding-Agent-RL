@@ -1,0 +1,36 @@
+{
+  "name": "swe-mile-next-v2-quant2",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-quant2.json": "a0b905f8700ced368b44c748f550482ecb52d1edb88b63d33b115cd340846bcd",
+    "results/pool-v2/env/swe-mile-next-v2-quant2-wheels.json": "afa84a9f7ad9dcd6124aaf4c86be0e8fba76976c2178752b7615f31ae7c285e9",
+    "artifacts/pool-local/wheels/requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "results/pool-v2/env/swe-mile-next-v2-quant.json": "c689a53d1bef730789b013245aebd7af68abb8633baa0559dec9784d1b447224",
+    "results/pool-v2/env/swe-mile-next-v2-quant-wheels.json": "925ef5fe980e8afc804afb46959f64da1f6148e227bb0d41fdaf86831a54353e",
+    "artifacts/pool-local/wheels/astunparse-1.6.3-py2.py3-none-any.whl": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8",
+    "artifacts/pool-local/wheels/autograd-1.7.0-py3-none-any.whl": "49680300f842f3a8722b060ac0d3ed7aca071d1ad4d3d38c9fdadafdcc73c30b",
+    "artifacts/pool-local/wheels/autoray-0.6.12-py3-none-any.whl": "3ed7a4abcec052bcbb4f0447c426d0a0b9b9fa03ab71e76eaa77747ca43ac3e2",
+    "artifacts/pool-local/wheels/cachetools-5.5.0-py3-none-any.whl": "02134e8439cdc2ffb62023ce1debca2944c3f289d66bb17ead3ab3dede74b292",
+    "artifacts/pool-local/wheels/diastatic_malt-2.15.2-py3-none-any.whl": "85429257b356030f101c31b2c7d506c4829f21bd865aed796766f900d7908407",
+    "artifacts/pool-local/wheels/gast-0.6.0-py3-none-any.whl": "52b182313f7330389f72b069ba00f174cfe2a06411099547288839c6cbafbd54",
+    "artifacts/pool-local/wheels/rustworkx-0.15.1-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "7e5f4156f46fa03177c9b0580450eab87786063495d48b457762a5bdd20c55e2",
+    "artifacts/pool-local/wheels/semantic_version-2.10.0-py2.py3-none-any.whl": "de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177",
+    "artifacts/pool-local/wheels/termcolor-2.4.0-py3-none-any.whl": "9297c0df9c99445c2412e832e882a7884038a25617c60cea2ad69488d4040d63",
+    "artifacts/pool-local/wheels/tomlkit-0.13.2-py3-none-any.whl": "7a974427f6e119197f670fbbbeae7bef749a6c14e793db934baefc1b5f03efde",
+    "artifacts/pool-local/wheels/wheel-0.44.0-py3-none-any.whl": "2376a90c98cc337d18623527a97c31797bd02bad0033d41547043a1cbfbe448f",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-v2/profiles/swe-mile-next-v2-quant2.json": "3ea2499b518c8c8af37659ddba4aa89de41fb1de33c98f8a3500f984de6d01b7"
+  },
+  "deps": {
+    "files": 21673,
+    "sha256": "221984b00d570f73ec8ef673484ec3ea91044f294b516f66b85f962a0660bbe3"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {
+    "quant": true
+  }
+}

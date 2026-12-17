@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-sphinx",
+  "parent_sha256": "28da34fe8b3c6834d876f03c76bb38c7b6a066540d351d1f7081ca19f8bde9cf",
+  "pins": [
+    "sphobjinv==2.3.1"
+  ],
+  "wheels": {
+    "sphobjinv-2.3.1-py3-none-any.whl": "f3efe68bb0ba6e32cb50df064fe6349b8f94681589b400dea753a2860dd576b5"
+  }
+}

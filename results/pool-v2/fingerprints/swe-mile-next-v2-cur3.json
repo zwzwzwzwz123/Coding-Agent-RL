@@ -1,0 +1,21 @@
+{
+  "name": "swe-mile-next-v2-cur3",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-cur3.json": "b24e0fe318aecbad85bde1833df301ff8b6a3277acd971583da28e16a86a043e",
+    "results/pool-v2/env/swe-mile-next-v2-cur3-wheels.json": "01881b6d7ade83a7834cbf540b7a123a524c8c5037924b139de2f967308384cb",
+    "artifacts/pool-local/wheels/elasticsearch-5.5.2-py2.py3-none-any.whl": "2e6dcdf9cb62377e0d6b82d2931ebc67b5a549081bbb531aa3be60ece33257b2",
+    "artifacts/pool-local/wheels/voluptuous-0.11.5-py2.py3-none-any.whl": "303542b3fc07fb52ec3d7a1c614b329cdbee13a9d681935353d8ea56a7bfa9f1",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 21408,
+    "sha256": "cbc7063d1b9996d8007c4b49e52e5b8fc05d35e8fe294b5a8158d3596083e0ad"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

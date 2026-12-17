@@ -1,0 +1,28 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "apispec==5.2.2",
+    "flask-cors==3.0.10",
+    "flask-httpauth==4.7.0",
+    "flask-marshmallow==0.14.0",
+    "flask==2.1.3",
+    "itsdangerous==2.1.2",
+    "marshmallow-oneofschema==3.0.1",
+    "marshmallow==3.19.0",
+    "webargs==8.2.0",
+    "werkzeug==2.2.3"
+  ],
+  "wheels": {
+    "apispec-5.2.2-py3-none-any.whl": "f5f0d6b452c3e4a0e0922dce8815fac89dc4dbc758acef21fb9e01584d6602a5",
+    "Flask_Cors-3.0.10-py2.py3-none-any.whl": "74efc975af1194fc7891ff5cd85b0f7478be4f7f59fe158102e91abb72bb4438",
+    "Flask_HTTPAuth-4.7.0-py3-none-any.whl": "a237e4c8ec1d339298a0eb88e5af2ca36117949b621631649462800e57e1ba37",
+    "flask_marshmallow-0.14.0-py2.py3-none-any.whl": "2adcd782b5a4a6c5ae3c96701f320d8ca6997995a52b2661093c56cc3ed24754",
+    "Flask-2.1.3-py3-none-any.whl": "9013281a7402ad527f8fd56375164f3aa021ecfaff89bfe3825346c24f87e04c",
+    "itsdangerous-2.1.2-py3-none-any.whl": "2c2349112351b88699d8d4b6b075022c0808887cb7ad10069318a8b0bc88db44",
+    "marshmallow_oneofschema-3.0.1-py2.py3-none-any.whl": "bd29410a9f2f7457a2b428286e2a80ef76b8ddc3701527dc1f935a88914b02f2",
+    "marshmallow-3.19.0-py3-none-any.whl": "93f0958568da045b0021ec6aeb7ac37c81bfcccbb9a0e7ed8559885070b3a19b",
+    "webargs-8.2.0-py3-none-any.whl": "6746327faf549533bf30be7333f99541b6c60a85f23acf1bb0bea68498e3bcd7",
+    "Werkzeug-2.2.3-py3-none-any.whl": "56433961bc1f12533306c624f3be5e744389ac61d722175d543e1751285da612"
+  }
+}

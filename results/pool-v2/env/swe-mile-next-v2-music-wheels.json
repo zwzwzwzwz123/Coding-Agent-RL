@@ -1,0 +1,16 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "chardet==5.2.0",
+    "jsonpickle==3.0.4",
+    "more-itertools==10.3.0",
+    "webcolors==1.13"
+  ],
+  "wheels": {
+    "chardet-5.2.0-py3-none-any.whl": "e1cf59446890a00105fe7b7912492ea04b6e6f06d4b742b2c788469e34c82970",
+    "jsonpickle-3.0.4-py3-none-any.whl": "04ae7567a14269579e3af66b76bda284587458d7e8a204951ca8f71a3309952e",
+    "more_itertools-10.3.0-py3-none-any.whl": "ea6a02e24a9161e51faad17a8782b92a0df82c12c1c8886fec7f0c3fa1a1b320",
+    "webcolors-1.13-py3-none-any.whl": "29bc7e8752c0a1bd4a1f03c14d6e6a72e93d82193738fa860cbff59d0fcc11bf"
+  }
+}

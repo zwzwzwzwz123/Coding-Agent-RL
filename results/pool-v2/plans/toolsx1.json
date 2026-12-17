@@ -1,0 +1,14 @@
+{
+  "label": "toolsx1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-other2",
+  "rows": [
+    {
+      "id": "joerick__cibuildwheel-295",
+      "repo": "joerick/cibuildwheel",
+      "base_commit": "eff997d12eb55b0123468a6c8adfd5bf40a13c42",
+      "cohort": "retained"
+    }
+  ]
+}

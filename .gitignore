@@ -23,3 +23,20 @@ __pycache__/
 *.pem
 *.key
 .env.*
+
+# Phase 1 originals and intermediate run copies remain in the local archive.
+/results/tmp/
+/results/next-pilot-a/task-features.csv
+/results/pretrain-audit/v1/issue-scope.json
+/results/pool-v2-1-verified-v1/evaluation-plan.json
+/results/pool-v2-1-verified-v1/evaluation-plan.json.prelaunch
+/results/pool-v2-1-verified-v1/evaluation-plan.launch.json
+/results/pool-v2-1-verified-v1/final-archive-manifest-*.json*
+/results/pool-v2-1-verified-v1/*resource-samples.jsonl
+/results/pool-v2-1-verified-v1/gpu-telemetry.*
+/results/pool-v2-1-verified-v1/signals-preliminary-*/
+/results/pool-v2-1-verified-v1/signals-final-full/
+/results/pool-v2-1-verified-v1/signals-final-paired-20261217T0927/
+/results/pool-v2-1-verified-v1/training-report-preserved-*/
+/results/pool-v2-1-verified-v1/training-report-snapshots/
+/results/next-pool/dependency-repair/*-lock.json

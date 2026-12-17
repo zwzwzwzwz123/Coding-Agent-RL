@@ -1,0 +1,38 @@
+{
+  "label": "boto3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-boto38",
+  "rows": [
+    {
+      "id": "boto__botocore-985",
+      "repo": "boto/botocore",
+      "base_commit": "5dbbc84e16f71d84b888f5d16531a00a360a2284",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "boto__botocore-830",
+      "repo": "boto/botocore",
+      "base_commit": "80cc4c39e6c4f24f85ef376569a59ca2e74fd9ea",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "boto__botocore-746",
+      "repo": "boto/botocore",
+      "base_commit": "80fda09e3ada943c3ffb05286d852f3b2684a88d",
+      "cohort": "retained"
+    },
+    {
+      "id": "boto__botocore-871",
+      "repo": "boto/botocore",
+      "base_commit": "957a83e63617cdc8d678c544c54e9338c4977dc5",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "boto__botocore-887",
+      "repo": "boto/botocore",
+      "base_commit": "cedb00b335cfbacfa370c6c907d12cc05da7ed39",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

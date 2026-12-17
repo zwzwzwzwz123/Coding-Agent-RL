@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-frames1",
+  "parent_sha256": "7d2938afb9e713313179df935db60abfa367e5485805f5cdc4358af5f364bdd3",
+  "pins": [
+    "requests-mock==1.11.0",
+    "tqdm==4.66.5"
+  ],
+  "wheels": {
+    "requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "tqdm-4.66.5-py3-none-any.whl": "90279a3770753eafc9194a0364852159802111925aa30eb3f9d85b0e805ac7cd"
+  }
+}

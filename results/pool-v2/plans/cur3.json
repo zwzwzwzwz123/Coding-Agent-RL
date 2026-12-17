@@ -1,0 +1,44 @@
+{
+  "label": "cur3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-cur3",
+  "rows": [
+    {
+      "id": "elastic__curator-1019",
+      "repo": "elastic/curator",
+      "base_commit": "cdd84b8534b0f0714445c69aa56e6bb30b52d4fa",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "elastic__curator-1081",
+      "repo": "elastic/curator",
+      "base_commit": "3d70de7abea43b337076a4272cfbb6c4878c786f",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "elastic__curator-1085",
+      "repo": "elastic/curator",
+      "base_commit": "571f91953d5d3d2ff50b59ccf0f5a4e7ae79f4fa",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "elastic__curator-1158",
+      "repo": "elastic/curator",
+      "base_commit": "7f069594807306044e611815aac7bb1d28a3f6cf",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "elastic__curator-1221",
+      "repo": "elastic/curator",
+      "base_commit": "2ea607eec60e707fc5a2451d7ede5672122e04a8",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "elastic__curator-913",
+      "repo": "elastic/curator",
+      "base_commit": "323970cac64acf87274ee7de6452509b676e4054",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

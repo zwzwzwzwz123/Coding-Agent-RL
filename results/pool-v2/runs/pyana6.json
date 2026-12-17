@@ -1,0 +1,9 @@
+{
+  "plan": "9ec220bdd9c5764cd1d58d5091ffdb6d538af59eb358f3e5bf180419c98a76f3",
+  "environment": "swe-mile-next-v2-pyana4",
+  "dependencies": "acf3051af11a1e0b03f7bbb3ab0f83d3e4ba1d36217d45036bc6108715e81d22",
+  "python": "3.10.12",
+  "sandbox": "bcb442abd48385438e04849af328200be2b3660c39ee54f30afda47017f0487d",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "tools": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c"
+}

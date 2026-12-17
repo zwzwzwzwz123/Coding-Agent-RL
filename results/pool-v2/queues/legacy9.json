@@ -1,0 +1,32 @@
+[
+  [
+    "sc38b",
+    "sc38",
+    [
+      "networkx__networkx-3072",
+      "networkx__networkx-3365",
+      "networkx__networkx-3366"
+    ],
+    2
+  ],
+  [
+    "other2",
+    "other2",
+    [
+      "pythainlp__pythainlp-399",
+      "qiime2__qiime2-484",
+      "relekang__python-semantic-release-502",
+      "tweag__fawltydeps-492",
+      "tweag__fawltydeps-495"
+    ],
+    2
+  ],
+  [
+    "aio4",
+    "aio4",
+    [
+      "aio-libs__aiohttp-10764"
+    ],
+    1
+  ]
+]

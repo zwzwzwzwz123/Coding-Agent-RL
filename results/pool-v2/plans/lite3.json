@@ -1,0 +1,50 @@
+{
+  "label": "lite3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-lite",
+  "rows": [
+    {
+      "id": "joerick__cibuildwheel-295",
+      "repo": "joerick/cibuildwheel",
+      "base_commit": "eff997d12eb55b0123468a6c8adfd5bf40a13c42",
+      "cohort": "retained"
+    },
+    {
+      "id": "marshmallow-code__apispec-904",
+      "repo": "marshmallow-code/apispec",
+      "base_commit": "171e2f6a5f834172e483722155666b614509fec2",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "mirumee__ariadne-19",
+      "repo": "mirumee/ariadne",
+      "base_commit": "c2a75c269549f4c2cd5ea3a9f481a4db22167e05",
+      "cohort": "retained"
+    },
+    {
+      "id": "mirumee__ariadne-24",
+      "repo": "mirumee/ariadne",
+      "base_commit": "4024bc25fd29df74dfc54a6049b89b9928bb597f",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "mirumee__ariadne-codegen-203",
+      "repo": "mirumee/ariadne-codegen",
+      "base_commit": "eefcc70e351e6b36ddd0c722a930b31a0377bb69",
+      "cohort": "retained"
+    },
+    {
+      "id": "mirumee__ariadne-codegen-223",
+      "repo": "mirumee/ariadne-codegen",
+      "base_commit": "5f6bc48079aff19139ac7f60ec63303d07921c76",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "omni-us__jsonargparse-530",
+      "repo": "omni-us/jsonargparse",
+      "base_commit": "89577a3649db9decf353d9dadd8d5a5a27f18b8f",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

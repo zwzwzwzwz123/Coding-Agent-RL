@@ -1,0 +1,7 @@
+{
+  "Package": "python3-regex",
+  "Version": "0.1.20190819-2build1",
+  "Depends": "python3 (<< 3.9), python3 (>= 3.8~), python3:any, libc6 (>= 2.14)",
+  "Filename": "pool/universe/p/python-regex/python3-regex_0.1.20190819-2build1_amd64.deb",
+  "SHA256": "99f9225a2a1ad8a047130b8f200deaf3b7bed2f9ec061037b26ad4393a4ade22"
+}

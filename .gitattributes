@@ -6,3 +6,14 @@
 *.csv text eol=crlf
 *.pdf binary
 *.safetensors binary
+
+# Frozen payload byte layout. These inputs were hashed with CRLF.
+/configs/candidates-scale-a.json -text !eol whitespace=cr-at-eol
+/configs/candidates-scale-b.json -text !eol whitespace=cr-at-eol
+/configs/candidates-scale-c.json -text !eol whitespace=cr-at-eol
+/configs/split-scale-dev.json -text !eol whitespace=cr-at-eol
+/configs/split-scale.json -text !eol whitespace=cr-at-eol
+/results/pool-v2-1-verified-v1/main/*.csv -text !eol whitespace=cr-at-eol
+/results/pool-v2-1-verified-v1/reserve/*.csv -text !eol whitespace=cr-at-eol
+/scripts/v2_sandbox/passwd text eol=lf
+/scripts/v2_sandbox/group text eol=lf

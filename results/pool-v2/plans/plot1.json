@@ -1,0 +1,62 @@
+{
+  "label": "plot1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-plot",
+  "rows": [
+    {
+      "id": "aeye-lab__pymovements-408",
+      "repo": "aeye-lab/pymovements",
+      "base_commit": "fd650c35b00e986ef52c3b2058fe7c3b7804d3d1",
+      "cohort": "retained"
+    },
+    {
+      "id": "aeye-lab__pymovements-486",
+      "repo": "aeye-lab/pymovements",
+      "base_commit": "eed48eb3cd914db91d15036f3932db454ae5e8cf",
+      "cohort": "retained"
+    },
+    {
+      "id": "aeye-lab__pymovements-614",
+      "repo": "aeye-lab/pymovements",
+      "base_commit": "c8d4f36a718b088115491a3972424d9ac48f2410",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "core-gatech-group__serpent-tools-154",
+      "repo": "CORE-GATECH-GROUP/serpent-tools",
+      "base_commit": "911894d67eb9677c4430a1aee91e9d1461ffc44b",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "core-gatech-group__serpent-tools-72",
+      "repo": "CORE-GATECH-GROUP/serpent-tools",
+      "base_commit": "efd13f38b728415f603bef6ab68ae3afd4694983",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "duartegroup__autode-213",
+      "repo": "duartegroup/autodE",
+      "base_commit": "e2b90c0750b2913f2a0df4d274ce58f232894bac",
+      "cohort": "retained"
+    },
+    {
+      "id": "iamconsortium__pyam-261",
+      "repo": "IAMconsortium/pyam",
+      "base_commit": "d5a3a9f46a087e92d28754ba91d9ae48c5db638a",
+      "cohort": "retained"
+    },
+    {
+      "id": "jnothman__upsetplot-55",
+      "repo": "jnothman/UpSetPlot",
+      "base_commit": "825c8fa74283b18af11eed70938459fbfb248fcc",
+      "cohort": "retained"
+    },
+    {
+      "id": "matchms__matchms-809",
+      "repo": "matchms/matchms",
+      "base_commit": "0b1707bd866f56404e4056df678af12a4bc20141",
+      "cohort": "prior-easy"
+    }
+  ]
+}

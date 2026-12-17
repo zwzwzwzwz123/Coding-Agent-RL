@@ -1,0 +1,38 @@
+{
+  "name": "swe-mile-next-v2-pyd5",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-pyd5.json": "06dc9a61950a68ccf57ebc2e31a67d5f2c673912723e0bd2d204bc646d450ae1",
+    "results/pool-v2/env/swe-mile-next-v2-pyd5-wheels.json": "cdb760603a619525e97d5ba0e2c9973af1b437ae0b62d41057cbcac88c3c1365",
+    "artifacts/pool-local/wheels/asgiref-3.7.2-py3-none-any.whl": "89b2ef2247e3b562a16eef663bc0e2e703ec6468e2fa8a5cd61cd449786d4f6e",
+    "artifacts/pool-local/wheels/Django-3.2.25-py3-none-any.whl": "a52ea7fcf280b16f7b739cec38fa6d3f8953a5456986944c3ca97e79882b4e38",
+    "artifacts/pool-local/wheels/inflection-0.5.1-py2.py3-none-any.whl": "f38b2b640938a4f35ade69ac3d053042959b62a0f1076a5bbaa1b9526605a8a2",
+    "artifacts/pool-local/wheels/lark-1.1.9-py3-none-any.whl": "a0dd3a87289f8ccbb325901e4222e723e7d745dbfc1803eaf5f3d2ace19cf2db",
+    "results/pool-v2/env/swe-mile-next-v2-pyd1.json": "5f8426c207bf36dbb9f785c05870feb1db1b159bd642f5059675838b77db314c",
+    "results/pool-v2/env/swe-mile-next-v2-pyd1-wheels.json": "09499a627c327cff1479219ae4cbe20b9ff7895aa3856bc6364c2a5adadf7281",
+    "artifacts/pool-local/wheels/anyio-3.7.1-py3-none-any.whl": "91dee416e570e92c64041bd18b900d1d6fa78dff7048769ce5ac5ddad004fbb5",
+    "artifacts/pool-local/wheels/fastapi-0.95.2-py3-none-any.whl": "d374dbc4ef2ad9b803899bd3360d34c534adc574546e25314ab72c0c4411749f",
+    "artifacts/pool-local/wheels/pydantic-1.10.13-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "1740068fd8e2ef6eb27a20e5651df000978edce6da6803c2bef0bc74540f9548",
+    "artifacts/pool-local/wheels/requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "artifacts/pool-local/wheels/starlette-0.27.0-py3-none-any.whl": "918416370e846586541235ccd38a474c08b80443ed31c578a418e2209b3eef91",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-v2/profiles/swe-mile-next-v2-pyd5.json": "13109718e28d8abe9d508d01bb21e062f438a81afa29b3a2f899d4a65ba50911"
+  },
+  "deps": {
+    "files": 25189,
+    "sha256": "268d9051a968f397217131ef92261e77f8ccc93213cbd58f96c1bd9ec09e28a4"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {
+    "pytest": [
+      "-p",
+      "requests_mock.contrib._pytest_plugin",
+      "-p",
+      "pytest_mock"
+    ]
+  }
+}

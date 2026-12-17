@@ -1,0 +1,9 @@
+{
+  "plan": "b1a0ab3d6c4f38e7727e516b31dcc936036dc96e4aa06bf8ca3e8860c6d37328",
+  "environment": "swe-mile-next-v2-music",
+  "dependencies": "646e34371cd8d8e6fc298327037c7b926fe4881464827e35cafa49183e8439b9",
+  "python": "3.10.12",
+  "sandbox": "bcb442abd48385438e04849af328200be2b3660c39ee54f30afda47017f0487d",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "tools": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c"
+}

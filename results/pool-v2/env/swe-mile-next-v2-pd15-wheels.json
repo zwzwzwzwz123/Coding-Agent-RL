@@ -1,0 +1,17 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "pandas==1.5.3"
+  ],
+  "wheels": {
+    "pandas-1.5.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "7a0a56cef15fd1586726dace5616db75ebcfec9179a3a55e78f72c5639fa2a23"
+  },
+  "remove": [
+    "pandas"
+  ],
+  "omitted": [
+    "pandas",
+    "pandas-2.1.4.dist-info"
+  ]
+}

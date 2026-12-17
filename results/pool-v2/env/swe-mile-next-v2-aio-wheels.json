@@ -1,0 +1,22 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "aiosignal==1.3.1",
+    "async-timeout==4.0.3",
+    "frozenlist==1.4.0",
+    "gunicorn==21.2.0",
+    "multidict==6.0.4",
+    "pytest-asyncio==0.21.1",
+    "yarl==1.9.3"
+  ],
+  "wheels": {
+    "aiosignal-1.3.1-py3-none-any.whl": "f8376fb07dd1e86a584e4fcdec80b36b7f81aac666ebc724e2c090300dd83b17",
+    "async_timeout-4.0.3-py3-none-any.whl": "7405140ff1230c310e51dc27b3145b9092d659ce68ff733fb0cefe3ee42be028",
+    "frozenlist-1.4.0-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "6918d49b1f90821e93069682c06ffde41829c346c66b721e65a5c62b4bab0300",
+    "gunicorn-21.2.0-py3-none-any.whl": "3213aa5e8c24949e792bcacfc176fef362e7aac80b76c56f6b5122bf350722f0",
+    "multidict-6.0.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "36c63aaa167f6c6b04ef2c85704e93af16c11d20de1d133e39de6a0e84582a93",
+    "pytest_asyncio-0.21.1-py3-none-any.whl": "8666c1c8ac02631d7c51ba282e0c69a8a452b211ffedf2599099845da5c5c37b",
+    "yarl-1.9.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "c5f3faeb8100a43adf3e7925d556801d14b5816a0ac9e75e22948e787feec642"
+  }
+}

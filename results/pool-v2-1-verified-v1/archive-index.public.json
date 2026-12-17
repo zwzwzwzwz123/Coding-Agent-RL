@@ -1,0 +1,268 @@
+{
+  "version": "pool-v2-1-verified-v1",
+  "scope": "Portable index of the completed run. The full local manifest predates the closeout edits.",
+  "archive": {
+    "path": "results/pool-v2-1-verified-v1/final-archive-manifest-20261217-v2.json",
+    "sha256": "b836aacc6baaca6f8741e750208d062cf864f1fb2e1f2153f280dae004e3153f",
+    "bytes": 3578603,
+    "created_at": "2026-12-17T12:33:02+08:00",
+    "file_count": 14325,
+    "total_file_bytes": 14649443300,
+    "problem_file_count": 0,
+    "verification_status_counts": {
+      "local_sha256_recorded": 14325
+    }
+  },
+  "frozen_anchors": [
+    {
+      "path": "results/pool-v2/v2.1/lock.json",
+      "kind": "file",
+      "bytes": 2361,
+      "sha256": "202a988f26f02bf9ec1572480d10497f46816fe3306e16b3b052174539340a1c",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2/v2.1/manifest.json",
+      "kind": "file",
+      "bytes": 782291,
+      "sha256": "ddd0029a3b98d5b253527839a8d8d33d0cd2996e40e63ac84cb170dc6a14a9a1",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2/v2.1/candidates.json",
+      "kind": "file",
+      "bytes": 16609,
+      "sha256": "261cbfb399b6454837becbb5881ee1cb6f03ee1cfa686579c964f2955cd27bca",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pretrain-audit/v1/protocol.json",
+      "kind": "file",
+      "bytes": 1731,
+      "sha256": "b2ee788bfb968392219367c4cf160a7b1baf56644113902b2a30f6507d5977b2",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2-1-verified-v1/evaluation-plan.json",
+      "kind": "file",
+      "bytes": 3186,
+      "sha256": "9f91a4eaa4a47ed9d2fc65ca7e6961c55c1608a77d96823e2f7a643d6f205147",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "configs/split-pool-v2-1.json",
+      "kind": "file",
+      "bytes": 6454,
+      "sha256": "994474e9825c22e098604803a3650f69d12fd1c7c2b72e23725eda72f975756a",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "configs/pool-v2-1-full.json",
+      "kind": "file",
+      "bytes": 430,
+      "sha256": "2ebe919e1e8a54a6de2b2167d120549b36b7f89f60d4f5c9942dd9cbf188f2de",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "configs/pool-v2-1-zero.json",
+      "kind": "file",
+      "bytes": 428,
+      "sha256": "ed80ad3d0b933dc29cc38468c1ba19d6a6874e0634bc5c5f47c71260103090b4",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2-1-verified-v1/main/summary.json",
+      "kind": "file",
+      "bytes": 3128,
+      "sha256": "0cf8aeb0bbc5aa42126ce8f0094ec646ef5cab78b023dcb2fd03602a703c866f",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2-1-verified-v1/reserve/summary.json",
+      "kind": "file",
+      "bytes": 2922,
+      "sha256": "4a7ef9954501603b5ffbeeb8f3005aa65cc0d5b2154d7b54c8a54cb7c550d1b9",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2-1-verified-v1/training-report-final-20261217t1125/summary.json",
+      "kind": "file",
+      "bytes": 10823,
+      "sha256": "43d94064f1334db95e4c191014ed39443d313a4e281f1d809b418949b460be48",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2-1-verified-v1/signals-final-paired-20261217T1157/summary.json",
+      "kind": "file",
+      "bytes": 9356,
+      "sha256": "14b0167885f91174191489cc8ade9c45546af39fe7197d254555a68b0777ac24",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2-1-verified-v1-full/optimization.json",
+      "kind": "file",
+      "bytes": 1939,
+      "sha256": "688383d460ef647fe3f594853fddb435459e1d261f8a4f7fa193748b6db846c1",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pool-v2-1-verified-v1-zero/optimization.json",
+      "kind": "file",
+      "bytes": 1901,
+      "sha256": "f5721595c42a354804df557903e5aac13d9d1c866ba316490e487a43dc17249f",
+      "status": "local_sha256_recorded"
+    },
+    {
+      "path": "results/pretrain-audit/v1/issue-scope.json",
+      "kind": "file",
+      "bytes": 47618,
+      "sha256": "b90c526e09550578568691af734de7c9c7899f4dc4f79dc7abc9048ff5d8b7f1",
+      "status": "local_sha256_recorded"
+    }
+  ],
+  "original_handoff": {
+    "path": "artifacts/phase1-closeout/HANDOFF.pre-release.md",
+    "sha256": "9618b4c4390ecabdcbe159b5cdb16ce6d93054d7940af315aa442d14c566cd87",
+    "bytes": 139291
+  },
+  "local_required_materials": {
+    "data": "data/ (metadata, archives, independent qualification, and replay evidence)",
+    "dependencies": "MILE_CACHE and pinned task environments referenced by the manifest",
+    "private_locked_files": [
+      "results/pretrain-audit/v1/issue-scope.json",
+      "results/pool-v2-1-verified-v1/evaluation-plan.json",
+      "results/next-pilot-a/task-features.csv"
+    ],
+    "raw_run_patterns": [
+      "runs/pool-v2-1-verified-v1-*",
+      "runs/scale-full/",
+      "runs/scale-reserve/"
+    ],
+    "raw_logs": "logs/",
+    "checkpoints": {
+      "full": {
+        "directory": "artifacts/pool-v2-1-verified-v1-full/",
+        "first_step": "step-001",
+        "last_step": "step-039",
+        "files": 156,
+        "per_file_checksum_list": "results/pool-v2-1-verified-v1-full/checksums.json",
+        "names": [
+          "adapter_config.json",
+          "adapter_model.safetensors",
+          "audit.json",
+          "optim.pt"
+        ]
+      },
+      "zero": {
+        "directory": "artifacts/pool-v2-1-verified-v1-zero/",
+        "first_step": "step-001",
+        "last_step": "step-039",
+        "files": 156,
+        "per_file_checksum_list": "results/pool-v2-1-verified-v1-zero/checksums.json",
+        "names": [
+          "adapter_config.json",
+          "adapter_model.safetensors",
+          "audit.json",
+          "optim.pt"
+        ]
+      }
+    }
+  },
+  "model": {
+    "id": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "local_verified_metadata": [
+      {
+        "path": "models/Qwen3.5-4B/chat_template.jinja",
+        "kind": "file",
+        "bytes": 7756,
+        "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+        "status": "local_sha256_recorded"
+      },
+      {
+        "path": "models/Qwen3.5-4B/config.json",
+        "kind": "file",
+        "bytes": 3161,
+        "sha256": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+        "status": "local_sha256_recorded"
+      },
+      {
+        "path": "models/Qwen3.5-4B/model.safetensors.index.json",
+        "kind": "file",
+        "bytes": 76196,
+        "sha256": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+        "status": "local_sha256_recorded"
+      },
+      {
+        "path": "models/Qwen3.5-4B/tokenizer.json",
+        "kind": "file",
+        "bytes": 12807982,
+        "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "status": "local_sha256_recorded"
+      },
+      {
+        "path": "models/Qwen3.5-4B/tokenizer_config.json",
+        "kind": "file",
+        "bytes": 16710,
+        "sha256": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+        "status": "local_sha256_recorded"
+      }
+    ],
+    "base_weights": {
+      "local_status": "complete shards not retained by decision",
+      "expected_shards": {
+        "model.safetensors-00001-of-00002.safetensors": {
+          "sha256": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+          "bytes": 5329398688
+        },
+        "model.safetensors-00002-of-00002.safetensors": {
+          "sha256": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+          "bytes": 3990429408
+        }
+      },
+      "restore_and_verify_entry": "scripts/model.py"
+    }
+  },
+  "historical_pilot": {
+    "original_path": "results/next-pilot-a/task-features.csv",
+    "original_sha256": "29ae7d7b28c2d5a8019798858ccbe66fa340c67f3f6096b91ccaedaba95e95e8",
+    "original_bytes": 1997,
+    "public_csv": "results/next-pilot-a/task-features.public.csv",
+    "publication_note": "An absolute machine path in one environment error was redacted. Exact replay uses the archived original."
+  },
+  "historical_dependency_locks": {
+    "publication_note": "Local account paths were redacted.",
+    "files": [
+      {
+        "original_path": "results/next-pool/dependency-repair/bedevere-lock.json",
+        "sha256": "b4930354908f880402001f3dec77e28feb078554bf6eeeb9a61cb1ca8f8cfda5",
+        "bytes": 7605,
+        "public_copy": "results/next-pool/dependency-repair/bedevere-lock.public.json"
+      },
+      {
+        "original_path": "results/next-pool/dependency-repair/cogent-lock.json",
+        "sha256": "acf9f07dcccbffc9030842d5c060d03a310584dbc9ed17e20bbf7ced3d2b33d2",
+        "bytes": 1105,
+        "public_copy": "results/next-pool/dependency-repair/cogent-lock.public.json"
+      },
+      {
+        "original_path": "results/next-pool/dependency-repair/compat-lock.json",
+        "sha256": "96c5e16278c902735b6c07a4e018b3c78b81497abcc0fa2d208061081df63de7",
+        "bytes": 2414,
+        "public_copy": "results/next-pool/dependency-repair/compat-lock.public.json"
+      },
+      {
+        "original_path": "results/next-pool/dependency-repair/qiskit-coloredlogs-lock.json",
+        "sha256": "4a04304a2f34c163d1b5d8ad0986199856060902e968604679b08e4b50b23544",
+        "bytes": 1837,
+        "public_copy": "results/next-pool/dependency-repair/qiskit-coloredlogs-lock.public.json"
+      },
+      {
+        "original_path": "results/next-pool/dependency-repair/qiskit-complete-lock.json",
+        "sha256": "347c041b8fff8009b1fea60474aac7e86829b6f4bc225f7a23c0fefe88442864",
+        "bytes": 4878,
+        "public_copy": "results/next-pool/dependency-repair/qiskit-complete-lock.public.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "label": "aws3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-aws2",
+  "rows": [
+    {
+      "id": "getmoto__moto-6557",
+      "repo": "getmoto/moto",
+      "base_commit": "f703decd42a39c891cc00c12040ff7fb480d894a",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "getmoto__moto-6641",
+      "repo": "getmoto/moto",
+      "base_commit": "c8b5470e25012477f817a619e88f9ad1bea08bbe",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "getmoto__moto-6701",
+      "repo": "getmoto/moto",
+      "base_commit": "5e1b166f2521eacd737f2ccb241fbc0b2e8bb931",
+      "cohort": "retained"
+    },
+    {
+      "id": "getmoto__moto-6785",
+      "repo": "getmoto/moto",
+      "base_commit": "3545d38595e91a94a38d88661cd314172cb48bef",
+      "cohort": "retained"
+    },
+    {
+      "id": "getmoto__moto-7105",
+      "repo": "getmoto/moto",
+      "base_commit": "85156f59396a85e83e83200c9df41b66d6f82b68",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "getmoto__moto-7119",
+      "repo": "getmoto/moto",
+      "base_commit": "2522bc495d71603fb6d38c41a34e6e9b122f27a1",
+      "cohort": "retained"
+    },
+    {
+      "id": "getmoto__moto-7348",
+      "repo": "getmoto/moto",
+      "base_commit": "e6818c3f1d3e8f552e5de736f68029b4efd1994f",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "getmoto__moto-7371",
+      "repo": "getmoto/moto",
+      "base_commit": "ce074824a45bd36780b0061b896b9b1117478b14",
+      "cohort": "retained"
+    },
+    {
+      "id": "getmoto__moto-7607",
+      "repo": "getmoto/moto",
+      "base_commit": "ca24f65f2ff415a7eb7eddcea3bd8173e5d5f920",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "getmoto__moto-7828",
+      "repo": "getmoto/moto",
+      "base_commit": "db28e389f8285f1d9b08d0b0313ac73ba448c4c3",
+      "cohort": "retained"
+    },
+    {
+      "id": "getmoto__moto-8014",
+      "repo": "getmoto/moto",
+      "base_commit": "bdeb44bcf68e2ea38fc67426b0a9bedd0b30ab69",
+      "cohort": "retained"
+    },
+    {
+      "id": "getmoto__moto-8129",
+      "repo": "getmoto/moto",
+      "base_commit": "b7d10f5bee06f95fc075256502851204f0f8b367",
+      "cohort": "prior-easy"
+    }
+  ]
+}

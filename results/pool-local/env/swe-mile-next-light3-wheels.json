@@ -1,0 +1,14 @@
+{
+  "parent": "swe-mile-next-light2",
+  "parent_sha256": "396a18dcbb918a6b3b37fc7d8fab3b9e37d9077f4d9d5370e5af923434f726a6",
+  "pins": [
+    "requests-download==0.1.2",
+    "responses==0.25.0",
+    "warcio==1.7.4"
+  ],
+  "wheels": {
+    "requests_download-0.1.2-py2.py3-none-any.whl": "994d9d332befae6616f562769bab163f08d6404dc7e28fb7bfed4a0a43a754ad",
+    "responses-0.25.0-py3-none-any.whl": "2f0b9c2b6437db4b528619a77e5d565e4ec2a9532162ac1a131a83529db7be1a",
+    "warcio-1.7.4-py2.py3-none-any.whl": "ced1a162d76434d56abd81b37ac152821d1a11e1db835ead5d649f58068c2203"
+  }
+}

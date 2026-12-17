@@ -1,0 +1,16 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "coverage==7.3.2",
+    "execnet==2.0.2",
+    "lark==1.1.9",
+    "pytest-xdist==3.5.0"
+  ],
+  "wheels": {
+    "coverage-7.3.2-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "beaa5c1b4777f03fc63dfd2a6bd820f73f036bfb10e925fce067b00a340d0f3f",
+    "execnet-2.0.2-py3-none-any.whl": "88256416ae766bc9e8895c76a87928c0012183da3cc4fc18016e6f050e025f41",
+    "lark-1.1.9-py3-none-any.whl": "a0dd3a87289f8ccbb325901e4222e723e7d745dbfc1803eaf5f3d2ace19cf2db",
+    "pytest_xdist-3.5.0-py3-none-any.whl": "d075629c7e00b611df89f490a5063944bee7a4362a5ff11c7cc7824a03dfce24"
+  }
+}

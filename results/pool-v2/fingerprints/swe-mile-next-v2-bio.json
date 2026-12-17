@@ -1,0 +1,24 @@
+{
+  "name": "swe-mile-next-v2-bio",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-bio.json": "69efa0496574d3c0f49f7a8c6d8f47e6284569f836135b4ace7b1b687c0da8f8",
+    "results/pool-v2/env/swe-mile-next-v2-bio-wheels.json": "b96b1cbe9047bc26c1733cbd9b01f9e6527692ca9798babe371110fda87c705b",
+    "artifacts/pool-local/wheels/h5py-3.10.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "f42e6c30698b520f0295d70157c4e202a9e402406f50dc08f5a7bc416b24e52d",
+    "artifacts/pool-local/wheels/hdmf-3.12.2-py3-none-any.whl": "c98fffa7ad37e22c920c4c6ea99b754c13279418eeda9f0914ff15c6b73a3ec8",
+    "artifacts/pool-local/wheels/ruamel.yaml.clib-0.2.8-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_24_x86_64.whl": "fff3573c2db359f091e1589c3d7c5fc2f86f5bdb6f24252c2d8e539d4e45f412",
+    "artifacts/pool-local/wheels/ruamel.yaml-0.17.40-py3-none-any.whl": "b16b6c3816dff0a93dca12acf5e70afd089fa5acb80604afd1ffa8b465b7722c",
+    "artifacts/pool-local/wheels/tqdm-4.66.5-py3-none-any.whl": "90279a3770753eafc9194a0364852159802111925aa30eb3f9d85b0e805ac7cd",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 21647,
+    "sha256": "122caded79a6db5f6ad0232f64510ac9fa607586d157195fe3c0e331f74109c8"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

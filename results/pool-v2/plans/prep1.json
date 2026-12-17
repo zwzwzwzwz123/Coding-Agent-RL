@@ -1,0 +1,176 @@
+{
+  "label": "prep1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next",
+  "rows": [
+    {
+      "id": "pennylaneai__pennylane-6939",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "e0b21748136c69e924be7d776c2588f47508f0b1",
+      "cohort": "retained"
+    },
+    {
+      "id": "pennylaneai__pennylane-5716",
+      "repo": "PennyLaneAI/pennylane",
+      "base_commit": "85ff62b9c9218f523ef7ff0535cde7cbf55ebb7b",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-2548",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "1380fa27e35c50c6dbdfd7884ed22e46563c370c",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3224",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "10b6a8b517c0e90ed825fc207982c67506fe8bf6",
+      "cohort": "retained"
+    },
+    {
+      "id": "openmdao__openmdao-2771",
+      "repo": "OpenMDAO/OpenMDAO",
+      "base_commit": "88a84d12df5ab83e0a9cecf54c80a53ad6e4503a",
+      "cohort": "retained"
+    },
+    {
+      "id": "openmdao__openmdao-3514",
+      "repo": "OpenMDAO/OpenMDAO",
+      "base_commit": "b7eed859f9ab37395b10601e5806a57a588ed439",
+      "cohort": "retained"
+    },
+    {
+      "id": "pybamm-team__pybamm-1025",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "1007c87379a6364384d30db315d4a99bc30a7173",
+      "cohort": "retained"
+    },
+    {
+      "id": "pybamm-team__pybamm-602",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "114566780e53e742e2501d584a71fbf0cfc9b86a",
+      "cohort": "retained"
+    },
+    {
+      "id": "qiskit__qiskit-terra-8977",
+      "repo": "Qiskit/qiskit-terra",
+      "base_commit": "77588ff3d30ddc65dd8d828ff5acaa194ed6d7b7",
+      "cohort": "retained"
+    },
+    {
+      "id": "qiskit__qiskit-terra-8799",
+      "repo": "Qiskit/qiskit-terra",
+      "base_commit": "35c4b00c7e9bc142137ee8671be945b910198f96",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "aio-libs__aiohttp-7703",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "6791b9eb9bf068c6140d050de695e1d2e6fef822",
+      "cohort": "retained"
+    },
+    {
+      "id": "aio-libs__aiohttp-10764",
+      "repo": "aio-libs/aiohttp",
+      "base_commit": "d8847995b517af8a1b52d2dd6c2e1eec77f17ba9",
+      "cohort": "retained"
+    },
+    {
+      "id": "quora__pyanalyze-738",
+      "repo": "quora/pyanalyze",
+      "base_commit": "988feac8e52b196b9c7d7c7a1067589114c6fe83",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "quora__pyanalyze-658",
+      "repo": "quora/pyanalyze",
+      "base_commit": "7f8b07a3e902a96706a0829e7fba119206136fb8",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "researchobject__ro-crate-py-95",
+      "repo": "ResearchObject/ro-crate-py",
+      "base_commit": "7a5d25f3f4f8f4ca68f42cc582cf61378589bbe2",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "researchobject__ro-crate-py-162",
+      "repo": "ResearchObject/ro-crate-py",
+      "base_commit": "1e75c3fe87b084f2f91231b775c601cb81e0246e",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-2660",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "eedc599cd38ccc79b3f4633ee52c8fd805e076ff",
+      "cohort": "retained"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-3521",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "808c61b55f401d967b2de27db037a9a753776008",
+      "cohort": "retained"
+    },
+    {
+      "id": "pyccel__pyccel-1724",
+      "repo": "pyccel/pyccel",
+      "base_commit": "8225da5c15aa57799b1639647b9f51f79ae18923",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "pyccel__pyccel-2275",
+      "repo": "pyccel/pyccel",
+      "base_commit": "61bc8f4ed31a4cc6c4c9a68404fa3669cfe80926",
+      "cohort": "retained"
+    },
+    {
+      "id": "neurodatawithoutborders__pynwb-545",
+      "repo": "NeurodataWithoutBorders/pynwb",
+      "base_commit": "3088d59352f10b14acacc7ccc68a579ef230e3b1",
+      "cohort": "retained"
+    },
+    {
+      "id": "neurodatawithoutborders__pynwb-501",
+      "repo": "NeurodataWithoutBorders/pynwb",
+      "base_commit": "6f1c065fc321b8b9669935f0465b6a6ff24c087e",
+      "cohort": "retained"
+    },
+    {
+      "id": "xknx__xknx-1663",
+      "repo": "XKNX/xknx",
+      "base_commit": "12ad7c9c7e081d68a91005c8ea2e7f5aac6a7bde",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "xknx__xknx-454",
+      "repo": "XKNX/xknx",
+      "base_commit": "5b6766ed6f83b863e53b6b6b7d608930ea80718f",
+      "cohort": "retained"
+    },
+    {
+      "id": "elastic__curator-469",
+      "repo": "elastic/curator",
+      "base_commit": "2b88f144c99221eed394dd27c67810a679d0383e",
+      "cohort": "retained"
+    },
+    {
+      "id": "elastic__curator-603",
+      "repo": "elastic/curator",
+      "base_commit": "006249f50b55d090f15c44542b4addfd458dd7a0",
+      "cohort": "retained"
+    },
+    {
+      "id": "ecmwf__earthkit-data-272",
+      "repo": "ecmwf/earthkit-data",
+      "base_commit": "0eb6653595cf7ce762070b99e2788482d9386c27",
+      "cohort": "retained"
+    },
+    {
+      "id": "ecmwf__earthkit-data-249",
+      "repo": "ecmwf/earthkit-data",
+      "base_commit": "25778eefe8f824a23c4d4de92809f18899a61d47",
+      "cohort": "retained"
+    }
+  ]
+}

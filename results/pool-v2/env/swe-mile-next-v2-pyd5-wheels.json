@@ -1,0 +1,16 @@
+{
+  "parent": "swe-mile-next-v2-pyd1",
+  "parent_sha256": "5f8426c207bf36dbb9f785c05870feb1db1b159bd642f5059675838b77db314c",
+  "pins": [
+    "asgiref==3.7.2",
+    "django==3.2.25",
+    "inflection==0.5.1",
+    "lark==1.1.9"
+  ],
+  "wheels": {
+    "asgiref-3.7.2-py3-none-any.whl": "89b2ef2247e3b562a16eef663bc0e2e703ec6468e2fa8a5cd61cd449786d4f6e",
+    "Django-3.2.25-py3-none-any.whl": "a52ea7fcf280b16f7b739cec38fa6d3f8953a5456986944c3ca97e79882b4e38",
+    "inflection-0.5.1-py2.py3-none-any.whl": "f38b2b640938a4f35ade69ac3d053042959b62a0f1076a5bbaa1b9526605a8a2",
+    "lark-1.1.9-py3-none-any.whl": "a0dd3a87289f8ccbb325901e4222e723e7d745dbfc1803eaf5f3d2ace19cf2db"
+  }
+}

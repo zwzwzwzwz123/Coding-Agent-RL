@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-aio2",
+  "parent_sha256": "e032cd7eaade3738e81910bf77c7beadf6171c5f8108abde055b2e127b19c501",
+  "pins": [
+    "aiohappyeyeballs==2.4.3",
+    "isal==1.7.1"
+  ],
+  "wheels": {
+    "aiohappyeyeballs-2.4.3-py3-none-any.whl": "8a7a83727b2756f394ab2895ea0765a0a8c475e3c71e98d43d76f22b4b435572",
+    "isal-1.7.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "4ddc41abc2404acee846d5c18639824b93ec540b7d4a94ff67275da578c53075"
+  }
+}

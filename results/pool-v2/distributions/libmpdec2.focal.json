@@ -1,0 +1,7 @@
+{
+  "Package": "libmpdec2",
+  "Version": "2.4.2-3",
+  "Depends": "libc6 (>= 2.14)",
+  "Filename": "pool/main/m/mpdecimal/libmpdec2_2.4.2-3_amd64.deb",
+  "SHA256": "4e624c616de0fa1dea3571291b05b3d6fe5f75d8667b278f9503b1eca36ffbcf"
+}

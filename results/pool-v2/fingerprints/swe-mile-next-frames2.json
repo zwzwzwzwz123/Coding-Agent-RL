@@ -1,0 +1,25 @@
+{
+  "name": "swe-mile-next-frames2",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-local/env/swe-mile-next-frames2.json": "9fb4c1d782d27f3374d73facbd8e939e7ca06a9d8f3e2a7f86de7ac2321ca9ec",
+    "results/pool-local/env/swe-mile-next-frames2-wheels.json": "51336087f6c39089e9d70d01ef824e637b4e5a5ad84ed180341d60914e658071",
+    "artifacts/pool-local/wheels/pytest_env-1.1.3-py3-none-any.whl": "aada77e6d09fcfb04540a6e462c58533c37df35fa853da78707b17ec04d17dfc",
+    "results/pool-local/env/swe-mile-next-frames1.json": "7d2938afb9e713313179df935db60abfa367e5485805f5cdc4358af5f364bdd3",
+    "results/pool-local/env/swe-mile-next-frames1-wheels.json": "8795798fa80a03c38bd06db78a3e967c273b6f13053f472a02a6cbb266949b05",
+    "artifacts/pool-local/wheels/polars-1.21.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "bbecddca35c57efde99070517db5d2c63d4c6d0e3c992123ba3be93e86e7bfac",
+    "artifacts/pool-local/wheels/pyarrow-18.1.0-cp310-cp310-manylinux_2_28_x86_64.whl": "3c35813c11a059056a22a3bef520461310f2f7eea5c8a11ef9de7062a23f8d56",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-local/fingerprints/swe-mile-next-frames2.json": "428866c95a4a0adfe1c4d1d6f7581fbb4e9b6d1b91c0871f3db942de4d1c2993"
+  },
+  "deps": {
+    "files": 22317,
+    "sha256": "72d87e32f4630ecbf678f40a03dd6ee16ce842f41792959922834d55ec44329e"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

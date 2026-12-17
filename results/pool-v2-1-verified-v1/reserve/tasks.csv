@@ -1,0 +1,10 @@
+task,base,base_attempts,full,full_attempts,zero,zero_attempts
+brazilian-utils__brutils-python-89,1,0 0 1 0,1,0 0 0 1,4,1 1 1 1
+crossgl__crosstl-95,0,0 0 0 0,1,1 0 0 0,0,0 0 0 0
+digitalocean__pynetbox-138,0,0 0 0 0,0,0 0 0 0,1,1 0 0 0
+glotzerlab__signac-185,0,0 0 0 0,1,0 0 1 0,0,0 0 0 0
+pymodbus-dev__pymodbus-1533,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+pymodbus-dev__pymodbus-1547,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+python-semver__python-semver-261,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+tornadoweb__tornado-3489,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0
+tornadoweb__tornado-3521,0,0 0 0 0,0,0 0 0 0,0,0 0 0 0

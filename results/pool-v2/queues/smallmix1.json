@@ -1,0 +1,22 @@
+[
+  [
+    "webextra1",
+    "django",
+    [
+      "jazzband__django-axes-911"
+    ],
+    2,
+    55,
+    2
+  ],
+  [
+    "toolsx1",
+    "other2",
+    [
+      "joerick__cibuildwheel-295"
+    ],
+    1,
+    55,
+    1
+  ]
+]

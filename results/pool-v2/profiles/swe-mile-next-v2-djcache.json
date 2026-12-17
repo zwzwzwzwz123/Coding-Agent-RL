@@ -1,0 +1,6 @@
+{
+  "pytest": [
+    "-p",
+    "pytest_django.plugin"
+  ]
+}

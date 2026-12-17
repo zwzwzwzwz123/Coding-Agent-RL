@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next-v2-sci38",
+  "parent_sha256": "76fdb8cd793caa39c66c19607f4ed31151a2274ac5bce46ed2bdd88de18c2e4c",
+  "pins": [
+    "setuptools==68.2.2"
+  ],
+  "wheels": {
+    "setuptools-68.2.2-py3-none-any.whl": "b454a35605876da60632df1a60f736524eb73cc47bbc9f3f1ef1b644de74fd2a"
+  },
+  "remove": [
+    "setuptools"
+  ],
+  "omitted": [
+    "_distutils_hack",
+    "distutils-precedence.pth",
+    "pkg_resources",
+    "setuptools",
+    "setuptools-75.8.0.dist-info"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-xknx",
+  "parent_sha256": "92be17d25044c4c7015ee2df33956d4f425cb66b6ef8daa1cf19445f3aebfc06",
+  "pins": [
+    "async-timeout==4.0.3"
+  ],
+  "wheels": {
+    "async_timeout-4.0.3-py3-none-any.whl": "7405140ff1230c310e51dc27b3145b9092d659ce68ff733fb0cefe3ee42be028"
+  }
+}

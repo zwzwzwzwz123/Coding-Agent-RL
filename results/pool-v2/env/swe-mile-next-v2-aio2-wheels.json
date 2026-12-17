@@ -1,0 +1,18 @@
+{
+  "parent": "swe-mile-next-v2-aio",
+  "parent_sha256": "9726f89d31b7ca7c87fdd512ead34b40cd620afbda92de3d48e7ca98cd189c5b",
+  "pins": [
+    "brotli==1.1.0",
+    "cffi==1.16.0",
+    "cryptography==42.0.8",
+    "pycparser==2.22",
+    "trustme==1.1.0"
+  ],
+  "wheels": {
+    "Brotli-1.1.0-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_12_x86_64.manylinux2010_x86_64.whl": "38025d9f30cf4634f8309c6874ef871b841eb3c347e90b0851f63d1ded5212da",
+    "cffi-1.16.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "e4108df7fe9b707191e55f33efbcb2d81928e10cea45527879a4749cbe472614",
+    "cryptography-42.0.8-cp39-abi3-manylinux_2_28_x86_64.whl": "9c0c1716c8447ee7dbf08d6db2e5c41c688544c61074b54fc4564196f55c25a7",
+    "pycparser-2.22-py3-none-any.whl": "c3702b6d3dd8c7abc1afa565d7e63d53a1d0bd86cdc24edd75470f4de499cfcc",
+    "trustme-1.1.0-py3-none-any.whl": "ce105b68fb9f6d7ac7a9ee6e95bb2347a22ce4d3be78ef9a6494d5ef890e1e16"
+  }
+}

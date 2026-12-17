@@ -1,0 +1,16 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "configparser==5.3.0",
+    "fparser==0.0.16",
+    "graphviz==0.20.1",
+    "termcolor==2.1.0"
+  ],
+  "wheels": {
+    "configparser-5.3.0-py3-none-any.whl": "b065779fd93c6bf4cee42202fa4351b4bb842e96a3fb469440e484517a49b9fa",
+    "fparser-0.0.16-py3-none-any.whl": "166c234b199e2936dcb5c71880b7f561f004e4356c017d5401c38b193f3f3161",
+    "graphviz-0.20.1-py3-none-any.whl": "587c58a223b51611c0cf461132da386edd896a029524ca61a1462b880bf97977",
+    "termcolor-2.1.0-py3-none-any.whl": "91dd04fdf661b89d7169cefd35f609b19ca931eb033687eaa647cef1ff177c49"
+  }
+}

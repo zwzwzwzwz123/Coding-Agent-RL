@@ -1,0 +1,21 @@
+{
+  "name": "swe-mile-next-async1",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-local/env/swe-mile-next-async1.json": "8ab0a8ce75ba2258a7743e11d9d0d273321c69f322a294863106502a10feda21",
+    "results/pool-local/env/swe-mile-next-async1-wheels.json": "eb3ade4ccfad3ad8d0283b68553e5cea134329941957fa2a49a3d7361e936846",
+    "artifacts/pool-local/wheels/pytest_asyncio-0.23.8-py3-none-any.whl": "50265d892689a5faefb84df80819d1ecef566eb3549cf915dfb33569359d1ce2",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-local/fingerprints/swe-mile-next-async1.json": "16a37d3603ce369900b0deab5ba26d1201a3cf3e648cb28ecc44e654d48a0fad"
+  },
+  "deps": {
+    "files": 21376,
+    "sha256": "83816e4c4f759c9361af378f137cff9b26c88e816b00c6d15d3ff307ecd71ffc"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

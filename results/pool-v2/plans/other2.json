@@ -1,0 +1,38 @@
+{
+  "label": "other2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-other2",
+  "rows": [
+    {
+      "id": "pythainlp__pythainlp-399",
+      "repo": "PyThaiNLP/pythainlp",
+      "base_commit": "b50968d9f3100ba701648f15b6a94a80783c75a3",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "qiime2__qiime2-484",
+      "repo": "qiime2/qiime2",
+      "base_commit": "8e12ba718411dd1816516079c9b8133035e788be",
+      "cohort": "retained"
+    },
+    {
+      "id": "relekang__python-semantic-release-502",
+      "repo": "relekang/python-semantic-release",
+      "base_commit": "ffae2dc68f7f4bc13c5fd015acd43b457e568ada",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "tweag__fawltydeps-492",
+      "repo": "tweag/FawltyDeps",
+      "base_commit": "4ea2c224d428c4f2d6c72a96cebed2c9b5fd8c9f",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "tweag__fawltydeps-495",
+      "repo": "tweag/FawltyDeps",
+      "base_commit": "c0ed1a1a979553fd594a7a09c2f34752d77b6313",
+      "cohort": "retained"
+    }
+  ]
+}

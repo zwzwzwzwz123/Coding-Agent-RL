@@ -1,0 +1,14 @@
+[
+  [
+    "boto2",
+    "boto38",
+    [
+      "boto__botocore-572",
+      "boto__botocore-590",
+      "boto__botocore-626"
+    ],
+    2,
+    180,
+    2
+  ]
+]

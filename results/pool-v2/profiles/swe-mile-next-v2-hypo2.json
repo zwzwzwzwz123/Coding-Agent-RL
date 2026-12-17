@@ -1,0 +1,7 @@
+{
+  "pythonpath": "/repo/hypothesis-python/src:/repo/hypothesis-python",
+  "temp": [
+    ".hypothesis"
+  ],
+  "prepare-temp": true
+}

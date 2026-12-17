@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-light1",
+  "parent_sha256": "451c409449f7f49b803c9bef2c3eb70a66d3ebc122a709d78771a06b362f70e2",
+  "pins": [
+    "natsort==8.4.0",
+    "pandas-flavor==0.6.0"
+  ],
+  "wheels": {
+    "natsort-8.4.0-py3-none-any.whl": "4732914fb471f56b5cce04d7bae6f164a592c7712e1c85f9ef585e197299521c",
+    "pandas_flavor-0.6.0-py3-none-any.whl": "a32c9e2e0da702579320cf2bd0078cee91807713bc9c65ff522f6b0289899893"
+  }
+}

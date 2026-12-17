@@ -1,0 +1,22 @@
+{
+  "parent": "swe-mile-next-aws1",
+  "parent_sha256": "b539c0e0903e008f6427ec051b098793cfbaaa53dd70542e1aade3223e76d829",
+  "pins": [
+    "annotated-types==0.7.0",
+    "aws-sam-translator==1.95.0",
+    "jsonpatch==1.33",
+    "jsonpointer==3.0.0",
+    "pydantic-core==2.23.4",
+    "pydantic==2.9.2",
+    "regex==2024.11.6"
+  ],
+  "wheels": {
+    "annotated_types-0.7.0-py3-none-any.whl": "1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53",
+    "aws_sam_translator-1.95.0-py3-none-any.whl": "c9e0f22cbe83c768f7d20a3afb7e654bd6bfc087b387528bd48e98366b82ae40",
+    "jsonpatch-1.33-py2.py3-none-any.whl": "0ae28c0cd062bbd8b8ecc26d7d164fbbea9652a1a3693f3b956c1eae5145dade",
+    "jsonpointer-3.0.0-py2.py3-none-any.whl": "13e088adc14fca8b6aa8177c044e12701e6ad4b28ff10e65f2267a90109c9942",
+    "pydantic_core-2.23.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "4a7cd62e831afe623fbb7aabbb4fe583212115b3ef38a9f6b71869ba644624a2",
+    "pydantic-2.9.2-py3-none-any.whl": "f048cec7b26778210e28a0459867920654d48e5e62db0958433636cde4254f12",
+    "regex-2024.11.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "997d6a487ff00807ba810e0f8332c18b4eb8d29463cfb7c820dc4b6e7562d0cf"
+  }
+}

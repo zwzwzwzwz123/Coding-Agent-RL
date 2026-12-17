@@ -1,0 +1,24 @@
+{
+  "parent": "swe-mile-next-sacred",
+  "parent_sha256": "94d18f939eee7ffc5a4416820e740ed708885a047da84d74915090e8acdb3d66",
+  "pins": [
+    "annotated-types==0.6.0",
+    "binaryornot==0.4.4",
+    "chardet==5.2.0",
+    "future==1.0.0",
+    "omegaconf==1.4.1",
+    "pydantic-core==2.16.3",
+    "pydantic==2.6.4",
+    "requests-mock==1.11.0"
+  ],
+  "wheels": {
+    "annotated_types-0.6.0-py3-none-any.whl": "0641064de18ba7a25dee8f96403ebc39113d0cb953a01429249d5c7564666a43",
+    "binaryornot-0.4.4-py2.py3-none-any.whl": "b8b71173c917bddcd2c16070412e369c3ed7f0528926f70cac18a6c97fd563e4",
+    "chardet-5.2.0-py3-none-any.whl": "e1cf59446890a00105fe7b7912492ea04b6e6f06d4b742b2c788469e34c82970",
+    "future-1.0.0-py3-none-any.whl": "929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216",
+    "omegaconf-1.4.1-py3-none-any.whl": "01c9f93c3578dce7d42ce06f3d1305437322234ccc1accfc71d344d5e17413a1",
+    "pydantic_core-2.16.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "fc4ad7f7ee1a13d9cb49d8198cd7d7e3aa93e425f371a68235f784e99741561f",
+    "pydantic-2.6.4-py3-none-any.whl": "cc46fce86607580867bdc3361ad462bab9c222ef042d3da86f2fb333e1d916c5",
+    "requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15"
+  }
+}

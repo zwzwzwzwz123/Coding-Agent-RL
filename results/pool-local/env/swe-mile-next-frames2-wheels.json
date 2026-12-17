@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-frames1",
+  "parent_sha256": "7d2938afb9e713313179df935db60abfa367e5485805f5cdc4358af5f364bdd3",
+  "pins": [
+    "pytest-env==1.1.3"
+  ],
+  "wheels": {
+    "pytest_env-1.1.3-py3-none-any.whl": "aada77e6d09fcfb04540a6e462c58533c37df35fa853da78707b17ec04d17dfc"
+  }
+}

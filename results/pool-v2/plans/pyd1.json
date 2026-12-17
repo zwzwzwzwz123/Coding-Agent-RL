@@ -1,0 +1,56 @@
+{
+  "label": "pyd1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-types2",
+  "rows": [
+    {
+      "id": "materials-consortia__optimade-python-tools-582",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "e7a8de9822da1edd8a2432e8d562982e27f00255",
+      "cohort": "retained"
+    },
+    {
+      "id": "dr-leo__pandasdmx-98",
+      "repo": "dr-leo/pandaSDMX",
+      "base_commit": "611bb4c9432976d8db0fa3eaf3e7a05c7d18de7d",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-813",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "ce8b4ddd1dbdf2a11ab2d8f2457eb2cac6624009",
+      "cohort": "retained"
+    },
+    {
+      "id": "tweag__fawltydeps-495",
+      "repo": "tweag/FawltyDeps",
+      "base_commit": "c0ed1a1a979553fd594a7a09c2f34752d77b6313",
+      "cohort": "retained"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-1844",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "55e2dd0c2d4c414ca8ec60b70902786b886a678a",
+      "cohort": "retained"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-211",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "7ed738d5fec95ca7174ff27cc45b05008d4107c5",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "gtalarico__pyairtable-268",
+      "repo": "gtalarico/pyairtable",
+      "base_commit": "c08963e441d2cf54828e32ca4fc6ce4f802a903d",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-903",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "1d8fc8e29a21e78ecb933e97315fbe72b653bdec",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

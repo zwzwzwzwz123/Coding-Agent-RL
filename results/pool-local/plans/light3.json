@@ -1,0 +1,14 @@
+{
+  "label": "light3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-light3",
+  "rows": [
+    {
+      "id": "takluyver__flit-168",
+      "repo": "takluyver/flit",
+      "base_commit": "29dbe93af9005487e14a85da4e0e7c408f536231",
+      "cohort": "retry-setup"
+    }
+  ]
+}

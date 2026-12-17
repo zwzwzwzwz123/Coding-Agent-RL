@@ -1,0 +1,150 @@
+{
+  "hardware": "one RTX 6000D",
+  "source_sha256": {
+    "runs/scale-full/events.jsonl": "2aa30e1076e1468ba08074f318bab9165331a84ad37890ac7374b87156c6225a",
+    "runs/scale-zero/events.jsonl": "bf18bb58bff134fc32fa0bb7d62caa90e3f9fdddb7ebd3d15c05990882c618ff",
+    "runs/scale-repeat/events.jsonl": "79e83b9d37f3644661a5f63c0a9a5567964bf8df30a8a05d54421a5e24b5ee74",
+    "runs/scale-full/train.json": "236ef1f8937b8ac385eb5f6ac7affa84dafd04ee597d51f20bd0421866a7e727",
+    "runs/scale-zero/train.json": "9d73c59e1aee2b474f6f0bafb0482c3a676ebac0bc8aad3c388807272c7bac2b"
+  },
+  "events": {
+    "scale-full": [
+      {
+        "mode": "train",
+        "label": null,
+        "seconds": 8004.0,
+        "start": "2026-12-15T02:40:38+08:00",
+        "end": "2026-12-15T04:54:02+08:00"
+      },
+      {
+        "mode": "train",
+        "label": null,
+        "seconds": 3375.0,
+        "start": "2026-12-15T07:30:42+08:00",
+        "end": "2026-12-15T08:26:57+08:00"
+      },
+      {
+        "mode": "base",
+        "label": null,
+        "seconds": 2095.0,
+        "start": "2026-12-15T09:34:59+08:00",
+        "end": "2026-12-15T10:09:54+08:00"
+      },
+      {
+        "mode": "post",
+        "label": null,
+        "seconds": 2535.0,
+        "start": "2026-12-15T10:09:58+08:00",
+        "end": "2026-12-15T10:52:13+08:00"
+      }
+    ],
+    "scale-zero": [
+      {
+        "mode": "train",
+        "label": null,
+        "seconds": 7630.0,
+        "start": "2026-12-15T04:54:05+08:00",
+        "end": "2026-12-15T07:01:15+08:00"
+      },
+      {
+        "mode": "train",
+        "label": null,
+        "seconds": 4033.0,
+        "start": "2026-12-15T08:27:01+08:00",
+        "end": "2026-12-15T09:34:14+08:00"
+      },
+      {
+        "mode": "post",
+        "label": null,
+        "seconds": 2756.0,
+        "start": "2026-12-15T10:52:17+08:00",
+        "end": "2026-12-15T11:38:13+08:00"
+      }
+    ],
+    "scale-repeat": [
+      {
+        "mode": "base",
+        "label": null,
+        "seconds": 1205.0,
+        "start": "2026-12-15T15:54:37+08:00",
+        "end": "2026-12-15T16:14:42+08:00"
+      },
+      {
+        "mode": "post",
+        "label": "full",
+        "seconds": 916.0,
+        "start": "2026-12-15T16:14:46+08:00",
+        "end": "2026-12-15T16:30:02+08:00"
+      },
+      {
+        "mode": "post",
+        "label": "noback",
+        "seconds": 1399.0,
+        "start": "2026-12-15T16:30:06+08:00",
+        "end": "2026-12-15T16:53:25+08:00"
+      }
+    ]
+  },
+  "training": {
+    "scale-full": {
+      "first_groups": 60,
+      "all_groups": 84,
+      "first_wall_seconds": 8004.0,
+      "all_wall_seconds": 11379.0,
+      "first_seconds_per_group": 133.4,
+      "all_seconds_per_group": 135.464,
+      "rollout_group_median_seconds": 114.327,
+      "rollout_group_p90_seconds": 191.565,
+      "count_updated_first": 14,
+      "distinct_updated_first": 14,
+      "time_estimate_basis": "first-pass wall time including controller, tests and optimizer"
+    },
+    "scale-zero": {
+      "first_groups": 60,
+      "all_groups": 84,
+      "first_wall_seconds": 7630.0,
+      "all_wall_seconds": 11663.0,
+      "first_seconds_per_group": 127.167,
+      "all_seconds_per_group": 138.845,
+      "rollout_group_median_seconds": 116.617,
+      "rollout_group_p90_seconds": 197.763,
+      "count_updated_first": 13,
+      "distinct_updated_first": 13,
+      "time_estimate_basis": "first-pass wall time including controller, tests and optimizer"
+    }
+  },
+  "eval_scope": "32 main tasks and a separate second-seed pass over 10 tasks, k=4, base + both arms, serial",
+  "limitations": "No provisioning, transfer, retries, extra dev/ablation runs or new rollouts measured. 25% is a planning allowance, not a confidence interval.",
+  "scenarios": {
+    "180": {
+      "groups_per_arm": 180,
+      "rollouts_per_arm": 1080,
+      "full_h": 6.67,
+      "zero_h": 6.358,
+      "main_base_full_zero_h": 2.052,
+      "second_seed_10_base_full_zero_h": 0.978,
+      "total_with_repeat_h": 16.058,
+      "planning_plus_25pct_h": 20.072
+    },
+    "200": {
+      "groups_per_arm": 200,
+      "rollouts_per_arm": 1200,
+      "full_h": 7.411,
+      "zero_h": 7.065,
+      "main_base_full_zero_h": 2.052,
+      "second_seed_10_base_full_zero_h": 0.978,
+      "total_with_repeat_h": 17.505,
+      "planning_plus_25pct_h": 21.882
+    },
+    "221": {
+      "groups_per_arm": 221,
+      "rollouts_per_arm": 1326,
+      "full_h": 8.189,
+      "zero_h": 7.807,
+      "main_base_full_zero_h": 2.052,
+      "second_seed_10_base_full_zero_h": 0.978,
+      "total_with_repeat_h": 19.025,
+      "planning_plus_25pct_h": 23.782
+    }
+  }
+}

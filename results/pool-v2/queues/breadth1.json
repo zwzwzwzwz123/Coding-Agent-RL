@@ -1,0 +1,31 @@
+[
+  [
+    "light1",
+    "swe-mile-next",
+    [
+      "narwhals-dev__narwhals-2747",
+      "narwhals-dev__narwhals-2106",
+      "sebrut__pygrocy-96",
+      "reata__sqllineage-617",
+      "reata__sqllineage-582",
+      "neogeny__tatsu-339",
+      "azure__walinuxagent-988",
+      "azure__walinuxagent-552"
+    ],
+    3
+  ],
+  [
+    "pybam3",
+    "pybam",
+    [
+      "pybamm-team__pybamm-4826",
+      "pybamm-team__pybamm-1081",
+      "pybamm-team__pybamm-4221",
+      "pybamm-team__pybamm-4208",
+      "pybamm-team__pybamm-4865",
+      "pybamm-team__pybamm-544",
+      "pybamm-team__pybamm-797"
+    ],
+    2
+  ]
+]

@@ -1,0 +1,14 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "py-cpuinfo==9.0.0",
+    "pytest-benchmark==4.0.0",
+    "requests-mock==1.11.0"
+  ],
+  "wheels": {
+    "py_cpuinfo-9.0.0-py3-none-any.whl": "859625bc251f64e21f077d099d4162689c762b5d6a4c3c97553d56241c9674d5",
+    "pytest_benchmark-4.0.0-py3-none-any.whl": "fdb7db64e31c8b277dff9850d2a2556d8b60bcb0ea6524e36e28ffd7c87f71d6",
+    "requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15"
+  }
+}

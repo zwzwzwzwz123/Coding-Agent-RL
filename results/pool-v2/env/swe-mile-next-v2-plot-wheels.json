@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next-v2-pymove",
+  "parent_sha256": "1a58e6671798b34344c96842f7b2ecf115aaca2e852796d1a47c696de6a7f816",
+  "pins": [
+    "contourpy==1.2.0",
+    "cycler==0.12.1",
+    "fonttools==4.49.0",
+    "kiwisolver==1.4.5",
+    "matplotlib==3.7.5",
+    "pillow==10.2.0"
+  ],
+  "wheels": {
+    "contourpy-1.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "b69303ceb2e4d4f146bf82fda78891ef7bcd80c41bf16bfca3d0d7eb545448aa",
+    "cycler-0.12.1-py3-none-any.whl": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+    "fonttools-4.49.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "cdee3ab220283057e7840d5fb768ad4c2ebe65bdba6f75d5d7bf47f4e0ed7d29",
+    "kiwisolver-1.4.5-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl": "ec20916e7b4cbfb1f12380e46486ec4bcbaa91a9c448b97023fde0d5bbf9e4ff",
+    "matplotlib-3.7.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "1210b7919b4ed94b5573870f316bca26de3e3b07ffdb563e79327dc0e6bba515",
+    "pillow-10.2.0-cp310-cp310-manylinux_2_28_x86_64.whl": "322bdf3c9b556e9ffb18f93462e5f749d3444ce081290352c6070d014c93feb2"
+  }
+}

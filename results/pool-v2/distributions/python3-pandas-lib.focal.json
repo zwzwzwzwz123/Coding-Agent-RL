@@ -1,0 +1,7 @@
+{
+  "Package": "python3-pandas-lib",
+  "Version": "0.25.3+dfsg-7",
+  "Depends": "libc6 (>= 2.29), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2), python3-numpy (>= 1:1.16.0~rc1), python3-numpy-abi9, python3 (<< 3.9), python3 (>= 3.8~)",
+  "Filename": "pool/universe/p/pandas/python3-pandas-lib_0.25.3+dfsg-7_amd64.deb",
+  "SHA256": "4834c708d572d5b0bc3d7f51ebbae45bba851af9f460594b8db7d0859af812c6"
+}

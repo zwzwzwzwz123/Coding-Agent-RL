@@ -1,0 +1,33 @@
+{
+  "name": "swe-mile-next-v2-jan",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-jan.json": "b325232877a59d0e40891d43e10f7ad46cec62b11da99f7a90cbb7e58bd9a90e",
+    "results/pool-v2/env/swe-mile-next-v2-jan-wheels.json": "6527403e44dd0c8d2543010b5e8369ee632757088a992340153fa43fdb2ac2de",
+    "artifacts/pool-local/wheels/multipledispatch-1.0.0-py3-none-any.whl": "0c53cd8b077546da4e48869f49b13164bebafd0c2a5afceb6bb6a316e7fb46e4",
+    "results/pool-local/env/swe-mile-next-janitor.json": "4c9c74eda13589edc8cc5f182020625e025cc430a1c8f1077e62dc04625e6cfb",
+    "results/pool-local/env/swe-mile-next-janitor-wheels.json": "f007485626221fc78b36f0aa0123dae2a8c919d700c01dc4bcb297dc915a4c18",
+    "artifacts/pool-local/wheels/natsort-8.4.0-py3-none-any.whl": "4732914fb471f56b5cce04d7bae6f164a592c7712e1c85f9ef585e197299521c",
+    "artifacts/pool-local/wheels/pandas_flavor-0.6.0-py3-none-any.whl": "a32c9e2e0da702579320cf2bd0078cee91807713bc9c65ff522f6b0289899893",
+    "results/pool-local/env/swe-mile-next-light1.json": "451c409449f7f49b803c9bef2c3eb70a66d3ebc122a709d78771a06b362f70e2",
+    "results/pool-local/env/swe-mile-next-light1-wheels.json": "b0ad7c616f0bb55585c29a8216e73d3eaa1cc0c997974e380fb1f378cdc0b706",
+    "artifacts/pool-local/wheels/decorator-4.4.2-py2.py3-none-any.whl": "41fa54c2a0cc4ba648be4fd43cff00aedf5b9465c9bf18d64325bc225f08f760",
+    "artifacts/pool-local/wheels/importlib_resources-5.10.0-py3-none-any.whl": "ee17ec648f85480d523596ce49eae8ead87d5631ae1551f913c0100b5edd3437",
+    "artifacts/pool-local/wheels/ipython_genutils-0.2.0-py2.py3-none-any.whl": "72dd37233799e619666c9f639a9da83c34013a73e8bbc79a7a6348d93c61fab8",
+    "artifacts/pool-local/wheels/nose-1.3.7-py3-none-any.whl": "9ff7c6cc443f8c51994b34a667bbcf45afd6d945be7477b52e97516fd17c53ac",
+    "artifacts/pool-local/wheels/pep517-0.13.1-py3-none-any.whl": "31b206f67165b3536dd577c5c3f1518e8fbaf38cbc57efff8369a392feff1721",
+    "artifacts/pool-local/wheels/requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "artifacts/pool-local/wheels/xarray-2023.12.0-py3-none-any.whl": "3c22b6824681762b6c3fcad86dfd18960a617bccbc7f456ce21b43a20e455fb9",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+  },
+  "deps": {
+    "files": 21776,
+    "sha256": "3f7601f93ed74b3e90a68f060d398d10f3e469cc72f2f3d11151d24a116f3e8f"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

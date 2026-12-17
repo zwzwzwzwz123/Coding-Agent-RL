@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-web2",
+  "parent_sha256": "bc611c747f0f23ea335fd0c7b87cd872bae20b1efb336f164afe500e4e3f9523",
+  "pins": [
+    "importlib-resources==5.10.0",
+    "jsonpointer==2.3"
+  ],
+  "wheels": {
+    "importlib_resources-5.10.0-py3-none-any.whl": "ee17ec648f85480d523596ce49eae8ead87d5631ae1551f913c0100b5edd3437",
+    "jsonpointer-2.3-py2.py3-none-any.whl": "51801e558539b4e9cd268638c078c6c5746c9ac96bc38152d443400e4f3793e9"
+  }
+}

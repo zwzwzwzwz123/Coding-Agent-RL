@@ -1,0 +1,68 @@
+{
+  "label": "types1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-types1",
+  "rows": [
+    {
+      "id": "gtalarico__pyairtable-386",
+      "repo": "gtalarico/pyairtable",
+      "base_commit": "ce91a93d1e35ffc9d1a91e1bcd16d69ebb505e74",
+      "cohort": "retained"
+    },
+    {
+      "id": "gtalarico__pyairtable-422",
+      "repo": "gtalarico/pyairtable",
+      "base_commit": "eb1c815ea4b45999664d54fd84d16090539b8d42",
+      "cohort": "retained"
+    },
+    {
+      "id": "warpnet__salt-lint-231",
+      "repo": "warpnet/salt-lint",
+      "base_commit": "ab17ad972c36ceb3d91ccae0bdabebadb040e324",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "facebookresearch__hydra-245",
+      "repo": "facebookresearch/hydra",
+      "base_commit": "e6d04c30b02849d0bc6290184d724561c5e0e89d",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "facebookresearch__hydra-269",
+      "repo": "facebookresearch/hydra",
+      "base_commit": "ccfdc334f97cc871804125453a25c3d42a874b05",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "facebookresearch__hydra-273",
+      "repo": "facebookresearch/hydra",
+      "base_commit": "5ee9ab9ed12197036e0f13c8a161c806c1384330",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "audreyr__cookiecutter-666",
+      "repo": "audreyr/cookiecutter",
+      "base_commit": "4bc869f38829f6613c8a2f8f36af1592a4d92943",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "audreyr__cookiecutter-964",
+      "repo": "audreyr/cookiecutter",
+      "base_commit": "ba5ba8c78e97f5dc7fb4e16c588d7be037e6e5e7",
+      "cohort": "retained"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-1844",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "55e2dd0c2d4c414ca8ec60b70902786b886a678a",
+      "cohort": "retained"
+    },
+    {
+      "id": "rstudio__vetiver-python-201",
+      "repo": "rstudio/vetiver-python",
+      "base_commit": "6a88d238d735a87be13ff4be024fc7978ce40655",
+      "cohort": "retained"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-aio3",
+  "parent_sha256": "294fbdfa5e21d4807ba579a8f246ea0a05406e74ed6259beb89dc998dfdb4957",
+  "pins": [
+    "zlib-ng==0.5.1"
+  ],
+  "wheels": {
+    "zlib_ng-0.5.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "030d6cead51bb5a38826fca1bd4bd2cec927bb949c3eefb004aa4fc55af5cfe7"
+  }
+}

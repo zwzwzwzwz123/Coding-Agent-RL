@@ -1,0 +1,73 @@
+{
+  "version": "pool-v2-1-verified-v1-baseline-addendum",
+  "recorded_at": "2026-12-16T21:53:00+08:00",
+  "frozen_plan": "results/pool-v2-1-verified-v1/evaluation-plan.json",
+  "frozen_plan_sha256": "9f91a4eaa4a47ed9d2fc65ca7e6961c55c1608a77d96823e2f7a643d6f205147",
+  "historical_baseline_validation": "results/pool-v2-1-verified-v1/baseline-reuse-validation.json",
+  "historical_baseline": {
+    "main_run": "scale-full",
+    "reserve_run": "scale-reserve",
+    "policy": "eb617f2efd700f1474fda3b0ba3951fbffe4553d9bd6a6be0b3b8772a40a68dc",
+    "matching_project_mile_commit": "4fe33bcf72cd7151edad9ff708e9e09861476456",
+    "swe_mile_commit": "346d85233c698227d320e3d14e9fe9df65e223ee",
+    "environment_fingerprint_inline": false,
+    "historical_results_preserved": true,
+    "matched_project_source_hashes": 13,
+    "main": {"tasks": 32, "attempts": 128, "successes": 17},
+    "reserve": {"tasks": 9, "attempts": 36, "successes": 1}
+  },
+  "current_protocol": {
+    "protocol": "results/pretrain-audit/v1/protocol.json",
+    "protocol_sha256": "b2ee788bfb968392219367c4cf160a7b1baf56644113902b2a30f6507d5977b2",
+    "swe_mile_commit": "346d85233c698227d320e3d14e9fe9df65e223ee",
+    "model": "Qwen/Qwen3.5-4B",
+    "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+  },
+  "environment_evidence": {
+    "archived_cache_inventory": "artifacts/wsl-caches-20261215.json",
+    "archived_worker_environment": "artifacts/cloud-recovery-20261215/venv.tar.gz",
+    "cache_comparison": {
+      "scale_deps_files": 21362,
+      "next_deps_files": 21363,
+      "identical_deps_files": 21362,
+      "extra_next_deps": ["__pycache__/typing_extensions.cpython-310.pyc"],
+      "scale_deps_tree_sha256": "8c5baa1475869f4caaec6a4dafd831c9fcd61d609b763e71782bb3a71f266f91",
+      "next_deps_tree_sha256": "33a08b4283ac27100b3d48caa8d7108566e7ac26c6b3725a1fb629e2cfd497e8",
+      "next_deps_tree_matches_locked_v2_fingerprint": true,
+      "tools_deps_changed_pyc": 1401,
+      "tools_deps_changed_metadata": ["tomli-2.5.0.dist-info/RECORD", "tomli-2.5.0.dist-info/REQUESTED"],
+      "post_inventory_non_pyc_tools_deps_changes": 0,
+      "bwrap_match": true,
+      "test_dependency_source_match": true
+    },
+    "worker_packages": {
+      "python": "3.12.3",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.8.0",
+      "peft": "0.19.1",
+      "accelerate": "1.16.0",
+      "safetensors": "0.8.0"
+    },
+    "worker_gpu": "NVIDIA RTX 6000D",
+    "historical_launch_sources_match_current": true
+  },
+  "repository_isolation": {
+    "training_tasks": 200,
+    "training_repositories": 64,
+    "main": {"tasks": 32, "repositories": 15, "overlap": []},
+    "reserve": {"tasks": 9, "repositories": 7, "overlap": []},
+    "development": {"tasks": 9, "repositories": 5, "overlap": []}
+  },
+  "decision": "Reuse the historical base under the frozen evaluation plan. The matching_mile_commit field identifies the root project source snapshot. Both that snapshot and the current protocol pin the same SWE-MILE upstream revision.",
+  "conditions": {
+    "tasks_and_order": "unchanged from frozen evaluation plan",
+    "attempts_per_task": 4,
+    "turns": 15,
+    "context": 10240,
+    "max_new": 768,
+    "temperature": 0.6,
+    "seed": 824321,
+    "checkpoint_selection": "last accepted update for trained arms; initial model for base"
+  },
+  "test_results_used_for_selection": false
+}

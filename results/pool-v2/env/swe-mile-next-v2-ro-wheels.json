@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "galaxy2cwl==0.1.4"
+  ],
+  "wheels": {
+    "galaxy2cwl-0.1.4-py3-none-any.whl": "b6558272656e6f279948ee76d9863b4c00f467ad59b2d1190ca2304e514f7ce9"
+  }
+}

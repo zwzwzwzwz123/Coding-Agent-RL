@@ -1,0 +1,18 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "boto3==1.34.122",
+    "botocore==1.34.122",
+    "jmespath==1.0.1",
+    "requests-mock==1.11.0",
+    "s3transfer==0.10.1"
+  ],
+  "wheels": {
+    "boto3-1.34.122-py3-none-any.whl": "b2d7400ff84fa547e53b3d9acfa3c95d65d45b5886ba1ede1f7df4768d1cc0b1",
+    "botocore-1.34.122-py3-none-any.whl": "6d75df3af831b62f0c7baa109728d987e0a8d34bfadf0476eb32e2f29a079a36",
+    "jmespath-1.0.1-py3-none-any.whl": "02e2e4cc71b5bcab88332eebf907519190dd9e6e82107fa7f83b1003a6252980",
+    "requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "s3transfer-0.10.1-py3-none-any.whl": "ceb252b11bcf87080fb7850a224fb6e05c8a776bab8f2b64b7f25b969464839d"
+  }
+}

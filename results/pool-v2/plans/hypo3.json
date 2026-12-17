@@ -1,0 +1,44 @@
+{
+  "label": "hypo3",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-hypo2",
+  "rows": [
+    {
+      "id": "hypothesisworks__hypothesis-3521",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "808c61b55f401d967b2de27db037a9a753776008",
+      "cohort": "retained"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-4279",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "36bd5dbc509792f5d1cdb8873370aa3b362ad267",
+      "cohort": "retained"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-4079",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "5b7de7249ad751e6365243fdcaeebb2991d6fc83",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-2970",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "37532c8fe168a6b4a4f287000b822887cdc02073",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-3766",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "5278b7cf4815857c0147389107060a8bf340d256",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-2874",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "b1184ec183e55634cbf29096e71bc1bf4dea804a",
+      "cohort": "retained"
+    }
+  ]
+}

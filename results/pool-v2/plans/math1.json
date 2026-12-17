@@ -1,0 +1,44 @@
+{
+  "label": "math1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-math39",
+  "rows": [
+    {
+      "id": "yt-project__unyt-109",
+      "repo": "yt-project/unyt",
+      "base_commit": "0e465e494ddff446324547c2756ee51313dae7ff",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-172",
+      "repo": "yt-project/unyt",
+      "base_commit": "14e4cdbeeaf6a27ff8a678a2f0a23d32bf8f1b64",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-176",
+      "repo": "yt-project/unyt",
+      "base_commit": "eeefa00a2fddbf0dba6ab854e968ef43e31f851e",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yt-project__unyt-58",
+      "repo": "yt-project/unyt",
+      "base_commit": "ef43c2728d63cfa575ee10a239dcd2a636c2ba06",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-59",
+      "repo": "yt-project/unyt",
+      "base_commit": "52c91097e6c169b0dc7569c2dc7b9f71c7c710d0",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-80",
+      "repo": "yt-project/unyt",
+      "base_commit": "102c2dafc2bc8d4b116baed4bc2e57c68d0f84bc",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

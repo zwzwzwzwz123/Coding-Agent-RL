@@ -1,0 +1,20 @@
+{
+  "label": "graph1b",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-graph1b",
+  "rows": [
+    {
+      "id": "mirumee__ariadne-19",
+      "repo": "mirumee/ariadne",
+      "base_commit": "c2a75c269549f4c2cd5ea3a9f481a4db22167e05",
+      "cohort": "retained"
+    },
+    {
+      "id": "mirumee__ariadne-24",
+      "repo": "mirumee/ariadne",
+      "base_commit": "4024bc25fd29df74dfc54a6049b89b9928bb597f",
+      "cohort": "prior-easy"
+    }
+  ]
+}

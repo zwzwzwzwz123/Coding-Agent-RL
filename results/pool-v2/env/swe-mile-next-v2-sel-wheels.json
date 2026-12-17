@@ -1,0 +1,14 @@
+{
+  "parent": "swe-mile-next-v2-robot",
+  "parent_sha256": "418fb5a63de76c056ebf58f26ad580c59deb041d3871c988e2bbf974677c4b45",
+  "pins": [
+    "mockito==1.4.0",
+    "robotframework-pythonlibcore==4.4.1",
+    "selenium==3.141.0"
+  ],
+  "wheels": {
+    "mockito-1.4.0-py3-none-any.whl": "1719c6bec3523f9b465c86d247bb76027f53ab10f76b2a126dde409d0492fe3e",
+    "robotframework_pythonlibcore-4.4.1-py2.py3-none-any.whl": "e0517129522aaa039eb2a28fd3d9720b7a0be0b90d0cbcb153a6c8016bb9e973",
+    "selenium-3.141.0-py2.py3-none-any.whl": "2d7131d7bc5a5b99a2d9b04aaf2612c411b03b8ca1b1ee8d3de5845a9be2cb3c"
+  }
+}

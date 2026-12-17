@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-other2",
+  "parent_sha256": "e6a83eae5a568e2af05d4a66d3ad6c305be0e8321ac7a13f82496817732a312c",
+  "pins": [
+    "graphql-core==2.3.2",
+    "rx==1.6.1"
+  ],
+  "wheels": {
+    "graphql_core-2.3.2-py2.py3-none-any.whl": "44c9bac4514e5e30c5a595fac8e3c76c1975cae14db215e8174c7fe995825bad",
+    "Rx-1.6.1-py2.py3-none-any.whl": "7357592bc7e881a95e0c2013b73326f704953301ab551fbc8133a6fadab84105"
+  }
+}

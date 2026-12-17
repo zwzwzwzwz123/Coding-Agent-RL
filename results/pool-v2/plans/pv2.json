@@ -1,0 +1,20 @@
+{
+  "label": "pv2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-sc38",
+  "rows": [
+    {
+      "id": "pvlib__pvlib-python-486",
+      "repo": "pvlib/pvlib-python",
+      "base_commit": "fea4d08a37ee4c4845b570e82c9187a2a091f597",
+      "cohort": "retained"
+    },
+    {
+      "id": "pvlib__pvlib-python-542",
+      "repo": "pvlib/pvlib-python",
+      "base_commit": "edbe4ea2a126683c7080824fbff812e0f1347699",
+      "cohort": "prior-easy"
+    }
+  ]
+}

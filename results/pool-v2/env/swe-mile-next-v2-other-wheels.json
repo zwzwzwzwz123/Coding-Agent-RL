@@ -1,0 +1,26 @@
+{
+  "parent": "swe-mile-next-v2-pyt",
+  "parent_sha256": "822f71670add82afb671555f01519d1f6570bf02f334d59067b98e53883ffdf8",
+  "pins": [
+    "execnet==2.1.1",
+    "isort==5.13.2",
+    "pip-requirements-parser==32.0.1",
+    "pytest-xdist==3.6.1",
+    "semantic-version==2.10.0",
+    "semver==3.0.2",
+    "tinydb==4.8.0",
+    "tornado==6.4.2",
+    "tzlocal==5.2"
+  ],
+  "wheels": {
+    "execnet-2.1.1-py3-none-any.whl": "26dee51f1b80cebd6d0ca8e74dd8745419761d3bef34163928cbebbdc4749fdc",
+    "isort-5.13.2-py3-none-any.whl": "8ca5e72a8d85860d5a3fa69b8745237f2939afe12dbf656afbcb47fe72d947a6",
+    "pip_requirements_parser-32.0.1-py3-none-any.whl": "4659bc2a667783e7a15d190f6fccf8b2486685b6dba4c19c3876314769c57526",
+    "pytest_xdist-3.6.1-py3-none-any.whl": "9ed4adfb68a016610848639bb7e02c9352d5d9f03d04809919e2dafc3be4cca7",
+    "semantic_version-2.10.0-py2.py3-none-any.whl": "de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177",
+    "semver-3.0.2-py3-none-any.whl": "b1ea4686fe70b981f85359eda33199d60c53964284e0cfb4977d243e37cf4bf4",
+    "tinydb-4.8.0-py3-none-any.whl": "30c06d12383d7c332e404ca6a6103fb2b32cbf25712689648c39d9a6bd34bd3d",
+    "tornado-6.4.2-cp38-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "bca9eb02196e789c9cb5c3c7c0f04fb447dc2adffd95265b2c7223a8a615ccbf",
+    "tzlocal-5.2-py3-none-any.whl": "49816ef2fe65ea8ac19d19aa7a1ae0551c834303d5014c6d5a62e4cbda8047b8"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  [
+    "pfp4",
+    "pfp3",
+    [
+      "d0c-s4vage__pfp-126",
+      "d0c-s4vage__pfp-121"
+    ],
+    2
+  ],
+  [
+    "pd1",
+    "pd15",
+    [
+      "pvlib__pvlib-python-509",
+      "pvlib__pvlib-python-213",
+      "alteryx__woodwork-1184",
+      "alteryx__woodwork-1206",
+      "alteryx__woodwork-1300"
+    ],
+    2
+  ],
+  [
+    "pd2",
+    "pd15",
+    [
+      "pvlib__pvlib-python-304",
+      "pvlib__pvlib-python-253"
+    ],
+    2
+  ]
+]

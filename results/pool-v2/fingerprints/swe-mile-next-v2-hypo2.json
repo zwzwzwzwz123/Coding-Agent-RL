@@ -1,0 +1,33 @@
+{
+  "name": "swe-mile-next-v2-hypo2",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-hypo2.json": "566a78926c99d18d7de475da64bf75bccd01df58afa70b09b1821e7200b338c5",
+    "results/pool-v2/env/swe-mile-next-v2-hypo2-wheels.json": "c4670eafce4e35381e47f90dc8bfb13e82deea49329f520a293b48020993f0d1",
+    "artifacts/pool-local/wheels/pytest_timeout-2.2.0-py3-none-any.whl": "bde531e096466f49398a59f2dde76fa78429a09a12411466f88a07213e220de2",
+    "results/pool-v2/env/swe-mile-next-v2-hypo.json": "467cee114dc37aa64b62daaf05cd80e1ed74f3242bad2f532b65a62438a0d079",
+    "results/pool-v2/env/swe-mile-next-v2-hypo-wheels.json": "f40faee1ab1d5784e995c5cdec7ef1c8908adefacaf14f5298c4d15f6a92efd5",
+    "artifacts/pool-local/wheels/coverage-7.3.2-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "beaa5c1b4777f03fc63dfd2a6bd820f73f036bfb10e925fce067b00a340d0f3f",
+    "artifacts/pool-local/wheels/execnet-2.0.2-py3-none-any.whl": "88256416ae766bc9e8895c76a87928c0012183da3cc4fc18016e6f050e025f41",
+    "artifacts/pool-local/wheels/lark-1.1.9-py3-none-any.whl": "a0dd3a87289f8ccbb325901e4222e723e7d745dbfc1803eaf5f3d2ace19cf2db",
+    "artifacts/pool-local/wheels/pytest_xdist-3.5.0-py3-none-any.whl": "d075629c7e00b611df89f490a5063944bee7a4362a5ff11c7cc7824a03dfce24",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-v2/profiles/swe-mile-next-v2-hypo2.json": "16520a968504f6f77ffcbf2fe15df7b91a14543afffa8296d2c974b853ee22d9"
+  },
+  "deps": {
+    "files": 21534,
+    "sha256": "96f3a35daaeb7de4a1801639ae2a1cd61b345e732eeb8f68b3b734b62f6c8dbc"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {
+    "pythonpath": "/repo/hypothesis-python/src:/repo/hypothesis-python",
+    "temp": [
+      ".hypothesis"
+    ],
+    "prepare-temp": true
+  }
+}

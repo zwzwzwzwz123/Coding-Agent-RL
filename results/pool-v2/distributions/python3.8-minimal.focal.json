@@ -1,0 +1,7 @@
+{
+  "Package": "python3.8-minimal",
+  "Version": "3.8.2-1ubuntu1",
+  "Depends": "libpython3.8-minimal (= 3.8.2-1ubuntu1), libexpat1 (>= 2.1~beta3), zlib1g (>= 1:1.2.0)",
+  "Filename": "pool/main/p/python3.8/python3.8-minimal_3.8.2-1ubuntu1_amd64.deb",
+  "SHA256": "b3f1fe647f9af294a184449845ea7f9b5f144c7e9fbfc8b7daf77288af86f131"
+}

@@ -1,0 +1,86 @@
+{
+  "label": "light2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-light2",
+  "rows": [
+    {
+      "id": "cloudtools__troposphere-2182",
+      "repo": "cloudtools/troposphere",
+      "base_commit": "ae38c160bb6c48eae4e15df8944c9aa560a37b95",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "cloudtools__troposphere-2225",
+      "repo": "cloudtools/troposphere",
+      "base_commit": "459609ab3a91859bb65f862fced5d3e0a521dff9",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "dwavesystems__dimod-1409",
+      "repo": "dwavesystems/dimod",
+      "base_commit": "7c34d7a769ae2cb7054e1f1aca57ff2ad78f0ea5",
+      "cohort": "retained"
+    },
+    {
+      "id": "pre-commit__pre-commit-1319",
+      "repo": "pre-commit/pre-commit",
+      "base_commit": "659086f22fed90b5fb1cb6dd2a8c6cf2b296cd89",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "sebrut__pygrocy-120",
+      "repo": "SebRut/pygrocy",
+      "base_commit": "8e0a60389c575ec8a371ac48c1c3796f6c89d57d",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "takluyver__flit-168",
+      "repo": "takluyver/flit",
+      "base_commit": "29dbe93af9005487e14a85da4e0e7c408f536231",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "useblocks__sphinx-needs-1102",
+      "repo": "useblocks/sphinx-needs",
+      "base_commit": "050bec750ff2c5acf881415fa2b5efb5fcce8414",
+      "cohort": "retained"
+    },
+    {
+      "id": "amaranth-lang__amaranth-664",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "810c19dde4f45763569ac203edbe786a1c11b7f6",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "amaranth-lang__amaranth-1098",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "b6c5294e5031fccaf9af517c4433c94a18dd9928",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "amaranth-lang__amaranth-1319",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "49a8a942e82bb214d10c1bb670b61a5264b82be0",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "amaranth-lang__amaranth-841",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "ea36c806630904aa5b5c18042207a62ca9045d12",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "amaranth-lang__amaranth-842",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "ea36c806630904aa5b5c18042207a62ca9045d12",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "amaranth-lang__amaranth-847",
+      "repo": "amaranth-lang/amaranth",
+      "base_commit": "7a9dbc8c118ffc70142ebcba7ca1cc55e36d88c9",
+      "cohort": "prior-easy"
+    }
+  ]
+}

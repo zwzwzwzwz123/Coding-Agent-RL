@@ -1,0 +1,32 @@
+[
+  [
+    "sci38a",
+    "sci38",
+    [
+      "networkx__networkx-3072",
+      "networkx__networkx-3365",
+      "networkx__networkx-3366",
+      "pvlib__pvlib-python-213",
+      "pvlib__pvlib-python-253",
+      "pvlib__pvlib-python-304",
+      "pvlib__pvlib-python-509"
+    ],
+    2
+  ],
+  [
+    "other1",
+    "other",
+    [
+      "asdf-format__asdf-1907",
+      "nipype__pydra-629",
+      "pythainlp__pythainlp-399",
+      "qiime2__qiime2-484",
+      "relekang__python-semantic-release-502",
+      "softlayer__softlayer-python-2214",
+      "tweag__fawltydeps-492",
+      "tweag__fawltydeps-495",
+      "zoofio__flexx-236"
+    ],
+    2
+  ]
+]

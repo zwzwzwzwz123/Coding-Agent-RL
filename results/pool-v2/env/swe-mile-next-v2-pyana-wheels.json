@@ -1,0 +1,18 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "ast-decompiler==0.7.0",
+    "asynq==1.5.1",
+    "importlib-resources==5.10.0",
+    "qcore==1.10.1",
+    "typeshed-client==2.5.1"
+  ],
+  "wheels": {
+    "ast_decompiler-0.7.0-py3-none-any.whl": "5ebd37ba129227484daff4a15dd6056d87c488fa372036dd004ee84196b207d3",
+    "asynq-1.5.1-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "f2a809aa5d5968f45900599edbc3de6a74a3312f7c6e02e9fee6704b76675643",
+    "importlib_resources-5.10.0-py3-none-any.whl": "ee17ec648f85480d523596ce49eae8ead87d5631ae1551f913c0100b5edd3437",
+    "qcore-1.10.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "0365b778c2114595580ebb1bc772d0de4682af71e194385a109c575b1acefef8",
+    "typeshed_client-2.5.1-py3-none-any.whl": "8cc254766b38f949effd3c9d4e0934d706d787127d7aedcabc648e4f094f7292"
+  }
+}

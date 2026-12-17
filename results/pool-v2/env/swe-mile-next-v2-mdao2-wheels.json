@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-mdao",
+  "parent_sha256": "05b60398a388967f6b2a872facc0e945c0115ee0fc839c834dbb4cc1cfc91e72",
+  "pins": [
+    "numpydoc==1.6.0"
+  ],
+  "wheels": {
+    "numpydoc-1.6.0-py3-none-any.whl": "b6ddaa654a52bdf967763c1e773be41f1c3ae3da39ee0de973f2680048acafaa"
+  }
+}

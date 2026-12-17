@@ -1,0 +1,329 @@
+{
+  "script": "54859e3374e1d2cbec6d0c8e2403f7ac33a7e7a37c99f368913bcc0fda0a085d",
+  "v2": "4da7ac458b97f3f8a4c8c02ac56908e2c7d25bbe8d8ec3576d3b7cf98273df2a",
+  "summary": {
+    "tasks": 2,
+    "actual_checks": 15,
+    "statuses": {
+      "pass": 2
+    },
+    "vector_matches": 0
+  },
+  "tasks": {
+    "apiflask__apiflask-642": {
+      "status": "pass",
+      "task": "apiflask__apiflask-642",
+      "order": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "original": "5f0c44a81665a74e3aee610a7acfe32b5096725c261f5d2552cdb02ee935f942",
+      "inputs": "9537b263567013fa2756fe4d88fc1cabee6b3eea9ccede23631e8abab93a304d",
+      "live": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "checks": [
+        {
+          "index": 0,
+          "state": "40dc616506177704fdeb2f445e5d733a55f99b943b2125b7cfdc43d066cb6ef9",
+          "rc": 1,
+          "results_sha256": "2280fe1763283a102eedaaabc586d551bd48b5ca5d3c237634d3b615adf9d45d",
+          "log_sha256": "9bfd1b8ef86ca2ed708e4f8f3e73274c5f05bede1cad2a9f9104d003028326eb",
+          "statuses": {
+            "FAILED": 1,
+            "PASSED": 13
+          },
+          "solved": false,
+          "fixed": 0,
+          "stable": 13
+        },
+        {
+          "index": 1,
+          "state": "cac3978dec692413b38c7af081451578a5109f7bd5e9967215ab2cc322d57e0b",
+          "rc": 1,
+          "results_sha256": "2280fe1763283a102eedaaabc586d551bd48b5ca5d3c237634d3b615adf9d45d",
+          "log_sha256": "aae967354708476124d4778cfe822c5a7ab51b9c6a245f84942b3cb7091c9a78",
+          "statuses": {
+            "FAILED": 1,
+            "PASSED": 13
+          },
+          "solved": false,
+          "fixed": 0,
+          "stable": 13
+        },
+        {
+          "index": 2,
+          "state": "5369626539a04998fe743fb35866cb653e9aed5b331f245cf061b50bd000e0ed",
+          "rc": 1,
+          "results_sha256": "2280fe1763283a102eedaaabc586d551bd48b5ca5d3c237634d3b615adf9d45d",
+          "log_sha256": "9d02c063e2d063258c431e6d36226076be9577e1762cfa771c139776a380e8f9",
+          "statuses": {
+            "FAILED": 1,
+            "PASSED": 13
+          },
+          "solved": false,
+          "fixed": 0,
+          "stable": 13
+        },
+        {
+          "index": 3,
+          "state": "2d9f415534fc6238a7d8f4d09cf620b5e6464fefcfc8e9fab709b271f3a4c09c",
+          "rc": 1,
+          "results_sha256": "2280fe1763283a102eedaaabc586d551bd48b5ca5d3c237634d3b615adf9d45d",
+          "log_sha256": "8d544592a50263860ce8af70be2212d061d2b1e431c7c8b007c2cfd6f9b620f2",
+          "statuses": {
+            "FAILED": 1,
+            "PASSED": 13
+          },
+          "solved": false,
+          "fixed": 0,
+          "stable": 13
+        },
+        {
+          "index": 4,
+          "state": "d409df079ae5ed53a2fc6fd186cfa7b6fe1f1a95d75b5d589c2b6181bdc545fc",
+          "rc": 1,
+          "results_sha256": "2280fe1763283a102eedaaabc586d551bd48b5ca5d3c237634d3b615adf9d45d",
+          "log_sha256": "aae967354708476124d4778cfe822c5a7ab51b9c6a245f84942b3cb7091c9a78",
+          "statuses": {
+            "FAILED": 1,
+            "PASSED": 13
+          },
+          "solved": false,
+          "fixed": 0,
+          "stable": 13
+        },
+        {
+          "index": 5,
+          "state": "306ed94aaa905b6fd9d9cca1e10d821bedb13f41796dbf8525a244de6c90f79d",
+          "rc": 0,
+          "results_sha256": "15c2d2034290da5d7af6090c9170c5288749b09291695362ea62837c5711cf1f",
+          "log_sha256": "61eaca6159da9a8ecba4823c3a1b570c9e06d0b90f4346f10039ff5ea8ac0561",
+          "statuses": {
+            "PASSED": 14
+          },
+          "solved": true,
+          "fixed": 1,
+          "stable": 13
+        }
+      ],
+      "tokens": {
+        "replies": [
+          13,
+          35,
+          40,
+          49,
+          61,
+          48,
+          72,
+          183,
+          5
+        ],
+        "prompts": [
+          859,
+          1080,
+          1268,
+          1372,
+          1485,
+          1610,
+          1721,
+          1856,
+          2102
+        ]
+      }
+    },
+    "gtalarico__pyairtable-386": {
+      "status": "pass",
+      "task": "gtalarico__pyairtable-386",
+      "order": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "original": "242a05763bb1c58e7622772697860c9fe727774decf2f9ebc36ee60ad2de91d1",
+      "inputs": "9403d7570f7064115d77228b5295a83302a53411cae46d75ecccc2e5ba09e242",
+      "live": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "checks": [
+        {
+          "index": 0,
+          "state": "385d4b84c37410ce63f2f029b5d206f6a88e2c52a1915eae920826dceabf28a1",
+          "rc": 1,
+          "results_sha256": "5b09aa04c5628f7916c45ffcb2b67c8c318b96ae9634d1b7ae69b2ef4d2e0438",
+          "log_sha256": "2c4fb530997efeba4707d0e31ef01d8e354313051284bbb5fa1af88c9156acf1",
+          "statuses": {
+            "FAILED": 8,
+            "PASSED": 55
+          },
+          "solved": false,
+          "fixed": 0,
+          "stable": 55
+        },
+        {
+          "index": 1,
+          "state": "70af73744b0f5aa488269b122247728a8cca5b61ed90386f849f970f7e6453ad",
+          "rc": 1,
+          "results_sha256": "5b09aa04c5628f7916c45ffcb2b67c8c318b96ae9634d1b7ae69b2ef4d2e0438",
+          "log_sha256": "3a0662d7fb41e3937515694bbaa0a175ef42e9eb31cf1f3e08284075da7555db",
+          "statuses": {
+            "FAILED": 8,
+            "PASSED": 55
+          },
+          "solved": false,
+          "fixed": 0,
+          "stable": 55
+        },
+        {
+          "index": 2,
+          "state": "5fe98d07fb4f529cfbaf3a14e098b8db6d2dc860700c90a86af0628a6fb70ae0",
+          "rc": 1,
+          "results_sha256": "758f0836016b43a0649d6e65ae2db91fdb36353e57768f88b13157564d3ed419",
+          "log_sha256": "9e645458c99c38b78664f8059ab05a669cedc24fd60aa41f92b5c6df6599a2df",
+          "statuses": {
+            "FAILED": 7,
+            "PASSED": 56
+          },
+          "solved": false,
+          "fixed": 1,
+          "stable": 55
+        },
+        {
+          "index": 3,
+          "state": "6eb634443bad202dfa1ff7acbd37ae3b5cc08098a1ed68231098854286c8cf92",
+          "rc": 1,
+          "results_sha256": "08b4ec839a7a21c5b086f8d8856f05c86c0bbe1751e73927a3b80a9cb02c05f8",
+          "log_sha256": "e3f93ef80b28a338f7a42c8b54ebc16cb094154db5532e11ba05bad7881d8096",
+          "statuses": {
+            "FAILED": 6,
+            "PASSED": 57
+          },
+          "solved": false,
+          "fixed": 2,
+          "stable": 55
+        },
+        {
+          "index": 4,
+          "state": "b8cf3c49fd2bc48ae6ba5cc9aa4876188981d89b266d8bf81db2a7739aa040f5",
+          "rc": 1,
+          "results_sha256": "2d9df91fa410085b2172e780c233f6fb4c6491324e37850f478577b0adaa9804",
+          "log_sha256": "b3b07ebe1a3eeb4c2fcd71b3695fddbcf4f991a0faee6b95b367da473b89d5c6",
+          "statuses": {
+            "FAILED": 5,
+            "PASSED": 58
+          },
+          "solved": false,
+          "fixed": 3,
+          "stable": 55
+        },
+        {
+          "index": 5,
+          "state": "b7695b27ebbe82050703f452d7449f83fc813e7512bc398ac0b061230c3b7368",
+          "rc": 1,
+          "results_sha256": "62e71fd7bd821865ac0be743b503ce56d1e567ecd60dff8ae88de198adc9a033",
+          "log_sha256": "a05553220bfbb8c275d313f8a18cdc3dfe9aaa88a404a9951b25580d5216ccea",
+          "statuses": {
+            "FAILED": 3,
+            "PASSED": 60
+          },
+          "solved": false,
+          "fixed": 5,
+          "stable": 55
+        },
+        {
+          "index": 6,
+          "state": "8b08a85e172243d60fd8eb69d45f7cfb4c163989e345a2b59ece2d347ede7a8a",
+          "rc": 1,
+          "results_sha256": "8f5db08f9dc288172f8da81df98c6ffad761d12f0aa976738594e4e15c13517f",
+          "log_sha256": "60425c40ba79f8ff93383817d2b0fcc94be686de61f0c46dde85b5a89f1960bd",
+          "statuses": {
+            "FAILED": 1,
+            "PASSED": 62
+          },
+          "solved": false,
+          "fixed": 7,
+          "stable": 55
+        },
+        {
+          "index": 7,
+          "state": "ba8966fa4d7c45674fb6749708a495d7aecc5ce54eafc9e1cd9dd929fc2c703d",
+          "rc": 0,
+          "results_sha256": "49ecb0af37cf96876d6ae9b404dbeef8c06f0696c3bcae60faf426831cf39b0b",
+          "log_sha256": "5c9870b8731226e11f9b25bfa3e5a69ba3b61e58ec59d338241708c8c9207433",
+          "statuses": {
+            "PASSED": 63
+          },
+          "solved": true,
+          "fixed": 8,
+          "stable": 55
+        },
+        {
+          "index": 8,
+          "state": "16116526fe1a115f9c7fc85c74145a72e2cf7909f0c4b3c874011e814cb93aac",
+          "rc": 0,
+          "results_sha256": "49ecb0af37cf96876d6ae9b404dbeef8c06f0696c3bcae60faf426831cf39b0b",
+          "log_sha256": "7e3f6cf00ea0f77321f285f43bad25d3e8efaed82bf2f8fe95f90b7504fcbbbf",
+          "statuses": {
+            "PASSED": 63
+          },
+          "solved": true,
+          "fixed": 8,
+          "stable": 55
+        }
+      ],
+      "tokens": {
+        "replies": [
+          13,
+          32,
+          186,
+          215,
+          503,
+          560,
+          423,
+          501,
+          59,
+          59,
+          49,
+          5
+        ],
+        "prompts": [
+          376,
+          452,
+          645,
+          896,
+          1175,
+          1743,
+          2367,
+          2853,
+          3417,
+          3540,
+          3663,
+          3776
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "incident_at": "2026-12-17T10:39:52+08:00",
+  "detected_at": "2026-12-17T10:40:35+08:00",
+  "stage": "zero main evaluation",
+  "failure": "SSH transport reset led to BrokenPipeError in local mile.run controller",
+  "queue_log": "logs/pool-v2-1-verified-v1-eval-queue-20261217T092918.log",
+  "queue_exit_code": 1,
+  "last_completed_group": {
+    "index": 21,
+    "task": "pallets__click-2788",
+    "seed": 826421
+  },
+  "failed_group": {
+    "index": 22,
+    "task": "textualize__rich-3067",
+    "seed": 826521
+  },
+  "partial_status": {
+    "completed_tasks": 22,
+    "attempts": 88,
+    "successes": 16,
+    "group_environment_errors": 0,
+    "failed_group_trace": "absent"
+  },
+  "original_artifacts_preserved": [
+    "runs/pool-v2-1-verified-v1-zero-main/events.jsonl",
+    "runs/pool-v2-1-verified-v1-zero-main/zero.json",
+    "runs/pool-v2-1-verified-v1-zero-main/worker.log",
+    "runs/pool-v2-1-verified-v1-zero-main/zero-000 through zero-021 gz traces"
+  ],
+  "remote_diagnosis_at": "2026-12-17T10:41:28+08:00",
+  "remote_worker": {
+    "pid": 38526,
+    "state": "S",
+    "wchan": "pipe_read",
+    "gpu_util_pct": 0,
+    "gpu_memory_mib": 14713,
+    "write_bytes": 12288
+  },
+  "termination": {
+    "attempted_guarded_signal": true,
+    "signal_sent": false,
+    "reason": "PID 38526 had exited before the guarded check at 10:44:02",
+    "gpu_lock": "free at 10:44:24",
+    "gpu_memory_mib": 0
+  },
+  "local_study_locks": "free after controller exit",
+  "recovery": {
+    "run": "runs/pool-v2-1-verified-v1-zero-main-resume-20261217t1045",
+    "settings_unchanged": true,
+    "checkpoint": "runs/pool-v2-1-verified-v1-zero/step-039",
+    "reused_completed_groups": 22,
+    "first_task": "textualize__rich-3067",
+    "seed": 826521,
+    "receipt": "results/pool-v2-1-verified-v1/eval-resume-20261217t1045.json"
+  }
+}

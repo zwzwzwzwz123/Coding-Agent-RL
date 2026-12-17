@@ -1,0 +1,24 @@
+{
+  "name": "swe-mile-next-psyclone",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-local/env/swe-mile-next-psyclone.json": "bd2edfd1359944631a9dcc8bf4fdd3e52bffc413ba26e96a3cb7327879ec57c1",
+    "results/pool-local/env/swe-mile-next-psyclone-wheels.json": "14d3d3722562e2713ca56d6c1ff0efd202556bf2d8fa27b867feebbd6be489a1",
+    "artifacts/pool-local/wheels/configparser-5.3.0-py3-none-any.whl": "b065779fd93c6bf4cee42202fa4351b4bb842e96a3fb469440e484517a49b9fa",
+    "artifacts/pool-local/wheels/fparser-0.0.16-py3-none-any.whl": "166c234b199e2936dcb5c71880b7f561f004e4356c017d5401c38b193f3f3161",
+    "artifacts/pool-local/wheels/graphviz-0.20.1-py3-none-any.whl": "587c58a223b51611c0cf461132da386edd896a029524ca61a1462b880bf97977",
+    "artifacts/pool-local/wheels/termcolor-2.1.0-py3-none-any.whl": "91dd04fdf661b89d7169cefd35f609b19ca931eb033687eaa647cef1ff177c49",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-local/fingerprints/swe-mile-next-psyclone.json": "08d6f6d743f9e5dcbafa435417fd61dfeb2b2fadced76e6e838ec29bad831f22"
+  },
+  "deps": {
+    "files": 21495,
+    "sha256": "c5285e987f6a5c8bac2dd9c22d28f6043bef28200589a0f0b097629ab113c368"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

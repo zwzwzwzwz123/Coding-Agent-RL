@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "asttokens==2.4.1",
+    "importlib-metadata==6.11.0",
+    "iso8601==2.1.0",
+    "simplejson==3.19.3",
+    "userpath==1.9.2",
+    "zipp==3.19.1"
+  ],
+  "wheels": {
+    "asttokens-2.4.1-py2.py3-none-any.whl": "051ed49c3dcae8913ea7cd08e46a606dba30b79993209636c4875bc1d637bc24",
+    "importlib_metadata-6.11.0-py3-none-any.whl": "f0afba6205ad8f8947c7d338b5342d5db2afbfd82f9cbef7879a9539cc12eb9b",
+    "iso8601-2.1.0-py3-none-any.whl": "aac4145c4dcb66ad8b648a02830f5e2ff6c24af20f4f482689be402db2429242",
+    "simplejson-3.19.3-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "f8efb03ca77bd7725dfacc9254df00d73e6f43013cf39bd37ef1a8ed0ebb5165",
+    "userpath-1.9.2-py3-none-any.whl": "2cbf01a23d655a1ff8fc166dfb78da1b641d1ceabf0fe5f970767d380b14e89d",
+    "zipp-3.19.1-py3-none-any.whl": "2828e64edb5386ea6a52e7ba7cdb17bb30a73a858f5eb6eb93d8d36f5ea26091"
+  }
+}

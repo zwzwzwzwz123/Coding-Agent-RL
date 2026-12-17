@@ -1,0 +1,26 @@
+{
+  "parent": "swe-mile-next-v2-lite",
+  "parent_sha256": "9c0c8f751cf0d6c0e1c85feaf221ceb4fa9543039cb992bc525e6347d1fd25b9",
+  "pins": [
+    "annotated-types==0.6.0",
+    "anyio==4.6.2.post1",
+    "black==23.12.1",
+    "h11==0.14.0",
+    "httpcore==1.0.7",
+    "httpx==0.27.2",
+    "mypy-extensions==1.0.0",
+    "pydantic-core==2.16.3",
+    "pydantic==2.6.4"
+  ],
+  "wheels": {
+    "annotated_types-0.6.0-py3-none-any.whl": "0641064de18ba7a25dee8f96403ebc39113d0cb953a01429249d5c7564666a43",
+    "anyio-4.6.2.post1-py3-none-any.whl": "6d170c36fba3bdd840c73d3868c1e777e33676a69c3a72cf0a0d5d6d8009b61d",
+    "black-23.12.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "a920b569dc6b3472513ba6ddea21f440d4b4c699494d2e972a1753cdc25df7b0",
+    "h11-0.14.0-py3-none-any.whl": "e3fe4ac4b851c468cc8363d500db52c2ead036020723024a109d37346efaa761",
+    "httpcore-1.0.7-py3-none-any.whl": "a3fff8f43dc260d5bd363d9f9cf1830fa3a458b332856f34282de498ed420edd",
+    "httpx-0.27.2-py3-none-any.whl": "7bb2708e112d8fdd7829cd4243970f0c223274051cb35ee80c03301ee29a3df0",
+    "mypy_extensions-1.0.0-py3-none-any.whl": "4392f6c0eb8a5668a69e23d168ffa70f0be9ccfd32b5cc2d26a34ae5b844552d",
+    "pydantic_core-2.16.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "fc4ad7f7ee1a13d9cb49d8198cd7d7e3aa93e425f371a68235f784e99741561f",
+    "pydantic-2.6.4-py3-none-any.whl": "cc46fce86607580867bdc3361ad462bab9c222ef042d3da86f2fb333e1d916c5"
+  }
+}

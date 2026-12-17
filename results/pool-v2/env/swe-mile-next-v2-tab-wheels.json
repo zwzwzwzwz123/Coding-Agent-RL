@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "chardet==5.2.0",
+    "ijson==3.2.3"
+  ],
+  "wheels": {
+    "chardet-5.2.0-py3-none-any.whl": "e1cf59446890a00105fe7b7912492ea04b6e6f06d4b742b2c788469e34c82970",
+    "ijson-3.2.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "545a30b3659df2a3481593d30d60491d1594bc8005f99600e1bba647bb44cbb5"
+  }
+}

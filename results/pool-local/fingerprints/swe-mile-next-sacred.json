@@ -1,0 +1,17 @@
+{
+  "packages": "results/pool-local/env/swe-mile-next-sacred.json",
+  "packages_sha256": "94d18f939eee7ffc5a4416820e740ed708885a047da84d74915090e8acdb3d66",
+  "wheel_locks": {
+    "results/pool-local/env/swe-mile-next-sacred-wheels.json": "6102cc6cf35160cab424401ef0d6c8362162718553eca321c3869c7fee02b660",
+    "results/pool-local/env/swe-mile-next-light2-wheels.json": "4e7c6cc0d88d56b2200009789aef03ce97c5ea54549dd4c99c2e0911741bd236",
+    "results/pool-local/env/swe-mile-next-util1-wheels.json": "9a196f66e58a59c274ef22d2970082318ae7825d7da0d467c3f1b92a8f812344"
+  },
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "deps": {
+    "files": 22010,
+    "sha256": "d653013b4e553cb72edb22ca2a0a01542bc279a450dc8973b38005dae39c51fe"
+  }
+}

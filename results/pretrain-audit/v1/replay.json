@@ -1,0 +1,2002 @@
+{
+  "full": {
+    "groups": 84,
+    "tasks": 60,
+    "attempts": 504,
+    "steps": 6018,
+    "probes": 578,
+    "categories": {
+      "complete": 463,
+      "model_syntax": 33,
+      "infrastructure": 0,
+      "unknown": 8
+    },
+    "solved_by_category": {
+      "complete": 62,
+      "unknown": 1,
+      "model_syntax": 4
+    },
+    "categories_in_historical_mixed": {
+      "complete": 125,
+      "unknown": 2,
+      "model_syntax": 23
+    },
+    "lost_updates_with_only_intermediate_gaps": 5,
+    "rejected_successes": 1,
+    "rejected_failures": 7,
+    "unknown_with_syntax": 1,
+    "damaged": 41,
+    "recovered_collection": 16,
+    "recovered_solved": 5,
+    "recovered_admitted": 13,
+    "recovered_solved_admitted": 4,
+    "syntax_terminal_admitted": 20,
+    "bad_probes": 73,
+    "exceptions": {
+      "TypeError": 1,
+      "SyntaxError": 37,
+      "IndentationError": 20,
+      "NameError": 9,
+      "ImportError": 2,
+      "AttributeError": 4
+    },
+    "missing_by_evidence": {
+      "unattributed_abort": 16,
+      "model_syntax": 57
+    },
+    "affected_updates": 17,
+    "policies": {
+      "historical": {
+        "available": 504,
+        "admitted": 504,
+        "groups": 84,
+        "discarded": 0,
+        "dispositions": {
+          "mixed": 25,
+          "hard": 58,
+          "easy": 1
+        },
+        "sizes": {
+          "6": 84
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": null,
+        "mixed_attempts": 150,
+        "mixed_tokens": 93247,
+        "mixed_successes": 61,
+        "backward_tokens": 27513,
+        "nonzero_tokens": 93247,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.25
+      },
+      "strict_v2": {
+        "available": 318,
+        "admitted": 318,
+        "groups": 53,
+        "discarded": 31,
+        "dispositions": {
+          "insufficient_valid": 31,
+          "hard": 44,
+          "easy": 1,
+          "mixed": 8
+        },
+        "sizes": {
+          "0": 31,
+          "6": 53
+        },
+        "mixed": 8,
+        "binary_mixed": 8,
+        "independent": 8,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 0,
+        "mixed_attempts": 48,
+        "mixed_tokens": 29952,
+        "mixed_successes": 18,
+        "backward_tokens": 10251,
+        "nonzero_tokens": 29952,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.25
+      },
+      "complete_only": {
+        "available": 463,
+        "admitted": 433,
+        "groups": 76,
+        "discarded": 8,
+        "dispositions": {
+          "mixed": 18,
+          "insufficient_valid": 8,
+          "hard": 56,
+          "easy": 2
+        },
+        "sizes": {
+          "3": 2,
+          "4": 6,
+          "5": 23,
+          "6": 53
+        },
+        "mixed": 18,
+        "binary_mixed": 18,
+        "independent": 12,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "mpmath__mpmath-854",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137"
+        ],
+        "recovered": 10,
+        "mixed_attempts": 98,
+        "mixed_tokens": 57868,
+        "mixed_successes": 40,
+        "backward_tokens": 18204,
+        "nonzero_tokens": 57868,
+        "changed_baseline": 10,
+        "max_abs_advantage": 1.25
+      },
+      "intermediate_only": {
+        "available": 476,
+        "admitted": 461,
+        "groups": 80,
+        "discarded": 4,
+        "dispositions": {
+          "mixed": 21,
+          "hard": 57,
+          "easy": 2,
+          "insufficient_valid": 4
+        },
+        "sizes": {
+          "3": 1,
+          "4": 3,
+          "5": 19,
+          "6": 61
+        },
+        "mixed": 21,
+        "binary_mixed": 21,
+        "independent": 14,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-854",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 117,
+        "mixed_tokens": 70301,
+        "mixed_successes": 50,
+        "backward_tokens": 23471,
+        "nonzero_tokens": 70301,
+        "changed_baseline": 9,
+        "max_abs_advantage": 1.25
+      },
+      "verified": {
+        "available": 496,
+        "admitted": 496,
+        "groups": 84,
+        "discarded": 0,
+        "dispositions": {
+          "mixed": 25,
+          "hard": 58,
+          "easy": 1
+        },
+        "sizes": {
+          "5": 8,
+          "6": 76
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 148,
+        "mixed_tokens": 92254,
+        "mixed_successes": 60,
+        "backward_tokens": 27186,
+        "nonzero_tokens": 92254,
+        "changed_baseline": 2,
+        "max_abs_advantage": 1.25
+      },
+      "verified_min4": {
+        "available": 496,
+        "admitted": 496,
+        "groups": 84,
+        "discarded": 0,
+        "dispositions": {
+          "mixed": 25,
+          "hard": 58,
+          "easy": 1
+        },
+        "sizes": {
+          "5": 8,
+          "6": 76
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 148,
+        "mixed_tokens": 92254,
+        "mixed_successes": 60,
+        "backward_tokens": 27186,
+        "nonzero_tokens": 92254,
+        "changed_baseline": 2,
+        "max_abs_advantage": 1.25
+      },
+      "verified_min6": {
+        "available": 496,
+        "admitted": 456,
+        "groups": 76,
+        "discarded": 8,
+        "dispositions": {
+          "insufficient_valid": 8,
+          "mixed": 23,
+          "hard": 52,
+          "easy": 1
+        },
+        "sizes": {
+          "5": 8,
+          "6": 76
+        },
+        "mixed": 23,
+        "binary_mixed": 23,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 15,
+        "mixed_attempts": 138,
+        "mixed_tokens": 87922,
+        "mixed_successes": 54,
+        "backward_tokens": 26043,
+        "nonzero_tokens": 87922,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.25
+      },
+      "verified_with_identities": {
+        "available": 485,
+        "admitted": 485,
+        "groups": 82,
+        "discarded": 2,
+        "dispositions": {
+          "mixed": 25,
+          "hard": 56,
+          "identity_quarantine": 2,
+          "easy": 1
+        },
+        "sizes": {
+          "0": 2,
+          "5": 7,
+          "6": 75
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 148,
+        "mixed_tokens": 92254,
+        "mixed_successes": 60,
+        "backward_tokens": 27186,
+        "nonzero_tokens": 92254,
+        "changed_baseline": 2,
+        "max_abs_advantage": 1.25
+      }
+    },
+    "optimizer_steps": 50,
+    "max_abs_error": {
+      "first_epoch_loss": 1.0570486930205902e-08,
+      "nav": 0.0,
+      "veri": 0.0,
+      "delta": 2.7755575615628914e-17,
+      "fmt": 0.0,
+      "telescope": 2.7755575615628914e-17,
+      "backward": 1.474514954580286e-17,
+      "process": 2.7755575615628914e-17,
+      "reward": 0.0,
+      "retained_reward": 0.0,
+      "upstream_nav": 0.0,
+      "upstream_veri": 0.0,
+      "upstream_delta": 0.0,
+      "upstream_fmt": 0.0,
+      "upstream_backward": 0.0,
+      "upstream_process": 0.0,
+      "rloo": 1.1102230246251565e-16,
+      "advantage": 2.220446049250313e-16,
+      "rloo_sum": 3.191891195797325e-16,
+      "token_mass": 0.0,
+      "recorded_rloo": 0.0,
+      "recorded_advantage": 0.0
+    },
+    "events_with_environment_error": 0
+  },
+  "zero": {
+    "groups": 84,
+    "tasks": 60,
+    "attempts": 504,
+    "steps": 5774,
+    "probes": 597,
+    "categories": {
+      "complete": 463,
+      "model_syntax": 30,
+      "infrastructure": 0,
+      "unknown": 11
+    },
+    "solved_by_category": {
+      "complete": 65,
+      "unknown": 2,
+      "model_syntax": 1
+    },
+    "categories_in_historical_mixed": {
+      "complete": 128,
+      "unknown": 4,
+      "model_syntax": 12
+    },
+    "lost_updates_with_only_intermediate_gaps": 7,
+    "rejected_successes": 2,
+    "rejected_failures": 9,
+    "unknown_with_syntax": 1,
+    "damaged": 41,
+    "recovered_collection": 21,
+    "recovered_solved": 3,
+    "recovered_admitted": 14,
+    "recovered_solved_admitted": 1,
+    "syntax_terminal_admitted": 16,
+    "bad_probes": 65,
+    "exceptions": {
+      "TypeError": 1,
+      "SyntaxError": 27,
+      "IndentationError": 21,
+      "AttributeError": 6,
+      "NameError": 5,
+      "KeyError": 3,
+      "UnboundLocalError": 1,
+      "TransformerProcessingError": 1
+    },
+    "missing_by_evidence": {
+      "unattributed_abort": 17,
+      "model_syntax": 48
+    },
+    "affected_updates": 13,
+    "policies": {
+      "historical": {
+        "available": 504,
+        "admitted": 504,
+        "groups": 84,
+        "discarded": 0,
+        "dispositions": {
+          "mixed": 24,
+          "hard": 58,
+          "easy": 2
+        },
+        "sizes": {
+          "6": 84
+        },
+        "mixed": 24,
+        "binary_mixed": 24,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": null,
+        "mixed_attempts": 144,
+        "mixed_tokens": 97122,
+        "mixed_successes": 56,
+        "backward_tokens": 0,
+        "nonzero_tokens": 96824,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "strict_v2": {
+        "available": 318,
+        "admitted": 318,
+        "groups": 53,
+        "discarded": 31,
+        "dispositions": {
+          "insufficient_valid": 31,
+          "hard": 40,
+          "easy": 2,
+          "mixed": 11
+        },
+        "sizes": {
+          "0": 31,
+          "6": 53
+        },
+        "mixed": 11,
+        "binary_mixed": 11,
+        "independent": 9,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137"
+        ],
+        "recovered": 0,
+        "mixed_attempts": 66,
+        "mixed_tokens": 44251,
+        "mixed_successes": 26,
+        "backward_tokens": 0,
+        "nonzero_tokens": 44251,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "complete_only": {
+        "available": 463,
+        "admitted": 423,
+        "groups": 74,
+        "discarded": 10,
+        "dispositions": {
+          "mixed": 21,
+          "hard": 51,
+          "easy": 2,
+          "insufficient_valid": 10
+        },
+        "sizes": {
+          "4": 10,
+          "5": 21,
+          "6": 53
+        },
+        "mixed": 21,
+        "binary_mixed": 21,
+        "independent": 14,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 10,
+        "mixed_attempts": 116,
+        "mixed_tokens": 71321,
+        "mixed_successes": 49,
+        "backward_tokens": 0,
+        "nonzero_tokens": 71110,
+        "changed_baseline": 10,
+        "max_abs_advantage": 1.25
+      },
+      "intermediate_only": {
+        "available": 477,
+        "admitted": 457,
+        "groups": 79,
+        "discarded": 5,
+        "dispositions": {
+          "mixed": 24,
+          "hard": 53,
+          "easy": 2,
+          "insufficient_valid": 5
+        },
+        "sizes": {
+          "4": 5,
+          "5": 17,
+          "6": 62
+        },
+        "mixed": 24,
+        "binary_mixed": 24,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 134,
+        "mixed_tokens": 82579,
+        "mixed_successes": 54,
+        "backward_tokens": 0,
+        "nonzero_tokens": 82300,
+        "changed_baseline": 10,
+        "max_abs_advantage": 1.25
+      },
+      "verified": {
+        "available": 493,
+        "admitted": 485,
+        "groups": 82,
+        "discarded": 2,
+        "dispositions": {
+          "mixed": 24,
+          "hard": 56,
+          "easy": 2,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 7,
+          "6": 75
+        },
+        "mixed": 24,
+        "binary_mixed": 24,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 140,
+        "mixed_tokens": 91700,
+        "mixed_successes": 54,
+        "backward_tokens": 0,
+        "nonzero_tokens": 91391,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      },
+      "verified_min4": {
+        "available": 493,
+        "admitted": 493,
+        "groups": 84,
+        "discarded": 0,
+        "dispositions": {
+          "mixed": 24,
+          "hard": 58,
+          "easy": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 7,
+          "6": 75
+        },
+        "mixed": 24,
+        "binary_mixed": 24,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 140,
+        "mixed_tokens": 91700,
+        "mixed_successes": 54,
+        "backward_tokens": 0,
+        "nonzero_tokens": 91391,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      },
+      "verified_min6": {
+        "available": 493,
+        "admitted": 450,
+        "groups": 75,
+        "discarded": 9,
+        "dispositions": {
+          "insufficient_valid": 9,
+          "mixed": 20,
+          "hard": 53,
+          "easy": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 7,
+          "6": 75
+        },
+        "mixed": 20,
+        "binary_mixed": 20,
+        "independent": 13,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 9,
+        "mixed_attempts": 120,
+        "mixed_tokens": 77485,
+        "mixed_successes": 46,
+        "backward_tokens": 0,
+        "nonzero_tokens": 77187,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "verified_with_identities": {
+        "available": 481,
+        "admitted": 473,
+        "groups": 80,
+        "discarded": 4,
+        "dispositions": {
+          "mixed": 24,
+          "hard": 54,
+          "identity_quarantine": 2,
+          "easy": 2,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "0": 2,
+          "4": 2,
+          "5": 7,
+          "6": 73
+        },
+        "mixed": 24,
+        "binary_mixed": 24,
+        "independent": 15,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 140,
+        "mixed_tokens": 91700,
+        "mixed_successes": 54,
+        "backward_tokens": 0,
+        "nonzero_tokens": 91391,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      }
+    },
+    "optimizer_steps": 48,
+    "max_abs_error": {
+      "first_epoch_loss": 2.5565101674507318e-08,
+      "nav": 0.0,
+      "veri": 0.0,
+      "delta": 2.7755575615628914e-17,
+      "fmt": 0.0,
+      "telescope": 1.3877787807814457e-17,
+      "backward": 0.0,
+      "process": 2.7755575615628914e-17,
+      "reward": 0.0,
+      "retained_reward": 0.0,
+      "upstream_nav": 0.0,
+      "upstream_veri": 0.0,
+      "upstream_delta": 0.0,
+      "upstream_fmt": 0.0,
+      "upstream_backward": 0.0,
+      "upstream_process": 0.0,
+      "rloo": 1.1102230246251565e-16,
+      "advantage": 2.220446049250313e-16,
+      "rloo_sum": 2.220446049250313e-16,
+      "token_mass": 0.0,
+      "recorded_rloo": 0.0,
+      "recorded_advantage": 0.0
+    },
+    "events_with_environment_error": 0
+  },
+  "pooled": {
+    "groups": 168,
+    "tasks": 60,
+    "attempts": 1008,
+    "steps": 11792,
+    "probes": 1175,
+    "categories": {
+      "complete": 926,
+      "model_syntax": 63,
+      "infrastructure": 0,
+      "unknown": 19
+    },
+    "solved_by_category": {
+      "complete": 127,
+      "unknown": 3,
+      "model_syntax": 5
+    },
+    "categories_in_historical_mixed": {
+      "complete": 253,
+      "unknown": 6,
+      "model_syntax": 35
+    },
+    "lost_updates_with_only_intermediate_gaps": 12,
+    "rejected_successes": 3,
+    "rejected_failures": 16,
+    "unknown_with_syntax": 2,
+    "damaged": 82,
+    "recovered_collection": 37,
+    "recovered_solved": 8,
+    "recovered_admitted": 27,
+    "recovered_solved_admitted": 5,
+    "syntax_terminal_admitted": 36,
+    "bad_probes": 138,
+    "exceptions": {
+      "TypeError": 2,
+      "SyntaxError": 64,
+      "IndentationError": 41,
+      "NameError": 14,
+      "ImportError": 2,
+      "AttributeError": 10,
+      "KeyError": 3,
+      "UnboundLocalError": 1,
+      "TransformerProcessingError": 1
+    },
+    "missing_by_evidence": {
+      "unattributed_abort": 33,
+      "model_syntax": 105
+    },
+    "affected_updates": 30,
+    "policies": {
+      "historical": {
+        "available": 1008,
+        "admitted": 1008,
+        "groups": 168,
+        "discarded": 0,
+        "dispositions": {
+          "mixed": 49,
+          "hard": 116,
+          "easy": 3
+        },
+        "sizes": {
+          "6": 168
+        },
+        "mixed": 49,
+        "binary_mixed": 49,
+        "independent": 17,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": null,
+        "mixed_attempts": 294,
+        "mixed_tokens": 190369,
+        "mixed_successes": 117,
+        "backward_tokens": 27513,
+        "nonzero_tokens": 190071,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.25
+      },
+      "strict_v2": {
+        "available": 636,
+        "admitted": 636,
+        "groups": 106,
+        "discarded": 62,
+        "dispositions": {
+          "insufficient_valid": 62,
+          "hard": 84,
+          "easy": 3,
+          "mixed": 19
+        },
+        "sizes": {
+          "0": 62,
+          "6": 106
+        },
+        "mixed": 19,
+        "binary_mixed": 19,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137"
+        ],
+        "recovered": 0,
+        "mixed_attempts": 114,
+        "mixed_tokens": 74203,
+        "mixed_successes": 44,
+        "backward_tokens": 10251,
+        "nonzero_tokens": 74203,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.25
+      },
+      "complete_only": {
+        "available": 926,
+        "admitted": 856,
+        "groups": 150,
+        "discarded": 18,
+        "dispositions": {
+          "mixed": 39,
+          "insufficient_valid": 18,
+          "hard": 107,
+          "easy": 4
+        },
+        "sizes": {
+          "3": 2,
+          "4": 16,
+          "5": 44,
+          "6": 106
+        },
+        "mixed": 39,
+        "binary_mixed": 39,
+        "independent": 16,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 20,
+        "mixed_attempts": 214,
+        "mixed_tokens": 129189,
+        "mixed_successes": 89,
+        "backward_tokens": 18204,
+        "nonzero_tokens": 128978,
+        "changed_baseline": 20,
+        "max_abs_advantage": 1.25
+      },
+      "intermediate_only": {
+        "available": 953,
+        "admitted": 918,
+        "groups": 159,
+        "discarded": 9,
+        "dispositions": {
+          "mixed": 45,
+          "hard": 110,
+          "easy": 4,
+          "insufficient_valid": 9
+        },
+        "sizes": {
+          "3": 1,
+          "4": 8,
+          "5": 36,
+          "6": 123
+        },
+        "mixed": 45,
+        "binary_mixed": 45,
+        "independent": 17,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 26,
+        "mixed_attempts": 251,
+        "mixed_tokens": 152880,
+        "mixed_successes": 104,
+        "backward_tokens": 23471,
+        "nonzero_tokens": 152601,
+        "changed_baseline": 19,
+        "max_abs_advantage": 1.25
+      },
+      "verified": {
+        "available": 989,
+        "admitted": 981,
+        "groups": 166,
+        "discarded": 2,
+        "dispositions": {
+          "mixed": 49,
+          "hard": 114,
+          "easy": 3,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 15,
+          "6": 151
+        },
+        "mixed": 49,
+        "binary_mixed": 49,
+        "independent": 17,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 30,
+        "mixed_attempts": 288,
+        "mixed_tokens": 183954,
+        "mixed_successes": 114,
+        "backward_tokens": 27186,
+        "nonzero_tokens": 183645,
+        "changed_baseline": 6,
+        "max_abs_advantage": 1.25
+      },
+      "verified_min4": {
+        "available": 989,
+        "admitted": 989,
+        "groups": 168,
+        "discarded": 0,
+        "dispositions": {
+          "mixed": 49,
+          "hard": 116,
+          "easy": 3
+        },
+        "sizes": {
+          "4": 2,
+          "5": 15,
+          "6": 151
+        },
+        "mixed": 49,
+        "binary_mixed": 49,
+        "independent": 17,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 30,
+        "mixed_attempts": 288,
+        "mixed_tokens": 183954,
+        "mixed_successes": 114,
+        "backward_tokens": 27186,
+        "nonzero_tokens": 183645,
+        "changed_baseline": 6,
+        "max_abs_advantage": 1.25
+      },
+      "verified_min6": {
+        "available": 989,
+        "admitted": 906,
+        "groups": 151,
+        "discarded": 17,
+        "dispositions": {
+          "insufficient_valid": 17,
+          "mixed": 43,
+          "hard": 105,
+          "easy": 3
+        },
+        "sizes": {
+          "4": 2,
+          "5": 15,
+          "6": 151
+        },
+        "mixed": 43,
+        "binary_mixed": 43,
+        "independent": 17,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 24,
+        "mixed_attempts": 258,
+        "mixed_tokens": 165407,
+        "mixed_successes": 100,
+        "backward_tokens": 26043,
+        "nonzero_tokens": 165109,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.25
+      },
+      "verified_with_identities": {
+        "available": 966,
+        "admitted": 958,
+        "groups": 162,
+        "discarded": 6,
+        "dispositions": {
+          "mixed": 49,
+          "hard": 110,
+          "identity_quarantine": 4,
+          "easy": 3,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "0": 4,
+          "4": 2,
+          "5": 14,
+          "6": 148
+        },
+        "mixed": 49,
+        "binary_mixed": 49,
+        "independent": 17,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "kayak__pypika-112",
+          "kayak__pypika-96",
+          "laspy__laspy-289",
+          "more-itertools__more-itertools-412",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963",
+          "slackapi__python-slack-sdk-1137",
+          "wtforms__wtforms-808"
+        ],
+        "recovered": 30,
+        "mixed_attempts": 288,
+        "mixed_tokens": 183954,
+        "mixed_successes": 114,
+        "backward_tokens": 27186,
+        "nonzero_tokens": 183645,
+        "changed_baseline": 6,
+        "max_abs_advantage": 1.25
+      }
+    }
+  },
+  "common_subset": {
+    "groups": 74,
+    "tasks": 24,
+    "attempts": 444,
+    "steps": 5121,
+    "probes": 543,
+    "categories": {
+      "complete": 406,
+      "model_syntax": 28,
+      "infrastructure": 0,
+      "unknown": 10
+    },
+    "solved_by_category": {
+      "complete": 52,
+      "unknown": 1
+    },
+    "categories_in_historical_mixed": {
+      "complete": 153,
+      "model_syntax": 17,
+      "unknown": 4
+    },
+    "lost_updates_with_only_intermediate_gaps": 6,
+    "rejected_successes": 1,
+    "rejected_failures": 9,
+    "unknown_with_syntax": 1,
+    "damaged": 38,
+    "recovered_collection": 18,
+    "recovered_solved": 1,
+    "recovered_admitted": 11,
+    "recovered_solved_admitted": 0,
+    "syntax_terminal_admitted": 17,
+    "bad_probes": 66,
+    "exceptions": {
+      "SyntaxError": 21,
+      "IndentationError": 25,
+      "NameError": 6,
+      "AttributeError": 10,
+      "KeyError": 3,
+      "TransformerProcessingError": 1
+    },
+    "missing_by_evidence": {
+      "model_syntax": 46,
+      "unattributed_abort": 20
+    },
+    "affected_updates": 17,
+    "policies": {
+      "historical": {
+        "available": 444,
+        "admitted": 444,
+        "groups": 74,
+        "discarded": 0,
+        "dispositions": {
+          "hard": 45,
+          "mixed": 29
+        },
+        "sizes": {
+          "6": 74
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": null,
+        "mixed_attempts": 174,
+        "mixed_tokens": 127087,
+        "mixed_successes": 53,
+        "backward_tokens": 17141,
+        "nonzero_tokens": 126857,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "strict_v2": {
+        "available": 258,
+        "admitted": 258,
+        "groups": 43,
+        "discarded": 31,
+        "dispositions": {
+          "hard": 31,
+          "insufficient_valid": 31,
+          "mixed": 12
+        },
+        "sizes": {
+          "0": 31,
+          "6": 43
+        },
+        "mixed": 12,
+        "binary_mixed": 12,
+        "independent": 7,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 0,
+        "mixed_attempts": 72,
+        "mixed_tokens": 53970,
+        "mixed_successes": 21,
+        "backward_tokens": 8143,
+        "nonzero_tokens": 53970,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "complete_only": {
+        "available": 406,
+        "admitted": 383,
+        "groups": 68,
+        "discarded": 6,
+        "dispositions": {
+          "hard": 42,
+          "mixed": 25,
+          "insufficient_valid": 6,
+          "easy": 1
+        },
+        "sizes": {
+          "3": 1,
+          "4": 5,
+          "5": 25,
+          "6": 43
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 10,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 137,
+        "mixed_tokens": 96152,
+        "mixed_successes": 42,
+        "backward_tokens": 14730,
+        "nonzero_tokens": 96152,
+        "changed_baseline": 13,
+        "max_abs_advantage": 1.2
+      },
+      "intermediate_only": {
+        "available": 417,
+        "admitted": 406,
+        "groups": 71,
+        "discarded": 3,
+        "dispositions": {
+          "hard": 43,
+          "mixed": 27,
+          "insufficient_valid": 3,
+          "easy": 1
+        },
+        "sizes": {
+          "3": 1,
+          "4": 2,
+          "5": 20,
+          "6": 51
+        },
+        "mixed": 27,
+        "binary_mixed": 27,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 15,
+        "mixed_attempts": 150,
+        "mixed_tokens": 107328,
+        "mixed_successes": 45,
+        "backward_tokens": 15267,
+        "nonzero_tokens": 107328,
+        "changed_baseline": 12,
+        "max_abs_advantage": 1.2
+      },
+      "verified": {
+        "available": 434,
+        "admitted": 426,
+        "groups": 72,
+        "discarded": 2,
+        "dispositions": {
+          "hard": 43,
+          "mixed": 29,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 66
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 170,
+        "mixed_tokens": 121648,
+        "mixed_successes": 52,
+        "backward_tokens": 17128,
+        "nonzero_tokens": 121418,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      },
+      "verified_min4": {
+        "available": 434,
+        "admitted": 434,
+        "groups": 74,
+        "discarded": 0,
+        "dispositions": {
+          "hard": 45,
+          "mixed": 29
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 66
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 170,
+        "mixed_tokens": 121648,
+        "mixed_successes": 52,
+        "backward_tokens": 17128,
+        "nonzero_tokens": 121418,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      },
+      "verified_min6": {
+        "available": 434,
+        "admitted": 396,
+        "groups": 66,
+        "discarded": 8,
+        "dispositions": {
+          "hard": 41,
+          "mixed": 25,
+          "insufficient_valid": 8
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 66
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 150,
+        "mixed_tokens": 105861,
+        "mixed_successes": 46,
+        "backward_tokens": 16510,
+        "nonzero_tokens": 105631,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "verified_with_identities": {
+        "available": 434,
+        "admitted": 426,
+        "groups": 72,
+        "discarded": 2,
+        "dispositions": {
+          "hard": 43,
+          "mixed": 29,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 66
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 170,
+        "mixed_tokens": 121648,
+        "mixed_successes": 52,
+        "backward_tokens": 17128,
+        "nonzero_tokens": 121418,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      }
+    }
+  },
+  "v2_common_subset": {
+    "groups": 68,
+    "tasks": 21,
+    "attempts": 408,
+    "steps": 4637,
+    "probes": 488,
+    "categories": {
+      "complete": 372,
+      "model_syntax": 26,
+      "infrastructure": 0,
+      "unknown": 10
+    },
+    "solved_by_category": {
+      "complete": 52,
+      "unknown": 1
+    },
+    "categories_in_historical_mixed": {
+      "complete": 153,
+      "model_syntax": 17,
+      "unknown": 4
+    },
+    "lost_updates_with_only_intermediate_gaps": 6,
+    "rejected_successes": 1,
+    "rejected_failures": 9,
+    "unknown_with_syntax": 1,
+    "damaged": 36,
+    "recovered_collection": 17,
+    "recovered_solved": 1,
+    "recovered_admitted": 10,
+    "recovered_solved_admitted": 0,
+    "syntax_terminal_admitted": 16,
+    "bad_probes": 64,
+    "exceptions": {
+      "SyntaxError": 20,
+      "IndentationError": 24,
+      "NameError": 6,
+      "AttributeError": 10,
+      "KeyError": 3,
+      "TransformerProcessingError": 1
+    },
+    "missing_by_evidence": {
+      "model_syntax": 44,
+      "unattributed_abort": 20
+    },
+    "affected_updates": 17,
+    "policies": {
+      "historical": {
+        "available": 408,
+        "admitted": 408,
+        "groups": 68,
+        "discarded": 0,
+        "dispositions": {
+          "hard": 39,
+          "mixed": 29
+        },
+        "sizes": {
+          "6": 68
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": null,
+        "mixed_attempts": 174,
+        "mixed_tokens": 127087,
+        "mixed_successes": 53,
+        "backward_tokens": 17141,
+        "nonzero_tokens": 126857,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "strict_v2": {
+        "available": 234,
+        "admitted": 234,
+        "groups": 39,
+        "discarded": 29,
+        "dispositions": {
+          "hard": 27,
+          "insufficient_valid": 29,
+          "mixed": 12
+        },
+        "sizes": {
+          "0": 29,
+          "6": 39
+        },
+        "mixed": 12,
+        "binary_mixed": 12,
+        "independent": 7,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 0,
+        "mixed_attempts": 72,
+        "mixed_tokens": 53970,
+        "mixed_successes": 21,
+        "backward_tokens": 8143,
+        "nonzero_tokens": 53970,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "complete_only": {
+        "available": 372,
+        "admitted": 349,
+        "groups": 62,
+        "discarded": 6,
+        "dispositions": {
+          "hard": 36,
+          "mixed": 25,
+          "insufficient_valid": 6,
+          "easy": 1
+        },
+        "sizes": {
+          "3": 1,
+          "4": 5,
+          "5": 23,
+          "6": 39
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 10,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 137,
+        "mixed_tokens": 96152,
+        "mixed_successes": 42,
+        "backward_tokens": 14730,
+        "nonzero_tokens": 96152,
+        "changed_baseline": 13,
+        "max_abs_advantage": 1.2
+      },
+      "intermediate_only": {
+        "available": 382,
+        "admitted": 371,
+        "groups": 65,
+        "discarded": 3,
+        "dispositions": {
+          "hard": 37,
+          "mixed": 27,
+          "insufficient_valid": 3,
+          "easy": 1
+        },
+        "sizes": {
+          "3": 1,
+          "4": 2,
+          "5": 19,
+          "6": 46
+        },
+        "mixed": 27,
+        "binary_mixed": 27,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 15,
+        "mixed_attempts": 150,
+        "mixed_tokens": 107328,
+        "mixed_successes": 45,
+        "backward_tokens": 15267,
+        "nonzero_tokens": 107328,
+        "changed_baseline": 12,
+        "max_abs_advantage": 1.2
+      },
+      "verified": {
+        "available": 398,
+        "admitted": 390,
+        "groups": 66,
+        "discarded": 2,
+        "dispositions": {
+          "hard": 37,
+          "mixed": 29,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 60
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 170,
+        "mixed_tokens": 121648,
+        "mixed_successes": 52,
+        "backward_tokens": 17128,
+        "nonzero_tokens": 121418,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      },
+      "verified_min4": {
+        "available": 398,
+        "admitted": 398,
+        "groups": 68,
+        "discarded": 0,
+        "dispositions": {
+          "hard": 39,
+          "mixed": 29
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 60
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 170,
+        "mixed_tokens": 121648,
+        "mixed_successes": 52,
+        "backward_tokens": 17128,
+        "nonzero_tokens": 121418,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      },
+      "verified_min6": {
+        "available": 398,
+        "admitted": 360,
+        "groups": 60,
+        "discarded": 8,
+        "dispositions": {
+          "hard": 35,
+          "mixed": 25,
+          "insufficient_valid": 8
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 60
+        },
+        "mixed": 25,
+        "binary_mixed": 25,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 13,
+        "mixed_attempts": 150,
+        "mixed_tokens": 105861,
+        "mixed_successes": 46,
+        "backward_tokens": 16510,
+        "nonzero_tokens": 105631,
+        "changed_baseline": 0,
+        "max_abs_advantage": 1.2
+      },
+      "verified_with_identities": {
+        "available": 398,
+        "admitted": 390,
+        "groups": 66,
+        "discarded": 2,
+        "dispositions": {
+          "hard": 37,
+          "mixed": 29,
+          "insufficient_valid": 2
+        },
+        "sizes": {
+          "4": 2,
+          "5": 6,
+          "6": 60
+        },
+        "mixed": 29,
+        "binary_mixed": 29,
+        "independent": 11,
+        "task_ids": [
+          "alteryx__woodwork-1557",
+          "amaranth-lang__amaranth-1135",
+          "amaranth-lang__amaranth-1434",
+          "amaranth-lang__amaranth-806",
+          "asottile__add-trailing-comma-178",
+          "mpmath__mpmath-713",
+          "mpmath__mpmath-854",
+          "pyomo__pyomo-2504",
+          "sdv-dev__rdt-640",
+          "sdv-dev__rdt-776",
+          "sdv-dev__rdt-963"
+        ],
+        "recovered": 17,
+        "mixed_attempts": 170,
+        "mixed_tokens": 121648,
+        "mixed_successes": 52,
+        "backward_tokens": 17128,
+        "nonzero_tokens": 121418,
+        "changed_baseline": 4,
+        "max_abs_advantage": 1.2
+      }
+    }
+  },
+  "protocol": {
+    "version": "verified-v1",
+    "minimum": 5,
+    "k": 6,
+    "historical_only": true,
+    "model_calls": 0,
+    "collection_source": "logged train probes; verified syntax in isolated Python 3.10",
+    "v2_lock": "4da7ac458b97f3f8a4c8c02ac56908e2c7d25bbe8d8ec3576d3b7cf98273df2a",
+    "release": "202a988f26f02bf9ec1572480d10497f46816fe3306e16b3b052174539340a1c",
+    "common": "v2.1",
+    "identity_task_exclusions": [
+      "pypa__packaging-499"
+    ]
+  }
+}

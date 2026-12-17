@@ -1,0 +1,20 @@
+{
+  "label": "pfp4",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-pfp3",
+  "rows": [
+    {
+      "id": "d0c-s4vage__pfp-126",
+      "repo": "d0c-s4vage/pfp",
+      "base_commit": "56eaea92963d594ec6652e184527f0ea73338192",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "d0c-s4vage__pfp-121",
+      "repo": "d0c-s4vage/pfp",
+      "base_commit": "7aa2577fcc30de18ab8fc5a3707bd35f73decc53",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

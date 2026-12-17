@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-hypo",
+  "parent_sha256": "467cee114dc37aa64b62daaf05cd80e1ed74f3242bad2f532b65a62438a0d079",
+  "pins": [
+    "pytest-timeout==2.2.0"
+  ],
+  "wheels": {
+    "pytest_timeout-2.2.0-py3-none-any.whl": "bde531e096466f49398a59f2dde76fa78429a09a12411466f88a07213e220de2"
+  }
+}

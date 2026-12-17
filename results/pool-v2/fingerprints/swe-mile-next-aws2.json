@@ -1,0 +1,33 @@
+{
+  "name": "swe-mile-next-aws2",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-local/env/swe-mile-next-aws2.json": "146cede275af294291b91521af9abb6c9bef4b3e4b7a55ed26c1b2dac253e272",
+    "results/pool-local/env/swe-mile-next-aws2-wheels.json": "01f2e351e328e6cd5ac11d78973ce946daafa689e4c11af54439853076ca6c9d",
+    "artifacts/pool-local/wheels/cffi-1.16.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "e4108df7fe9b707191e55f33efbcb2d81928e10cea45527879a4749cbe472614",
+    "artifacts/pool-local/wheels/cryptography-42.0.8-cp39-abi3-manylinux_2_28_x86_64.whl": "9c0c1716c8447ee7dbf08d6db2e5c41c688544c61074b54fc4564196f55c25a7",
+    "artifacts/pool-local/wheels/pycparser-2.22-py3-none-any.whl": "c3702b6d3dd8c7abc1afa565d7e63d53a1d0bd86cdc24edd75470f4de499cfcc",
+    "artifacts/pool-local/wheels/responses-0.25.3-py3-none-any.whl": "521efcbc82081ab8daa588e08f7e8a64ce79b91c39f6e62199b19159bea7dbcb",
+    "artifacts/pool-local/wheels/werkzeug-2.3.8-py3-none-any.whl": "bba1f19f8ec89d4d607a3bd62f1904bd2e609472d93cd85e9d4e178f472c3748",
+    "artifacts/pool-local/wheels/xmltodict-0.13.0-py2.py3-none-any.whl": "aa89e8fd76320154a40d19a0df04a4695fb9dc5ba977cbb68ab3e4eb225e7852",
+    "results/pool-local/env/swe-mile-next-aws1.json": "b539c0e0903e008f6427ec051b098793cfbaaa53dd70542e1aade3223e76d829",
+    "results/pool-local/env/swe-mile-next-aws1-wheels.json": "03f98e8158e757754a3f19ccdf5935fa5d41ab85b8c02e7752514acf917096b1",
+    "artifacts/pool-local/wheels/boto3-1.34.122-py3-none-any.whl": "b2d7400ff84fa547e53b3d9acfa3c95d65d45b5886ba1ede1f7df4768d1cc0b1",
+    "artifacts/pool-local/wheels/botocore-1.34.122-py3-none-any.whl": "6d75df3af831b62f0c7baa109728d987e0a8d34bfadf0476eb32e2f29a079a36",
+    "artifacts/pool-local/wheels/jmespath-1.0.1-py3-none-any.whl": "02e2e4cc71b5bcab88332eebf907519190dd9e6e82107fa7f83b1003a6252980",
+    "artifacts/pool-local/wheels/requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "artifacts/pool-local/wheels/s3transfer-0.10.1-py3-none-any.whl": "ceb252b11bcf87080fb7850a224fb6e05c8a776bab8f2b64b7f25b969464839d",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-local/fingerprints/swe-mile-next-aws2.json": "2a7a9116a01e20ee53b1b22e89544d6d662803d38ae8b73f58a4baf323d18fb6"
+  },
+  "deps": {
+    "files": 23521,
+    "sha256": "65af3f1e2fb144b31efa2f412ba553dd549d93045bd5bc68a638159096ea9336"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

@@ -1,34 +1,69 @@
-# SWE-MILE 单卡复现
+# Coding-Agent-RL
 
-使用 Qwen3.5-4B 在真实 Python 仓库上开展多轮代码修复强化学习。模型通过工具搜索、读文件、修改源码、请求公开测试并提交。训练时，独立的验证副本在每次有效编辑后运行指定测试，为官方 SWE-MILE 奖励函数提供中间状态。
+在一张 RTX 6000D 上，用 Qwen3.5-4B 做仓库级代码修复的在线强化学习。Agent 通过多轮搜索、读取、编辑和测试来修复 Python 仓库。第一阶段检验模型能否在相同推理预算下修好更多留出题，以及 SWE-MILE 的长程信用回传在即时过程奖励之外能否带来额外收益。
 
-本项目直接复用上游数据契约、pytest 日志解析、动作事件、里程碑奖励、RLOO 和动态采样。单卡采样与更新、受限工具、断网隔离验证、逐步轨迹回放和对照评估在本仓库实现。上游版本固定在 [346d852](https://github.com/CcQunResearch/SWE-MILE/tree/346d85233c698227d320e3d14e9fe9df65e223ee)。
+**第一阶段已完成。** 最终训练版本 `pool-v2-1-verified-v1` 每臂使用同一份 200 题、64 仓库的冻结清单，各有 39 道独立题产生了经审计的更新。主评估 Full 的平均成功率从基座的 13.28% 升至 22.66%。Full 相对 Zero 的优势在储备复评中反向，现有证据尚不足以确认长程回传的独立收益。
 
-## 阅读与运行
+## 训练如何工作
 
-- [交接手册](HANDOFF.md) 记录实验状态、授权期限、日志和恢复操作。
-- [复现说明](docs/reproduce.md) 给出完整的环境准备、训练、评测与检查点加载命令。
-- [算法与适配](docs/method.md) 对照原论文、启动脚本和真实回归轨迹解释信用分配。
-- [实验设计](docs/study.md) 记录主指标、配对方式、工具复测与第二组训练的决策时间。
-- [数据筛选记录](results/dataset/qualification.csv) 包含 77 道候选的准入状态、提交和归档摘要。实际留出 22 题，来自与训练集分离的 8 个仓库。
+```mermaid
+flowchart LR
+    A["固定提交、问题和测试合同"] --> B["双轮三态验证与用例身份复核"]
+    B --> C["冻结共同清单与双臂协议"]
+    C --> D["同题采样 6 条多轮轨迹"]
+    D --> E["公开工具交互与隔离副本测试"]
+    E --> F["隔离异常轨迹并检查终奖差异"]
+    F --> G["合格子集 RLOO 与逐轮里程碑信用"]
+    G --> H["LoRA 更新、审计与检查点"]
+    H --> D
+    H --> I["最后接受的检查点与基座同预算评估"]
+```
 
-## 首批验证
+- **复用 SWE-MILE。** 调用上游的数据校验、pytest 解析、动作事件、里程碑奖励、动态组筛选和 RLOO 留一优势。Full（λ=0.2）在每轮即时势差和格式奖励之外加入折扣后的未来势差，Zero（λ=0）保留即时过程奖励和终局奖励。
+- **单卡适配。** 本地 Linux/WSL2 控制器运行受限工具与断网测试。可见工作区与隐藏评分副本分离。模型进程使用 Transformers、PEFT 和 PyTorch 完成采样及在线 LoRA 更新。编辑后的隐藏验证在同一轨迹内同步完成，沿用上游奖励语义。
+- **数据和更新审计。** 使用固定提交、依赖指纹与两轮三态验证，检查目标测试身份、P2P 回归保护、题意一致性和编辑可达性。六条轨迹中至少五条可信且终奖有差异才更新。留一基线与响应 token 分母都在可信子集上重算。检查点记录梯度、权重变化、优化器状态和重载校验。
 
-正式训练 full01 采样 34 个同题组、204 条轨迹。22 个全败组被过滤，12 组执行两轮 PPO 优化。27,695 个生成 token 贡献策略损失，1,082,500 个输入 token 被屏蔽。每次更新后用磁盘检查点重载策略与 Adam 状态，抽查的对数概率最大误差为 0。204 个终局和 148 个中间状态独立重测一致。
+## 第一阶段结果
 
-首批 12 道留出题各尝试 4 次，原始模型通过 7/48，训练后通过 10/48。改善集中于两道题。见 [逐题结果](results/before-after/tasks.csv) 与 [统计摘要](results/before-after/summary.json)。这组数据只反映首批任务的整体训练变化。
+| 留出面板 | 指标 | 基座 | Full（λ=0.2） | Zero（λ=0） |
+| --- | --- | ---: | ---: | ---: |
+| 主评估 32 题 | 平均成功率 | 17/128 · 13.28% | 29/128 · 22.66% | 25/128 · 19.53% |
+| 主评估 32 题 | 首次成功 / 至少一次成功 | 5/32 · 11/32 | 7/32 · 12/32 | 4/32 · 12/32 |
+| 储备复评 9 题 | 平均成功率 | 1/36 · 2.78% | 3/36 · 8.33% | 5/36 · 13.89% |
+| 储备复评 9 题 | 首次成功 / 至少一次成功 | 0/9 · 1/9 | 1/9 · 3/9 | 2/9 · 2/9 |
 
-## 文件位置
+每题尝试 4 次，共用题单、种子和生成预算。两臂使用最后一次接受的更新。主评估 Full 相对基座 +9.38 个百分点，任务配对 95% bootstrap 区间 [+0.78, +19.53]。Full 相对 Zero 在主评估为 +3.13 个百分点，在储备复评为 −5.56 个百分点，两段区间均跨零。两臂各采样 1,200 条轨迹，每臂 39/200 道独立题产生更新。继续改善解题探索和有效更新覆盖是下一步重点。
 
-| 目录 | 内容 |
-|---|---|
-| configs | 预实验、正式训练、λ=0 消融、新接口、第二训练种子与冻结划分 |
-| mile | 数据准备、沙箱、动作、奖励、控制器、GPU 模型与回放 |
-| scripts | 启动、下载、导出、分词与权重核验、评价和可视化 |
-| tests | 真实仓库的受控修复与回归、工具隔离和配对指标测试 |
-| results | 逐题与逐尝试得分、训练暴露量、回放、分词、权重和统计审计 |
-| runs | 本地原始轨迹、事件、配置副本与 GPU 进程日志 |
-| artifacts | 可用 PEFT 加载的 LoRA、优化器状态和压缩导出 |
-| logs | 终端记录、判分样例、运行错误及恢复日志 |
+见 [报告与完整指标](docs/phase1-report.md)、[主评估逐题表](results/pool-v2-1-verified-v1/main/tasks.csv)、[储备复评逐题表](results/pool-v2-1-verified-v1/reserve/tasks.csv) 和 [训练汇总](results/pool-v2-1-verified-v1/training-report-final-20261217t1125/summary.json)。
 
-原始轨迹、权重、缓存及实验日志留在本地工作区。Git 只跟踪源码、配置和轻量证据。任何评分均针对指定的 F2P/P2P 测试，不能保证未覆盖行为正确。
+## 环境与入口
+
+- 控制器使用 Ubuntu 22.04 或 WSL2、Python 3.10、bubblewrap、`flock` 和 `prlimit`。任务使用冻结依赖与 Python 3.8、3.9 或 3.10 的隔离环境。
+- 模型机实测为 Ubuntu 22.04、Python 3.12.3、PyTorch 2.8.0+cu128。[控制器依赖](requirements-controller.txt)、[模型进程依赖](requirements-worker.txt) 与 [任务测试依赖](requirements-tests.txt) 分开安装。
+- 基座为 [Qwen/Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a) 指定 revision 的后训练版，项目走纯文本路径。[模型下载与核对脚本](scripts/model.py) 固定 tokenizer、模板、索引及两个权重分片的 SHA-256。
+
+在已有项目依赖、上游 checkout 和本地归档的 WSL/Linux 仓库根目录执行以下离线入口。它们不加载模型。
+
+```bash
+export MILE_CACHE="$HOME/.local/share/swe-mile-next"
+export PYTHONPATH="$MILE_CACHE/tools-deps:$PWD:$PWD/SWE-MILE:$PWD/scripts"
+python3 -B scripts/model.py --metadata-only --check
+python3 -B scripts/verified_controller.py verify
+```
+
+从新 checkout 开始，先按[复现说明](docs/reproduce.md)准备依赖、固定上游和数据。精确恢复 v2.1 还需要本地原件，Git 提供清单、指纹与证据索引。正式训练入口为 `python3 -B scripts/verified_controller.py train --arm full` 和 `train --arm zero`，两臂串行。冻结评估入口为 [verified_eval_queue.sh](scripts/verified_eval_queue.sh)。训练和评估需准备原协议指定的材料以及有效的模型进程授权。完整步骤、分离的恢复目录和只读检查见[复现与恢复](docs/reproduce.md#v21-resume)和[交接手册](HANDOFF.md)。
+
+| 位置 | 内容 |
+| --- | --- |
+| [mile/](mile/) | Agent 工具、测试沙箱、上游适配、轨迹有效性与 LoRA worker |
+| [scripts/](scripts/) · [tests/](tests/) | 筛选、冻结、训练控制、评估、恢复与回归测试 |
+| [configs/](configs/) · [v2.1 清单](results/pool-v2/v2.1/manifest.json) | 共同题单、环境指纹链接、实验臂与冻结参数 |
+| [results/](results/) · [本地归档索引](results/pool-v2-1-verified-v1/archive-index.public.json) | 可公开的逐题及逐组证据，其余原始文件的相对路径、大小与校验来源 |
+| [docs/](docs/) | [数据工程](docs/data-engineering.md)、[轨迹与损失](docs/rollout-validity.md)、[方法沿革](docs/method.md)、[基座复用审计](docs/verified-baseline-audit.md) |
+
+本阶段仅有一个正式训练种子，两个评估面板均来自已有的仓库隔离留出集。测试覆盖范围、任务筛选偏差和全失败组限制了结论的外推。原始数据、第三方源码、运行轨迹、LoRA、优化器和模型文件保留在本地归档或原发布源。详细边界见[实验报告](docs/phase1-report.md)。
+
+## 引用与来源
+
+- Chaoqun Cui、Hao Zhou、Meiqi Chen、Fandong Meng、Wenji Mao，*[SWE-MILE: Asynchronous Potential-Induced Milestone Credit Assignment for Long-Horizon Software Engineering Agents](https://arxiv.org/abs/2609.32631v1)*（2026）。[随仓保留的论文](SWE-MILE.pdf)采用 CC BY 4.0。[官方实现](https://github.com/CcQunResearch/SWE-MILE/tree/346d85233c698227d320e3d14e9fe9df65e223ee)固定在 `346d852`，上游使用 Apache-2.0，并基于 rLLM 与 VERL。
+- 任务来自 [PrimeIntellect/SWE-rebench-V2-Filtered-Verified](https://huggingface.co/datasets/PrimeIntellect/SWE-rebench-V2-Filtered-Verified/tree/03cc767ee33126b7fc7890ad57047e9dd6914cca) 的固定 revision。数据、仓库及模型服从各自的发布条款。本文档将上游算法与本项目的单卡适配、数据工程和实证工作分别标注。

@@ -1,0 +1,920 @@
+{
+  "scale-full": {
+    "incomplete_groups": [
+      {
+        "group": "runs/scale-full/train-00-000-kayak__pypika-96.json.gz",
+        "task": "kayak__pypika-96",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 8,
+            "rc": 2,
+            "missing": 39,
+            "diagnostic": "TypeError",
+            "log_sha256": "3177d9b0859043cf149f10295cc44b6b5d1f4ad90595e578396861646a40dfff"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-001-more-itertools__more-itertools-412.json.gz",
+        "task": "more-itertools__more-itertools-412",
+        "events": [
+          {
+            "trajectory": 4,
+            "step": 6,
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "a6db768743b3dc9ac4e459882ad9d45f9f63b98fd869e60db061625b9fed315c"
+          },
+          {
+            "trajectory": 4,
+            "step": 7,
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "165402366eb59dad307775b2914739f43531524319b6cb303ca9e603cdfab80b"
+          },
+          {
+            "trajectory": 5,
+            "step": 3,
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "08f435fe9ed3729082563ddddd8fa79bcaec039989917be8d9956c4d34f3a0a6"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-009-slackapi__python-slack-sdk-1137.json.gz",
+        "task": "slackapi__python-slack-sdk-1137",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 6,
+            "rc": 2,
+            "missing": 150,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "7eb3a25e48d55c4912f9ba6cd127706bf7e8e4be68c6ef3676a863352a8fb96e"
+          },
+          {
+            "trajectory": 1,
+            "step": "final",
+            "rc": 2,
+            "missing": 150,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "1cb6949f31d802d81fa76c26fd014fb22d55726e2854a09b73b856ad25a573f2"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-018-sdv-dev__rdt-776.json.gz",
+        "task": "sdv-dev__rdt-776",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 8,
+            "rc": 2,
+            "missing": 17,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "f006c8e2211398cf8b87504be86d0b7a68b1a82ec707afa8f2c23a75b3cd92f3"
+          },
+          {
+            "trajectory": 1,
+            "step": "final",
+            "rc": 2,
+            "missing": 17,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "b09bd407f5eedf8c6240f1a3ff8982e84bc56928c0afaee9b4fe3476dbf132ef"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-028-mpmath__mpmath-854.json.gz",
+        "task": "mpmath__mpmath-854",
+        "events": [
+          {
+            "trajectory": 0,
+            "step": 5,
+            "rc": 4,
+            "missing": 52,
+            "diagnostic": "IndentationError",
+            "log_sha256": "018eccec6fc373b5067ea69bb6ba585757a6b20739027104c6a7ad5f8aab328e"
+          },
+          {
+            "trajectory": 0,
+            "step": 8,
+            "rc": 4,
+            "missing": 52,
+            "diagnostic": "IndentationError",
+            "log_sha256": "018eccec6fc373b5067ea69bb6ba585757a6b20739027104c6a7ad5f8aab328e"
+          },
+          {
+            "trajectory": 0,
+            "step": 13,
+            "rc": 4,
+            "missing": 52,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "805e0942594a5bcef77aaa5be9562cc3654ec7c641d6add0aa4fa92f597b4ae6"
+          },
+          {
+            "trajectory": 0,
+            "step": "final",
+            "rc": 4,
+            "missing": 52,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "805e0942594a5bcef77aaa5be9562cc3654ec7c641d6add0aa4fa92f597b4ae6"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-033-pyomo__pyomo-2504.json.gz",
+        "task": "pyomo__pyomo-2504",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 8,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "00e547878e99318e81c091d791fda74c61ad51f4e919130b5bdb7ca1b94292b9"
+          },
+          {
+            "trajectory": 2,
+            "step": 12,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "e5de4cb7de1b375a6419fabe2987581897adcf0a51987bb63ce59679464f8611"
+          },
+          {
+            "trajectory": 2,
+            "step": "final",
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "1418ae12bebc90f29bcbd0dc9ebd911b2e03b88a081e09edb0d2da359b3af354"
+          },
+          {
+            "trajectory": 4,
+            "step": 11,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "b7af1c85827a63251e36294d24c004733a5f4e2175087608527a7b50af4f162b"
+          },
+          {
+            "trajectory": 4,
+            "step": "final",
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "cba4590099690f57e5aac3932291363e0c5c444719c343ceb0c05c3180d942af"
+          },
+          {
+            "trajectory": 5,
+            "step": 8,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "NameError",
+            "log_sha256": "c27d9fef0f95982181464a8eb5253987b47c0a0676946e0a658c2b9bec3ef413"
+          },
+          {
+            "trajectory": 5,
+            "step": 13,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "14e300ee4feafddae7e03e3dfa6708e258cc1a4a4e85a8f937cba36bc7bbec66"
+          },
+          {
+            "trajectory": 5,
+            "step": "final",
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "adb471f2ab15f095dd33db865de134b80a3bfe0e688dfc728ea830b48d1b633f"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-038-sdv-dev__rdt-963.json.gz",
+        "task": "sdv-dev__rdt-963",
+        "events": [
+          {
+            "trajectory": 4,
+            "step": 10,
+            "rc": 2,
+            "missing": 60,
+            "diagnostic": "IndentationError",
+            "log_sha256": "9d443c60b464ab251850557bf4f5c60c31447d3c03154c305912ec873791e5a9"
+          },
+          {
+            "trajectory": 4,
+            "step": "final",
+            "rc": 2,
+            "missing": 60,
+            "diagnostic": "IndentationError",
+            "log_sha256": "bd02f55e2037dfc64cb8afe389c95337fbe5889dcff612b53e6d7762d018750e"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-040-asottile__add-trailing-comma-178.json.gz",
+        "task": "asottile__add-trailing-comma-178",
+        "events": [
+          {
+            "trajectory": 0,
+            "step": 3,
+            "rc": 2,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "81e57765bc62fcc67611fddd49190309ae00141be86a311196cb1a7cff73a8a5"
+          },
+          {
+            "trajectory": 0,
+            "step": 5,
+            "rc": 2,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "21d89e6dd369c62679c38b6a988733b7b24dff9f34789d1d20eba4af8297e446"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-00-053-wtforms__wtforms-808.json.gz",
+        "task": "wtforms__wtforms-808",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 2,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "60121c8289bf8430fb4ffed43db4686a6b42b3607cd4f8d0a7a24fea80327eb1"
+          },
+          {
+            "trajectory": 1,
+            "step": "final",
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "60121c8289bf8430fb4ffed43db4686a6b42b3607cd4f8d0a7a24fea80327eb1"
+          },
+          {
+            "trajectory": 4,
+            "step": 3,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "9b0ac9dce159637db5f91440e0e9f0b4001de1ad0acd5b7c8a1bb2a725d6c5aa"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-033-pyomo__pyomo-2504.json.gz",
+        "task": "pyomo__pyomo-2504",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 9,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "a8a9c2b5f848204c5fa5b9f9c45240abbf00b850877da7646c5b0e5975a5f390"
+          },
+          {
+            "trajectory": 2,
+            "step": 11,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "b51e9d52ad6ced84985acb51c9b1b7eafe5381d1e5b4a34b064a0ccba93c5c45"
+          },
+          {
+            "trajectory": 2,
+            "step": "final",
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "IndentationError",
+            "log_sha256": "f8819faf59bc43efe9927f06c493b78f54d44926d5bc0184df72324b2b864f24"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-019-amaranth-lang__amaranth-1135.json.gz",
+        "task": "amaranth-lang__amaranth-1135",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 10,
+            "rc": 2,
+            "missing": 74,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "d161265bc2fb27c2a9b5ca36f8bc7d7cac0f6bdb577872a33d189794d6f6e902"
+          },
+          {
+            "trajectory": 1,
+            "step": "final",
+            "rc": 2,
+            "missing": 74,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "e48fffab5dc8f6115e0311c1942ffc39766931ca7af7895cee0f8f95505554f6"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-001-more-itertools__more-itertools-412.json.gz",
+        "task": "more-itertools__more-itertools-412",
+        "events": [
+          {
+            "trajectory": 3,
+            "step": 4,
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "a6db768743b3dc9ac4e459882ad9d45f9f63b98fd869e60db061625b9fed315c"
+          },
+          {
+            "trajectory": 3,
+            "step": 9,
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "df71e3be94b4c5a424edd2d9a451646a5164b40b78b671e2f372a620a7d77e17"
+          },
+          {
+            "trajectory": 3,
+            "step": "final",
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "756ec68fefb883bd063cb7e440811d4a93c8e69563b88870307173bb8931bd23"
+          },
+          {
+            "trajectory": 5,
+            "step": 14,
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "b7eb1ec11e2544b3cec20a3f80b399c760a6c706bed694c5007a33be20f0d209"
+          },
+          {
+            "trajectory": 5,
+            "step": "final",
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "b7eb1ec11e2544b3cec20a3f80b399c760a6c706bed694c5007a33be20f0d209"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-044-sdv-dev__rdt-640.json.gz",
+        "task": "sdv-dev__rdt-640",
+        "events": [
+          {
+            "trajectory": 5,
+            "step": 6,
+            "rc": 2,
+            "missing": 19,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "3b8231d9c5ded6da012c889c8d89d08a63c99176ef3502fccea04f14f4ce8b26"
+          },
+          {
+            "trajectory": 5,
+            "step": "final",
+            "rc": 2,
+            "missing": 19,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "d97fa8286af3035cb17555021a849fdc1cc4123adc3a90892422e43d26f14c1f"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-053-wtforms__wtforms-808.json.gz",
+        "task": "wtforms__wtforms-808",
+        "events": [
+          {
+            "trajectory": 0,
+            "step": 4,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "9b0ac9dce159637db5f91440e0e9f0b4001de1ad0acd5b7c8a1bb2a725d6c5aa"
+          },
+          {
+            "trajectory": 3,
+            "step": 1,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "414a4efc4848af071c1f92816675359965d035feac2338f2704ac06750c48b15"
+          },
+          {
+            "trajectory": 3,
+            "step": 3,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "29de9222ae48ef0d1639588c1d2a649c586b50d502d91e315658d20588a14126"
+          },
+          {
+            "trajectory": 3,
+            "step": 6,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "43cd73f86f1add10c3775497cc985fc83520ac133d0e6f713341b61163417f5d"
+          },
+          {
+            "trajectory": 3,
+            "step": 8,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "89beff68f80e175b0b6c6c14cc1d9747dd1ad7506085690c78f3f93cc9efd5b9"
+          },
+          {
+            "trajectory": 3,
+            "step": 10,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "ab103f01c1d709477adcce9e4e524446201e87966e25de6e68fd3f047b6efa22"
+          },
+          {
+            "trajectory": 3,
+            "step": "final",
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "ab103f01c1d709477adcce9e4e524446201e87966e25de6e68fd3f047b6efa22"
+          },
+          {
+            "trajectory": 5,
+            "step": 6,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "fbe73433e08c0e85af0d9d71afe0ac5c918176e14e20070f071444e88a500252"
+          },
+          {
+            "trajectory": 5,
+            "step": 9,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "41037d0c3ed9166f451dd8ee86d7b68d6391d7d5d1fad21e9e10f4ce5e834925"
+          },
+          {
+            "trajectory": 5,
+            "step": 12,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "567eff7e52ea8d06931ca401d6b21ef3591f3b812d99d7c1943ac75a6e6f796e"
+          },
+          {
+            "trajectory": 5,
+            "step": "final",
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "567eff7e52ea8d06931ca401d6b21ef3591f3b812d99d7c1943ac75a6e6f796e"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-059-laspy__laspy-289.json.gz",
+        "task": "laspy__laspy-289",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 9,
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "9d873882cce5e43bafb2f870281a71e0789a86c67d5433f5c0e355dc960aee59"
+          },
+          {
+            "trajectory": 2,
+            "step": "final",
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "9d873882cce5e43bafb2f870281a71e0789a86c67d5433f5c0e355dc960aee59"
+          },
+          {
+            "trajectory": 4,
+            "step": 4,
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "IndentationError",
+            "log_sha256": "85e137cbc3d1027700bcc067a00a9f123683c22c37f9baf13c1a9d38d1f171dc"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-009-slackapi__python-slack-sdk-1137.json.gz",
+        "task": "slackapi__python-slack-sdk-1137",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 5,
+            "rc": 2,
+            "missing": 150,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "e85e7736da94fc8cdea9b3eceabf81bb9358551ea1f03823bbd034081b568aab"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-full/train-01-046-amaranth-lang__amaranth-1434.json.gz",
+        "task": "amaranth-lang__amaranth-1434",
+        "events": [
+          {
+            "trajectory": 4,
+            "step": 4,
+            "rc": 2,
+            "missing": 9,
+            "diagnostic": "IndentationError",
+            "log_sha256": "568931b6bc292d55e22e5d3ba46321874a9acf68dc8cae6ea4c301f513ef8f25"
+          },
+          {
+            "trajectory": 4,
+            "step": 7,
+            "rc": 2,
+            "missing": 9,
+            "diagnostic": "IndentationError",
+            "log_sha256": "78e1110a18a91bfd2995b58b6b14265a94b4d1828eb5aff0633a834d8cbafb23"
+          },
+          {
+            "trajectory": 4,
+            "step": 8,
+            "rc": 2,
+            "missing": 9,
+            "diagnostic": "IndentationError",
+            "log_sha256": "568931b6bc292d55e22e5d3ba46321874a9acf68dc8cae6ea4c301f513ef8f25"
+          },
+          {
+            "trajectory": 4,
+            "step": 9,
+            "rc": 2,
+            "missing": 9,
+            "diagnostic": "IndentationError",
+            "log_sha256": "946a8d9dcf920e1e554120cc0784390bc6ab87f249e15f253849fdc59b09f2b2"
+          }
+        ]
+      }
+    ],
+    "complete_update_tasks": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "asottile__add-trailing-comma-178",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "sdv-dev__rdt-640",
+      "sdv-dev__rdt-963"
+    ],
+    "event_types": {
+      "TypeError": 1,
+      "SyntaxError": 37,
+      "IndentationError": 19,
+      "NameError": 1
+    }
+  },
+  "scale-zero": {
+    "incomplete_groups": [
+      {
+        "group": "runs/scale-zero/train-00-000-kayak__pypika-96.json.gz",
+        "task": "kayak__pypika-96",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 8,
+            "rc": 2,
+            "missing": 39,
+            "diagnostic": "TypeError",
+            "log_sha256": "3177d9b0859043cf149f10295cc44b6b5d1f4ad90595e578396861646a40dfff"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-00-001-more-itertools__more-itertools-412.json.gz",
+        "task": "more-itertools__more-itertools-412",
+        "events": [
+          {
+            "trajectory": 5,
+            "step": 3,
+            "rc": 2,
+            "missing": 323,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "a6db768743b3dc9ac4e459882ad9d45f9f63b98fd869e60db061625b9fed315c"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-00-009-slackapi__python-slack-sdk-1137.json.gz",
+        "task": "slackapi__python-slack-sdk-1137",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 6,
+            "rc": 2,
+            "missing": 150,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "b17956ae33d0c1f1d16f163733e746c31e02a5555d15f1d42c67fec554f66ba3"
+          },
+          {
+            "trajectory": 1,
+            "step": "final",
+            "rc": 2,
+            "missing": 150,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "27ddbc5b47f433e02b94c8659d70f719c0b6f9c383694e26cd790a82601665ec"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-00-018-sdv-dev__rdt-776.json.gz",
+        "task": "sdv-dev__rdt-776",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 8,
+            "rc": 2,
+            "missing": 17,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "a8cfedda378f087fcda5bc89830e166021b253ad1ef7de7eb0c5620b3a9e499b"
+          },
+          {
+            "trajectory": 4,
+            "step": 7,
+            "rc": 2,
+            "missing": 17,
+            "diagnostic": "AttributeError",
+            "log_sha256": "3e4d3541e65ae36cb465056771198109b41fc7ed29ec61573135e12a4cdf6724"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-00-043-mpmath__mpmath-713.json.gz",
+        "task": "mpmath__mpmath-713",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 4,
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "179434ab7163fe803a77933cf7ce3bc0130ffc8fe8c02cfa19fd8ec87664438c"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-00-044-sdv-dev__rdt-640.json.gz",
+        "task": "sdv-dev__rdt-640",
+        "events": [
+          {
+            "trajectory": 4,
+            "step": 8,
+            "rc": 2,
+            "missing": 19,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "8c9427a48269f3afb8c8c6c46055fa46f7172ce0d71b215da412468568de71c5"
+          },
+          {
+            "trajectory": 4,
+            "step": "final",
+            "rc": 2,
+            "missing": 19,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "8c9427a48269f3afb8c8c6c46055fa46f7172ce0d71b215da412468568de71c5"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-00-053-wtforms__wtforms-808.json.gz",
+        "task": "wtforms__wtforms-808",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 2,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "60121c8289bf8430fb4ffed43db4686a6b42b3607cd4f8d0a7a24fea80327eb1"
+          },
+          {
+            "trajectory": 2,
+            "step": 2,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "5aac4385884329cee1232d6cff8fdba58f37b810677e028e058c53b1c5b9a6f6"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-01-033-pyomo__pyomo-2504.json.gz",
+        "task": "pyomo__pyomo-2504",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 7,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "875888b2ddc4965a41971aafcc94f64f5cd1da17a86547db6c98df82aad2c453"
+          },
+          {
+            "trajectory": 4,
+            "step": 10,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "AttributeError",
+            "log_sha256": "f389584913093aaf14ef77404c29eeaf04230351964c7362387e8d7661ebbdaa"
+          },
+          {
+            "trajectory": 4,
+            "step": 12,
+            "rc": 2,
+            "missing": 70,
+            "diagnostic": "AttributeError",
+            "log_sha256": "979e45ea5394d6fb0e8c68295db324bc513f0ed65737c83ceacb591f8fe55137"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-01-043-mpmath__mpmath-713.json.gz",
+        "task": "mpmath__mpmath-713",
+        "events": [
+          {
+            "trajectory": 4,
+            "step": 7,
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "51d689d919c07d0abd12b68693f7827ede08636d6681df1586e1171b2e66b6c6"
+          },
+          {
+            "trajectory": 4,
+            "step": 10,
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "c09c4bb1a5214c724cc26100eeab7e601255d5dd411b2e1317fece0ae725ff02"
+          },
+          {
+            "trajectory": 4,
+            "step": 13,
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "ce6785246dc1c91f8ed7448b3844018c92c0a33a57d9829837f7c804bfde5752"
+          },
+          {
+            "trajectory": 4,
+            "step": "final",
+            "rc": 4,
+            "missing": 2,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "ce6785246dc1c91f8ed7448b3844018c92c0a33a57d9829837f7c804bfde5752"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-01-019-amaranth-lang__amaranth-1135.json.gz",
+        "task": "amaranth-lang__amaranth-1135",
+        "events": [
+          {
+            "trajectory": 1,
+            "step": 2,
+            "rc": 2,
+            "missing": 74,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "fddf19d860817735c523ba6d0bc6792b81a76967a6515b44c5c23ebcdb204538"
+          },
+          {
+            "trajectory": 1,
+            "step": 4,
+            "rc": 2,
+            "missing": 74,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "bdf619eb1376fcc0b698a3e272f1eff7c05bfc1c0ab785eb9ef6a2d95bc92cb6"
+          },
+          {
+            "trajectory": 1,
+            "step": "final",
+            "rc": 2,
+            "missing": 74,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "d2a889b694596c00a15e4229ebf3f5f53bf9882a58031ae496e529785c7f145f"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-01-044-sdv-dev__rdt-640.json.gz",
+        "task": "sdv-dev__rdt-640",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 9,
+            "rc": 2,
+            "missing": 19,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "56a224ff41dca3ba844acd4a9af2230e255ab8321b285b88047df71abe0ab451"
+          },
+          {
+            "trajectory": 2,
+            "step": "final",
+            "rc": 2,
+            "missing": 19,
+            "diagnostic": "SyntaxError",
+            "log_sha256": "b44d9b6ed414f5740e133c80caa87323b457b687001e3ec81fb6550067afc030"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-01-053-wtforms__wtforms-808.json.gz",
+        "task": "wtforms__wtforms-808",
+        "events": [
+          {
+            "trajectory": 3,
+            "step": 1,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "IndentationError",
+            "log_sha256": "a3846f6439334cfb172e7af6288bab2dcfa53514d9dec48796999e251cb8aaaa"
+          },
+          {
+            "trajectory": 3,
+            "step": 11,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "IndentationError",
+            "log_sha256": "a3846f6439334cfb172e7af6288bab2dcfa53514d9dec48796999e251cb8aaaa"
+          },
+          {
+            "trajectory": 3,
+            "step": 12,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "IndentationError",
+            "log_sha256": "d570436ac31a7ae4e696c0f5097645f834610603d3d0b4c9e609e98ad160d660"
+          },
+          {
+            "trajectory": 3,
+            "step": 14,
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "IndentationError",
+            "log_sha256": "d570436ac31a7ae4e696c0f5097645f834610603d3d0b4c9e609e98ad160d660"
+          },
+          {
+            "trajectory": 3,
+            "step": "final",
+            "rc": 4,
+            "missing": 5,
+            "diagnostic": "IndentationError",
+            "log_sha256": "d570436ac31a7ae4e696c0f5097645f834610603d3d0b4c9e609e98ad160d660"
+          }
+        ]
+      },
+      {
+        "group": "runs/scale-zero/train-01-018-sdv-dev__rdt-776.json.gz",
+        "task": "sdv-dev__rdt-776",
+        "events": [
+          {
+            "trajectory": 2,
+            "step": 6,
+            "rc": 2,
+            "missing": 17,
+            "diagnostic": "other",
+            "log_sha256": "35fd3dbe357f640dc90e665793c71c05e87e86909d3d3356b144c00bd799e966"
+          }
+        ]
+      }
+    ],
+    "complete_update_tasks": [
+      "alteryx__woodwork-1557",
+      "amaranth-lang__amaranth-1135",
+      "amaranth-lang__amaranth-1434",
+      "amaranth-lang__amaranth-806",
+      "kayak__pypika-112",
+      "kayak__pypika-96",
+      "laspy__laspy-289",
+      "sdv-dev__rdt-963",
+      "slackapi__python-slack-sdk-1137"
+    ],
+    "event_types": {
+      "TypeError": 1,
+      "SyntaxError": 19,
+      "AttributeError": 3,
+      "IndentationError": 5,
+      "other": 1
+    }
+  }
+}

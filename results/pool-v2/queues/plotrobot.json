@@ -1,0 +1,28 @@
+[
+  [
+    "sel2",
+    "sel",
+    [
+      "robotframework__seleniumlibrary-1248",
+      "robotframework__seleniumlibrary-1366",
+      "robotframework__seleniumlibrary-1431"
+    ],
+    2
+  ],
+  [
+    "plot1",
+    "plot",
+    [
+      "aeye-lab__pymovements-408",
+      "aeye-lab__pymovements-486",
+      "aeye-lab__pymovements-614",
+      "core-gatech-group__serpent-tools-154",
+      "core-gatech-group__serpent-tools-72",
+      "duartegroup__autode-213",
+      "iamconsortium__pyam-261",
+      "jnothman__upsetplot-55",
+      "matchms__matchms-809"
+    ],
+    2
+  ]
+]

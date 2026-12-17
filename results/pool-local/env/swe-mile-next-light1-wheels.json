@@ -1,0 +1,22 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "decorator==4.4.2",
+    "importlib-resources==5.10.0",
+    "ipython-genutils==0.2.0",
+    "nose==1.3.7",
+    "pep517==0.13.1",
+    "requests-mock==1.11.0",
+    "xarray==2023.12.0"
+  ],
+  "wheels": {
+    "decorator-4.4.2-py2.py3-none-any.whl": "41fa54c2a0cc4ba648be4fd43cff00aedf5b9465c9bf18d64325bc225f08f760",
+    "importlib_resources-5.10.0-py3-none-any.whl": "ee17ec648f85480d523596ce49eae8ead87d5631ae1551f913c0100b5edd3437",
+    "ipython_genutils-0.2.0-py2.py3-none-any.whl": "72dd37233799e619666c9f639a9da83c34013a73e8bbc79a7a6348d93c61fab8",
+    "nose-1.3.7-py3-none-any.whl": "9ff7c6cc443f8c51994b34a667bbcf45afd6d945be7477b52e97516fd17c53ac",
+    "pep517-0.13.1-py3-none-any.whl": "31b206f67165b3536dd577c5c3f1518e8fbaf38cbc57efff8369a392feff1721",
+    "requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "xarray-2023.12.0-py3-none-any.whl": "3c22b6824681762b6c3fcad86dfd18960a617bccbc7f456ce21b43a20e455fb9"
+  }
+}

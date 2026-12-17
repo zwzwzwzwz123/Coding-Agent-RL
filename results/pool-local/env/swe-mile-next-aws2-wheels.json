@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next-aws1",
+  "parent_sha256": "b539c0e0903e008f6427ec051b098793cfbaaa53dd70542e1aade3223e76d829",
+  "pins": [
+    "cffi==1.16.0",
+    "cryptography==42.0.8",
+    "pycparser==2.22",
+    "responses==0.25.3",
+    "werkzeug==2.3.8",
+    "xmltodict==0.13.0"
+  ],
+  "wheels": {
+    "cffi-1.16.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "e4108df7fe9b707191e55f33efbcb2d81928e10cea45527879a4749cbe472614",
+    "cryptography-42.0.8-cp39-abi3-manylinux_2_28_x86_64.whl": "9c0c1716c8447ee7dbf08d6db2e5c41c688544c61074b54fc4564196f55c25a7",
+    "pycparser-2.22-py3-none-any.whl": "c3702b6d3dd8c7abc1afa565d7e63d53a1d0bd86cdc24edd75470f4de499cfcc",
+    "responses-0.25.3-py3-none-any.whl": "521efcbc82081ab8daa588e08f7e8a64ce79b91c39f6e62199b19159bea7dbcb",
+    "werkzeug-2.3.8-py3-none-any.whl": "bba1f19f8ec89d4d607a3bd62f1904bd2e609472d93cd85e9d4e178f472c3748",
+    "xmltodict-0.13.0-py2.py3-none-any.whl": "aa89e8fd76320154a40d19a0df04a4695fb9dc5ba977cbb68ab3e4eb225e7852"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "packages": "results/next-pool/dependency-repair/qiskit-complete-environment.json",
+  "packages_sha256": "f2c27eb6daef92b130ec9006b6ccc6c2098ef3b0cc092f31b444180e52437548",
+  "wheel_locks": {},
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "deps": {
+    "files": 21746,
+    "sha256": "088b8288d4f2799e493156c55e1e2110b06a157efd97c6a6493e8c09c3f75dbb"
+  }
+}

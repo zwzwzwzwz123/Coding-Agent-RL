@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next-v2-stac",
+  "parent_sha256": "b75d1615bb6f9da85b5affaa23df39ee3b897b6c4b98c2b8e64a58a9533fcbd9",
+  "pins": [
+    "multidict==6.0.5",
+    "pytest-recording==0.12.2",
+    "vcrpy==4.4.0",
+    "wrapt==1.16.0",
+    "yarl==1.9.4"
+  ],
+  "wheels": {
+    "multidict-6.0.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "21fd81c4ebdb4f214161be351eb5bcf385426bf023041da2fd9e60681f3cebae",
+    "pytest_recording-0.12.2-py3-none-any.whl": "f055f97eb98bbefd0453a7796aa3a6833502c173421928b9d878cf1420b36406",
+    "vcrpy-4.4.0-py2.py3-none-any.whl": "560c9d0d8436ced29223ceefb513c3ac3f2e2a60d51a9830f236a1e63167905a",
+    "wrapt-1.16.0-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "ac83a914ebaf589b69f7d0a1277602ff494e21f4c2f743313414378f8f50a4cf",
+    "yarl-1.9.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "357495293086c5b6d34ca9616a43d329317feab7917518bc97a08f9e55648455"
+  },
+  "remove": [],
+  "omitted": []
+}

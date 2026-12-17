@@ -1,0 +1,38 @@
+{
+  "tasks": 227,
+  "repos": 227,
+  "seen": {
+    "prior-easy": 42,
+    "retained": 125,
+    "prior-hard-or-conflict": 60
+  },
+  "kept": {
+    "prior-easy": 1,
+    "retained": 4,
+    "prior-hard-or-conflict": 5
+  },
+  "eligible": [
+    "pyomo__pyomo-2852",
+    "pytest-dev__pyfakefs-978",
+    "mondeja__mkdocs-include-markdown-plugin-46",
+    "robotpy__cxxheaderparser-30",
+    "collective__icalendar-880",
+    "amaranth-lang__amaranth-1436",
+    "sdv-dev__rdt-872",
+    "facelessuser__pymdown-extensions-2003",
+    "mpmath__mpmath-821",
+    "takluyver__flit-232"
+  ],
+  "qualified_repos": 10,
+  "excluded": {
+    "base-execution": 192,
+    "ChunkedEncodingError": 6,
+    "HTTPError": 1,
+    "base-missing": 4,
+    "base-p2p": 8,
+    "gold-return-code": 4,
+    "gold-f2p": 1,
+    "slow-tests": 1
+  },
+  "dependencies": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049"
+}

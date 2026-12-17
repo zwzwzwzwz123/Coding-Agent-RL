@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "anyio==3.7.1",
+    "fastapi==0.95.2",
+    "pydantic==1.10.13",
+    "requests-mock==1.11.0",
+    "starlette==0.27.0"
+  ],
+  "wheels": {
+    "anyio-3.7.1-py3-none-any.whl": "91dee416e570e92c64041bd18b900d1d6fa78dff7048769ce5ac5ddad004fbb5",
+    "fastapi-0.95.2-py3-none-any.whl": "d374dbc4ef2ad9b803899bd3360d34c534adc574546e25314ab72c0c4411749f",
+    "pydantic-1.10.13-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "1740068fd8e2ef6eb27a20e5651df000978edce6da6803c2bef0bc74540f9548",
+    "requests_mock-1.11.0-py2.py3-none-any.whl": "f7fae383f228633f6bececebdab236c478ace2284d6292c6e7e2867b9ab74d15",
+    "starlette-0.27.0-py3-none-any.whl": "918416370e846586541235ccd38a474c08b80443ed31c578a418e2209b3eef91"
+  },
+  "remove": [],
+  "omitted": []
+}

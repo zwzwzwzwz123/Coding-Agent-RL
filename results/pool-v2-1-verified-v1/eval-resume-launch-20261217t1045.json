@@ -1,0 +1,8 @@
+{
+  "start_request_at": "2026-12-17T10:49:00+08:00",
+  "original_receipt": "results/pool-v2-1-verified-v1/eval-resume-20261217t1045.json",
+  "recovery_queue": "scripts/verified_eval_resume_20261217t1045.sh",
+  "recovery_queue_sha256": "51dd7e1cb7fa89a88930f2bc616ef7ea9b43aaa761d9fe133078c2821450fad2",
+  "receipt_script_sha256": "8b334d73de4f454adfdb81265d99ae2f4dab37c5936938701ce9856e106dde2b",
+  "operational_delta": "The frozen recovery queue places its completion marker in a dedicated log."
+}

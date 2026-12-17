@@ -1,0 +1,52 @@
+{
+  "name": "swe-mile-next-v2-math39",
+  "host_python": "3.10.12",
+  "python": "3.9.2",
+  "interpreter": "409276cb52787e20907912730020ca0f84204a375c30a79fcb494ffde0e0f116",
+  "machine": "x86_64",
+  "runtime": {
+    "files": 568,
+    "sha256": "30f1dd07b2aa61b8044fccbf9a5f114cdb05d73400ff3a5f74755508329a8dfb"
+  },
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-math39.json": "aa6726693f6755c318fd60821643a1bb6bcde6b8494ee8136760c4c47125d2f9",
+    "results/pool-v2/env/swe-mile-next-v2-math39-wheels.json": "955a463ea136134ac901eaadf0324488d2c2e953af08fd52266948368074e93f",
+    "artifacts/pool-v2/deb/python3-regex_0.1.20201113-1_amd64.deb": "15662b5fdcf4b3b8f2669ac47531ef9013e1f42ac49803d7b9acf5d5300f7fbb",
+    "artifacts/pool-v2/deb/python3-pyrsistent_0.15.5-1+b3_amd64.deb": "472331cd0553be8c47c8190595de4f45308e20b9162a38671b31326d219c320f",
+    "artifacts/pool-v2/deb/python3-yaml_5.3.1-5_amd64.deb": "449c14ac28f76a94421d1bd82347a67690069551fb5e8950402711c0d5edcd29",
+    "artifacts/pool-v2/deb/python3-markupsafe_1.1.1-1+b3_amd64.deb": "1f4a1d8ba79df93415bf86cdfe4a8e0d99b9b745bae18683ce0934524b927021",
+    "artifacts/pool-v2/deb/python3-decorator_4.4.2-2_all.deb": "ad81bca4874bd0a622422b7f007c411c1fb416acff21dbc1613bf2df563f0dc4",
+    "artifacts/pool-v2/deb/python3-nose_1.3.7-7_all.deb": "0a02610fb7afeec201fb581ab52b3513fe24ccaa47533d8989ac8e20e05a41d0",
+    "artifacts/pool-v2/deb/python3-chardet_4.0.0-1_all.deb": "25327c2d577baa5275052732324d1c426f08ddba24daf852240a16b6c7de05bb",
+    "artifacts/pool-v2/deb/python3-numpy_1.19.5-1_amd64.deb": "fe8c8955be71be9f744729b73c73cc6bc01184daf253604f1d3ee16a8d64d30d",
+    "artifacts/pool-v2/deb/python3-pandas_1.1.5+dfsg-2_all.deb": "20c49a384f61bb25166df75c418f82e2d83539abdce3fb0fb01f8fcc3fc2b0aa",
+    "artifacts/pool-v2/deb/python3-pandas-lib_1.1.5+dfsg-2_amd64.deb": "a4fb050d9aaf5cd44978164aaa9a1475f09de3838371d83105ea4c1d8a4807a4",
+    "artifacts/pool-v2/deb/libblas3_3.9.0-3+deb11u1_amd64.deb": "33b954eb94ff87e9845b68f56578bd3cde7e6ec3850c459f7061868f9137f280",
+    "artifacts/pool-v2/deb/liblapack3_3.9.0-3+deb11u1_amd64.deb": "f1fce73017d6bb3118496f6ea2ea1023d2359a99f3e1b7c14195910a615e7ce7",
+    "artifacts/pool-v2/deb/libgfortran5_10.2.1-6_amd64.deb": "6fe41d04ea9ef8c5c684b14585caa7a4a7e04ad6805d59cdd29016960b737123",
+    "artifacts/pool-v2/deb/python3-sympy_1.7.1-3_all.deb": "90c29f97e65cd94fd94f6a4d271fb43b2e09dff30fc84dfbfe9fc885de067a24",
+    "artifacts/pool-v2/deb/python3-mpmath_1.2.1-1_all.deb": "3fa9d03eb098a59ad79490f1ae6e27e67c5727892a51133a8faaa34597c3e297",
+    "results/pool-v2/env/swe-mile-next-v2-py39.json": "d68fe7cf25d584de175bc128620abaa6a4f6ae57e096c6137debdddd72ebf45c",
+    "results/pool-v2/env/swe-mile-next-v2-py39-wheels.json": "664819bf508c8f09948db7ff8406bb5885e24728cab9de663ebe5947e567ee38",
+    "results/pool-v2/env/swe-mile-next-v2-json.json": "b536d68536999e117ba6e1e744ebe9cd82d2f27baad0d439d6157e84c71ccbb2",
+    "results/pool-v2/env/swe-mile-next-v2-json-wheels.json": "a846153898026613db5a2e3861f008cf3122c2f38d045130364094d617470725",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-v2/profiles/swe-mile-next-v2-math39.json": "201f34b455afa751ec41baf43f6312b9c37f743012109fa929e9e80b5193f520",
+    "results/pool-v2/runtime39.json": "b8251c2e416e86aa897fe1ae4bde711ad206b3a42311ee10f86277c82a1810a1",
+    "artifacts/pool-v2/deb/libffi7_3.3-6_amd64.deb": "30ca89bfddae5fa6e0a2a044f22b6e50cd17c4bc6bc850c579819aeab7101f0f",
+    "artifacts/pool-v2/deb/libmpdec3_2.5.1-1_amd64.deb": "816404866f754d5662d69db50072018dccb78cf372fc38e0be961fab0f57d741",
+    "artifacts/pool-v2/deb/libssl1.1_1.1.1w-0+deb11u1_amd64.deb": "aadf8b4b197335645b230c2839b4517aa444fd2e8f434e5438c48a18857988f7",
+    "artifacts/pool-v2/deb/libpython3.9-minimal_3.9.2-1_amd64.deb": "594283526d67e03e3c4e96534f6bfe5da1bf41da5d49360553c9b79fbf08c4ab",
+    "artifacts/pool-v2/deb/libpython3.9-stdlib_3.9.2-1_amd64.deb": "32ac64d959ac2dbc5bb289532fc9834dab8f671b5455695a3a9315aad973c65b",
+    "artifacts/pool-v2/deb/python3.9-minimal_3.9.2-1_amd64.deb": "5d6003c5c20223a2547ac4976e09a9ec778dbe351507a6292bef3b60df5f4aa7"
+  },
+  "deps": {
+    "files": 4972,
+    "sha256": "137e62cd5cd73e5be9e006568a4e4c54220b92f5cacd862a6379e1d7983c3eef"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {
+    "python39": true,
+    "scratch-root": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Package": "libpython3.8-stdlib",
+  "Version": "3.8.2-1ubuntu1",
+  "Depends": "libpython3.8-minimal (= 3.8.2-1ubuntu1), mime-support, libbz2-1.0, libc6 (>= 2.28), libcrypt1 (>= 1:4.1.0), libdb5.3, libffi7 (>= 3.3~20180313), liblzma5 (>= 5.1.1alpha+20120614), libmpdec2, libncursesw6 (>= 6), libreadline8 (>= 7.0~beta), libsqlite3-0 (>= 3.7.15), libtinfo6 (>= 6), libuuid1 (>= 2.20.1)",
+  "Filename": "pool/main/p/python3.8/libpython3.8-stdlib_3.8.2-1ubuntu1_amd64.deb",
+  "SHA256": "6e455e429ee3dec44cf1440ea91c9cde4c03cf5e4a06e54b0d5b5d8b95b7de03"
+}

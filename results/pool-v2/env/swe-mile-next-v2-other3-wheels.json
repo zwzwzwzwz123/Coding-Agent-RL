@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-other2",
+  "parent_sha256": "e6a83eae5a568e2af05d4a66d3ad6c305be0e8321ac7a13f82496817732a312c",
+  "pins": [
+    "dotty-dict==1.3.1",
+    "pydantic==1.10.13"
+  ],
+  "wheels": {
+    "dotty_dict-1.3.1-py3-none-any.whl": "5022d234d9922f13aa711b4950372a06a6d64cb6d6db9ba43d0ba133ebfce31f",
+    "pydantic-1.10.13-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "1740068fd8e2ef6eb27a20e5651df000978edce6da6803c2bef0bc74540f9548"
+  }
+}

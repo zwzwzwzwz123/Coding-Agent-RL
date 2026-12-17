@@ -1,0 +1,7 @@
+{
+  "Package": "python3-pyrsistent",
+  "Version": "0.15.5-1build1",
+  "Depends": "python3 (<< 3.9), python3 (>= 3.8~), python3-six, python3:any, libc6 (>= 2.14)",
+  "Filename": "pool/main/p/pyrsistent/python3-pyrsistent_0.15.5-1build1_amd64.deb",
+  "SHA256": "dbd54a3da7f5f9058802be525ced29bc08d8b11f6355a67d6d124417cbc66ac3"
+}

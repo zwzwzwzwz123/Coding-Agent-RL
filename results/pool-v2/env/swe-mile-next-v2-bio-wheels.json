@@ -1,0 +1,18 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "h5py==3.10.0",
+    "hdmf==3.12.2",
+    "ruamel.yaml.clib==0.2.8",
+    "ruamel.yaml==0.17.40",
+    "tqdm==4.66.5"
+  ],
+  "wheels": {
+    "h5py-3.10.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "f42e6c30698b520f0295d70157c4e202a9e402406f50dc08f5a7bc416b24e52d",
+    "hdmf-3.12.2-py3-none-any.whl": "c98fffa7ad37e22c920c4c6ea99b754c13279418eeda9f0914ff15c6b73a3ec8",
+    "ruamel.yaml.clib-0.2.8-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_24_x86_64.whl": "fff3573c2db359f091e1589c3d7c5fc2f86f5bdb6f24252c2d8e539d4e45f412",
+    "ruamel.yaml-0.17.40-py3-none-any.whl": "b16b6c3816dff0a93dca12acf5e70afd089fa5acb80604afd1ffa8b465b7722c",
+    "tqdm-4.66.5-py3-none-any.whl": "90279a3770753eafc9194a0364852159802111925aa30eb3f9d85b0e805ac7cd"
+  }
+}

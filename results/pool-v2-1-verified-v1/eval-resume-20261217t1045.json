@@ -1,0 +1,152 @@
+{
+  "incident": "SSH connection reset and BrokenPipeError; original partial run retained",
+  "original_queue": "scripts/verified_eval_queue.sh",
+  "original_queue_sha256": "3527de7c825bdec5f40d6c0fe9dbc7109afbf24ed10ac9c84453062a355f98e7",
+  "recovery_queue": "scripts/verified_eval_resume_20261217t1045.sh",
+  "recovery_queue_sha256": "8b334d73de4f454adfdb81265d99ae2f4dab37c5936938701ce9856e106dde2b",
+  "original_run": "runs/pool-v2-1-verified-v1-zero-main",
+  "recovery_run": "runs/pool-v2-1-verified-v1-zero-main-resume-20261217t1045",
+  "completed_full_main_groups": 32,
+  "reused_zero_main_groups": 22,
+  "first_resampled_task": "textualize__rich-3067",
+  "first_resampled_seed": 826521,
+  "checkpoint": "runs/pool-v2-1-verified-v1-zero/step-039",
+  "policy": "a48071985dfbadd03210e726bcfb8bf104387c9038803b23a58bc895004abff1",
+  "source_files": [
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/config.json",
+      "bytes": 476,
+      "sha256": "d7159e7a20599aef9e461453102c8d7230d063c85a3838584aa0f8f00f7a70a4"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/events.jsonl",
+      "bytes": 1565,
+      "sha256": "0a30cec4a6728fa4ba4bd7e88956e6447f36adce29c2819395ed7aca8c1b06b2"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/split.json",
+      "bytes": 2740,
+      "sha256": "95505f90fe0abaaea1dcdd11c9a13f16e627ccb5c1fc127ecf3a49beb598e1fa"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/worker.log",
+      "bytes": 9083,
+      "sha256": "44e4d268a65038466d23456fc5615ff3692ed642b74b561394d96714fd730c26"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-000-pallets__click-1615.json.gz",
+      "bytes": 174236,
+      "sha256": "97460e4038f8180cc8e65cb53be7becd3eab8352ccbd7c8af933f7c2c2f8f4aa"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-001-pallets__click-1930.json.gz",
+      "bytes": 216187,
+      "sha256": "60b14a596c005140a79086184ab74a69d5fe77d93e44e381f9c736727c0efb29"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-002-pallets__click-1481.json.gz",
+      "bytes": 165673,
+      "sha256": "cbbad8489f2293d9e7693a1307f9b96df9adb14a78e346ee3bb7971af0af8e4a"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-003-pallets__click-2217.json.gz",
+      "bytes": 131916,
+      "sha256": "4e0d35b4651d9e283aeb533eb9b23b8355e32e271946bb695719c6ed25610485"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-004-pallets__click-2417.json.gz",
+      "bytes": 28013,
+      "sha256": "ccbe3ebae1bd160b93986a32771051d3bf00058ecd609a497da81dcb4aa3a544"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-005-pallets__click-1755.json.gz",
+      "bytes": 38200,
+      "sha256": "78d36ae8f18283ad6871054b3d0fe11a9590b498170c5146fd54fa4b64e18c4f"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-006-pallets__click-2369.json.gz",
+      "bytes": 121481,
+      "sha256": "dc0588abb225d45a1e591903a6cc19e72a45068680afbc91dd83ba6a61f99018"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-007-pallets__jinja-1449.json.gz",
+      "bytes": 200332,
+      "sha256": "566b9d59b046e2dc3ad4524a7163dee7fef0ae1b631bbfea602673ffc6dab404"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-008-pallets__jinja-1702.json.gz",
+      "bytes": 41015,
+      "sha256": "d00ee55ff5b953367074241c7e887b9766ee13fe276aa56ac09827eef7f8fa57"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-009-pallets__jinja-1782.json.gz",
+      "bytes": 91001,
+      "sha256": "68faac9ca851e4f18681d581cf53d802ed6a63890dc96663bc2b43aff00a4a1f"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-010-astanin__python-tabulate-362.json.gz",
+      "bytes": 86264,
+      "sha256": "e28eb287eb4ce7be0f11c8dc74fb68a3592405ad779c939ee13ca2c0b6348496"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-011-jsonpickle__jsonpickle-469.json.gz",
+      "bytes": 113887,
+      "sha256": "e61aead92ec90f26291607102619177ee9ea6fb19fb70748eb3838764971daa7"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-012-codezonediitj__pydatastructs-211.json.gz",
+      "bytes": 83050,
+      "sha256": "707392a36abff486a5447ec05e5d3f0cd1bf33239ed0177eae9d7cd84aaa1fb6"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-013-iterative__shtab-182.json.gz",
+      "bytes": 218822,
+      "sha256": "733d8d472009c8cd46f29c4370621abf462e22d8f43d44a1cdc6ef6012f4bbad"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-014-keon__algorithms-402.json.gz",
+      "bytes": 26792,
+      "sha256": "6970a6c752f74fa4ca1c1ee54035548f021b043d0ac2ed0fbb476120b5405ac4"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-015-pylons__waitress-249.json.gz",
+      "bytes": 91627,
+      "sha256": "546edd745cbb58873d861b32acd2e75de35052c85574fb2edae9496786a1131b"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-016-pallets__jinja-1852.json.gz",
+      "bytes": 90350,
+      "sha256": "8858c23870caafa4de00674bf35cd032d01235432ec841dee4c7ec44a25d0907"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-017-pallets__jinja-1665.json.gz",
+      "bytes": 185111,
+      "sha256": "4a2d74712f95a43e13c75cae83a4a78f34e8d75c811adc31c5643c3c58aee8a4"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-018-pallets__click-1617.json.gz",
+      "bytes": 93953,
+      "sha256": "2fa8994e62c8faeb9fd9fa9a5b802691c16c5631b3ab7372f8e8fc5923302961"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-019-pallets__click-1915.json.gz",
+      "bytes": 141434,
+      "sha256": "1d3364b0b2e270bc0b5a550871953d4cb6c1614897bf8ccf237cd24d69a20074"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-020-pallets__click-2696.json.gz",
+      "bytes": 144646,
+      "sha256": "48047f2e12c712fe0b8c6cf60c3c548aa6188c899f1c92d4d41a25d446a6c947"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero-021-pallets__click-2788.json.gz",
+      "bytes": 140925,
+      "sha256": "cf55124fd46a313b23b4f1b26490a0ea88fcdfc1b83d411d4194856cd7037e33"
+    },
+    {
+      "path": "runs/pool-v2-1-verified-v1-zero-main/zero.json",
+      "bytes": 22342,
+      "sha256": "0e31427d6f85bc7f7be76c44bb781a7dce11fd133b8cf24c8efdbdd5b2bd90ee"
+    }
+  ]
+}

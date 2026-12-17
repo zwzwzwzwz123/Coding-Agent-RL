@@ -1,0 +1,17 @@
+{
+  "packages": "results/pool-local/env/swe-mile-next-web3.json",
+  "packages_sha256": "ae45d4c606134d2422e2a91a7906a5bfab576d00763771fc58477f247b7781cb",
+  "wheel_locks": {
+    "results/pool-local/env/swe-mile-next-web3-wheels.json": "d5019a87688a4b1bf5c66df8cfe97ec30a33e4b1c6073e52f89aee0830db3480",
+    "results/pool-local/env/swe-mile-next-web2-wheels.json": "03bdfafb87b3669df0d87bb7ce8bdad942dbe5e14d77134e8e63a820467a330e",
+    "results/pool-local/env/swe-mile-next-web1-wheels.json": "e6a6edbafd5bdbf17553868930a412c93941d90cee7e7a9e025bfb85e3f46b81"
+  },
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "deps": {
+    "files": 21743,
+    "sha256": "5b236e1f7e6c995eb56b93ebf092fb954bd3860068b53dd071a1ee193be59005"
+  }
+}

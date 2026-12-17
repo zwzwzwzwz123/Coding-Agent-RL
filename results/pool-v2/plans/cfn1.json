@@ -1,0 +1,26 @@
+{
+  "label": "cfn1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-cfn",
+  "rows": [
+    {
+      "id": "aws-cloudformation__cfn-lint-4023",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "0bf508f3474e5f4b4a5ace8a1412bc450fb0bae0",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-2548",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "1380fa27e35c50c6dbdfd7884ed22e46563c370c",
+      "cohort": "retained"
+    },
+    {
+      "id": "aws-cloudformation__cfn-lint-3224",
+      "repo": "aws-cloudformation/cfn-lint",
+      "base_commit": "10b6a8b517c0e90ed825fc207982c67506fe8bf6",
+      "cohort": "retained"
+    }
+  ]
+}

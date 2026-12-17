@@ -1,0 +1,44 @@
+{
+  "label": "sci1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-sci39",
+  "rows": [
+    {
+      "id": "networkx__networkx-3072",
+      "repo": "networkx/networkx",
+      "base_commit": "5b491d1f9c0325b10d794fe65c0747a96cd51519",
+      "cohort": "retained"
+    },
+    {
+      "id": "networkx__networkx-3366",
+      "repo": "networkx/networkx",
+      "base_commit": "8095ad5a2f244d7bfe465996157cbe7d1b6bb402",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "networkx__networkx-3365",
+      "repo": "networkx/networkx",
+      "base_commit": "d35b211b64def881b55b812c6b10bbeb5ce0d440",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-176",
+      "repo": "yt-project/unyt",
+      "base_commit": "eeefa00a2fddbf0dba6ab854e968ef43e31f851e",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yt-project__unyt-172",
+      "repo": "yt-project/unyt",
+      "base_commit": "14e4cdbeeaf6a27ff8a678a2f0a23d32bf8f1b64",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yt-project__unyt-109",
+      "repo": "yt-project/unyt",
+      "base_commit": "0e465e494ddff446324547c2756ee51313dae7ff",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

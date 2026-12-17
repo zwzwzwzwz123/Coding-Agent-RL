@@ -1,0 +1,18 @@
+{
+  "parent": "swe-mile-next-v2-cfn",
+  "parent_sha256": "50550fafb7ede0890bc52f3c5235d141137df08522c1dba0fdc684399bb75039",
+  "pins": [
+    "jschema-to-python==1.2.3",
+    "jsonpickle==3.0.4",
+    "junit-xml==1.9",
+    "pbr==6.0.0",
+    "sarif-om==1.0.4"
+  ],
+  "wheels": {
+    "jschema_to_python-1.2.3-py3-none-any.whl": "8a703ca7604d42d74b2815eecf99a33359a8dccbb80806cce386d5e2dd992b05",
+    "jsonpickle-3.0.4-py3-none-any.whl": "04ae7567a14269579e3af66b76bda284587458d7e8a204951ca8f71a3309952e",
+    "junit_xml-1.9-py2.py3-none-any.whl": "ec5ca1a55aefdd76d28fcc0b135251d156c7106fa979686a4b48d62b761b4732",
+    "pbr-6.0.0-py2.py3-none-any.whl": "4a7317d5e3b17a3dccb6a8cfe67dab65b20551404c52c8ed41279fa4f0cb4cda",
+    "sarif_om-1.0.4-py3-none-any.whl": "539ef47a662329b1c8502388ad92457425e95dc0aaaf995fe46f4984c4771911"
+  }
+}

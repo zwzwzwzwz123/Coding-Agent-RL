@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "elasticsearch==1.9.0"
+  ],
+  "wheels": {
+    "elasticsearch-1.9.0-py2.py3-none-any.whl": "cbee23c29f9947b1b78be5c0f741c1f8b504d3c53163b1355ea08f69cbd0fc0c"
+  }
+}

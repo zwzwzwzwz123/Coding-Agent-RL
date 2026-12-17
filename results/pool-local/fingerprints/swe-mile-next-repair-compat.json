@@ -1,0 +1,13 @@
+{
+  "packages": "results/next-pool/dependency-repair/compat-environment.json",
+  "packages_sha256": "2fed631398c362934b980a2b46a3f64bfc81e148ae54a228007f94e94817ccc8",
+  "wheel_locks": {},
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "deps": {
+    "files": 21597,
+    "sha256": "8a3b119a22c09bc451feee64ebcdf92cef5139bf0e2e5254b2cb1fd2527adc4b"
+  }
+}

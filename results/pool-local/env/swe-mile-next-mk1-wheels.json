@@ -1,0 +1,26 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "bracex==2.4",
+    "ghp-import==2.1.0",
+    "mergedeep==1.3.4",
+    "mkdocs-get-deps==0.2.0",
+    "mkdocs==1.6.0",
+    "pathspec==0.12.1",
+    "pyyaml-env-tag==0.1",
+    "watchdog==4.0.1",
+    "wcmatch==8.5.2"
+  ],
+  "wheels": {
+    "bracex-2.4-py3-none-any.whl": "efdc71eff95eaff5e0f8cfebe7d01adf2c8637c8c92edaf63ef348c241a82418",
+    "ghp_import-2.1.0-py3-none-any.whl": "8337dd7b50877f163d4c0289bc1f1c7f127550241988d568c1db512c4324a619",
+    "mergedeep-1.3.4-py3-none-any.whl": "70775750742b25c0d8f36c55aed03d24c3384d17c951b3175d898bd778ef0307",
+    "mkdocs_get_deps-0.2.0-py3-none-any.whl": "2bf11d0b133e77a0dd036abeeb06dec8775e46efa526dc70667d8863eefc6134",
+    "mkdocs-1.6.0-py3-none-any.whl": "1eb5cb7676b7d89323e62b56235010216319217d4af5ddc543a91beb8d125ea7",
+    "pathspec-0.12.1-py3-none-any.whl": "a0d503e138a4c123b27490a4f7beda6a01c6f288df0e4a8b79c7eb0dc7b4cc08",
+    "pyyaml_env_tag-0.1-py3-none-any.whl": "af31106dec8a4d68c60207c1886031cbf839b68aa7abccdb19868200532c2069",
+    "watchdog-4.0.1-py3-none-manylinux2014_x86_64.whl": "ac7041b385f04c047fcc2951dc001671dee1b7e0615cde772e84b01fbf68ee84",
+    "wcmatch-8.5.2-py3-none-any.whl": "17d3ad3758f9d0b5b4dedc770b65420d4dac62e680229c287bf24c9db856a478"
+  }
+}

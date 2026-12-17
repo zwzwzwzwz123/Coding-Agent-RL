@@ -1,0 +1,18 @@
+[
+  [
+    "lite3",
+    "lite",
+    [
+      "joerick__cibuildwheel-295",
+      "marshmallow-code__apispec-904",
+      "mirumee__ariadne-19",
+      "mirumee__ariadne-24",
+      "mirumee__ariadne-codegen-203",
+      "mirumee__ariadne-codegen-223",
+      "omni-us__jsonargparse-530"
+    ],
+    2,
+    55,
+    2
+  ]
+]

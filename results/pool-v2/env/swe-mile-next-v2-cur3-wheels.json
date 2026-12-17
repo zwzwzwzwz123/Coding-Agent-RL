@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next",
+  "parent_sha256": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+  "pins": [
+    "elasticsearch==5.5.2",
+    "voluptuous==0.11.5"
+  ],
+  "wheels": {
+    "elasticsearch-5.5.2-py2.py3-none-any.whl": "2e6dcdf9cb62377e0d6b82d2931ebc67b5a549081bbb531aa3be60ece33257b2",
+    "voluptuous-0.11.5-py2.py3-none-any.whl": "303542b3fc07fb52ec3d7a1c614b329cdbee13a9d681935353d8ea56a7bfa9f1"
+  }
+}

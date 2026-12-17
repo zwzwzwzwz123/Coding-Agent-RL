@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-pyd2",
+  "parent_sha256": "08675d8051ba1fc19ed2ffc82e31a64aa217eb1a95fbc452821040d69e084234",
+  "pins": [
+    "msgspec==0.18.6"
+  ],
+  "wheels": {
+    "msgspec-0.18.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "40a4df891676d9c28a67c2cc39947c33de516335680d1316a89e8f7218660410"
+  },
+  "remove": [],
+  "omitted": []
+}

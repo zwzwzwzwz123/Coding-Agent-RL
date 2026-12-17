@@ -1,0 +1,446 @@
+{
+  "label": "c2",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next",
+  "rows": [
+    {
+      "id": "d0c-s4vage__pfp-123",
+      "repo": "d0c-s4vage/pfp",
+      "base_commit": "5b90492789accefd24e82cd0798673feece1e33c",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "facebookresearch__hydra-273",
+      "repo": "facebookresearch/hydra",
+      "base_commit": "5ee9ab9ed12197036e0f13c8a161c806c1384330",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "enthought__traits-1172",
+      "repo": "enthought/traits",
+      "base_commit": "b663e2d3bea433d3ae2a00bf76bad21cd3b05f18",
+      "cohort": "retained"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-4079",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "5b7de7249ad751e6365243fdcaeebb2991d6fc83",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "audreyr__cookiecutter-642",
+      "repo": "audreyr/cookiecutter",
+      "base_commit": "3ea6d590aabe9fc126d7748b924e69bb340bfb5e",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "narwhals-dev__narwhals-1715",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "798bff2f83d573b2b28b71b065a4a50e773cdabf",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__bandit-633",
+      "repo": "PyCQA/bandit",
+      "base_commit": "5d8815642af4ab243baefc2463712c84d74b7ebc",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "ntnu-ihb__pythonfmu-24",
+      "repo": "NTNU-IHB/PythonFMU",
+      "base_commit": "9a49e3aa0564a2730837a5232a82ab5791a1f71d",
+      "cohort": "retained"
+    },
+    {
+      "id": "djrobstep__sqlakeyset-106",
+      "repo": "djrobstep/sqlakeyset",
+      "base_commit": "03bcc416b9537254e91054f452696f9f2ec8c5e2",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "yukinarit__pyserde-542",
+      "repo": "yukinarit/pyserde",
+      "base_commit": "df8db227c26f04135ebfecc03d80933808a2ff6b",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "pypa__pipx-1343",
+      "repo": "pypa/pipx",
+      "base_commit": "c44d210649b8cad08f5368d6f01bc870fb34115b",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-813",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "ce8b4ddd1dbdf2a11ab2d8f2457eb2cac6624009",
+      "cohort": "retained"
+    },
+    {
+      "id": "s-knibbs__dataclasses-jsonschema-105",
+      "repo": "s-knibbs/dataclasses-jsonschema",
+      "base_commit": "43b101b571339a55bf26c9c6fb9661eca9e54861",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "tox-dev__sphinx-autodoc-typehints-171",
+      "repo": "tox-dev/sphinx-autodoc-typehints",
+      "base_commit": "1e258283f4fd53bfe6e8b76e74f9fd70da146288",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pymc-devs__pytensor-1231",
+      "repo": "pymc-devs/pytensor",
+      "base_commit": "757a10cd496ac24800f03491891ff6bba2d4807a",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__flake8-1535",
+      "repo": "PyCQA/flake8",
+      "base_commit": "ca573a7ccf2d4a1c7df0b577bb6d3455c941e828",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-112",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "57b97a8668e7cded83601729660f4fbc5ddba5d8",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "stac-utils__pystac-client-362",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "e04a25f836a9a04032db51a14c066b2380a74b40",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "adamchainz__flake8-comprehensions-195",
+      "repo": "adamchainz/flake8-comprehensions",
+      "base_commit": "effbbb2a6455fc9e11a96b46d9f09cea5e5abe08",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "d0c-s4vage__pfp-126",
+      "repo": "d0c-s4vage/pfp",
+      "base_commit": "56eaea92963d594ec6652e184527f0ea73338192",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-2932",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "93342b97390f0d29bb89f22899a4ed7b4a6d4c79",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2128",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "923f122f501772a71512d015ec14d9f34cf51e34",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "enthought__traits-548",
+      "repo": "enthought/traits",
+      "base_commit": "c602b7047c34dc31a50535c51d573eb3e3a57842",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "audreyr__cookiecutter-964",
+      "repo": "audreyr/cookiecutter",
+      "base_commit": "ba5ba8c78e97f5dc7fb4e16c588d7be037e6e5e7",
+      "cohort": "retained"
+    },
+    {
+      "id": "yukinarit__pyserde-354",
+      "repo": "yukinarit/pyserde",
+      "base_commit": "a9f44d52d109144a4c3bb93965f831e91d13960b",
+      "cohort": "retained"
+    },
+    {
+      "id": "ntnu-ihb__pythonfmu-30",
+      "repo": "NTNU-IHB/PythonFMU",
+      "base_commit": "c4849cd58e67cc82e24d259594a558d6b534117a",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "djrobstep__sqlakeyset-96",
+      "repo": "djrobstep/sqlakeyset",
+      "base_commit": "6cd0d322f5bf26993777ed230cac2e4876f2a2f4",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pypa__pipx-1256",
+      "repo": "pypa/pipx",
+      "base_commit": "24e8e29d36af2f2032045769595cafc8497b29f9",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pycqa__flake8-1576",
+      "repo": "PyCQA/flake8",
+      "base_commit": "dba40df8d190f0fa9f76581d34bbf47a383b30fa",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "facebookresearch__hydra-245",
+      "repo": "facebookresearch/hydra",
+      "base_commit": "e6d04c30b02849d0bc6290184d724561c5e0e89d",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "pycqa__bandit-765",
+      "repo": "PyCQA/bandit",
+      "base_commit": "6d6ec6d550ef3ce1c7b6b04a56931bac65e94f71",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "s-knibbs__dataclasses-jsonschema-93",
+      "repo": "s-knibbs/dataclasses-jsonschema",
+      "base_commit": "b5ccd44ba36d569b22b3f8bf79e67eba589f3367",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "stac-utils__pystac-client-364",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "0390adf2946d3d096dd94a7a350121124230c076",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-96",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "25252440c066ed4a1e8c908260846619af23d0bd",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-211",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "7ed738d5fec95ca7174ff27cc45b05008d4107c5",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "adamchainz__flake8-comprehensions-205",
+      "repo": "adamchainz/flake8-comprehensions",
+      "base_commit": "8553a9b800ab20d4f876da90da6aff0fdccdcc5d",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "tox-dev__sphinx-autodoc-typehints-316",
+      "repo": "tox-dev/sphinx-autodoc-typehints",
+      "base_commit": "fa5bd3f591d4f20911461f15512657777424406c",
+      "cohort": "retained"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-2602",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "eecf21b8c9cea8d0ba22e6851e78e19e8e9438bd",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "enthought__traits-926",
+      "repo": "enthought/traits",
+      "base_commit": "fbf08dc82ac67b7af223aabf2f8ffba773d85aba",
+      "cohort": "retained"
+    },
+    {
+      "id": "d0c-s4vage__pfp-116",
+      "repo": "d0c-s4vage/pfp",
+      "base_commit": "36a03d880ae74f888ccc97f31f6f851bcd102a62",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "narwhals-dev__narwhals-1869",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "364a6256c0c57abae825a0c070fa4c19d6430d82",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yukinarit__pyserde-321",
+      "repo": "yukinarit/pyserde",
+      "base_commit": "322805f3fe0eeae4ad7419631ad04526e6fef034",
+      "cohort": "retained"
+    },
+    {
+      "id": "pypa__pipx-1102",
+      "repo": "pypa/pipx",
+      "base_commit": "f0192ec8ba6b35e317e940d6f44f6d9e5cf380d0",
+      "cohort": "retained"
+    },
+    {
+      "id": "pycqa__flake8-1631",
+      "repo": "PyCQA/flake8",
+      "base_commit": "3f4872a4d831947b888e15fdb9986e7cc216a8f2",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "facebookresearch__hydra-269",
+      "repo": "facebookresearch/hydra",
+      "base_commit": "ccfdc334f97cc871804125453a25c3d42a874b05",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "s-knibbs__dataclasses-jsonschema-183",
+      "repo": "s-knibbs/dataclasses-jsonschema",
+      "base_commit": "ac32af832596961b94d17f66f0988383d6ad4463",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "stac-utils__pystac-client-373",
+      "repo": "stac-utils/pystac-client",
+      "base_commit": "2b00b1e3fdcde3806ac0a440ad08b2afdbadbc77",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "pycqa__bandit-766",
+      "repo": "PyCQA/bandit",
+      "base_commit": "d1622bf0432f0205e0035bcf87f3e22346ccd386",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "audreyr__cookiecutter-666",
+      "repo": "audreyr/cookiecutter",
+      "base_commit": "4bc869f38829f6613c8a2f8f36af1592a4d92943",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-1844",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "55e2dd0c2d4c414ca8ec60b70902786b886a678a",
+      "cohort": "retained"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-90",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "136c60d9ed2ef0076f7d229a6c0b64925d6a543e",
+      "cohort": "retained"
+    },
+    {
+      "id": "tox-dev__sphinx-autodoc-typehints-294",
+      "repo": "tox-dev/sphinx-autodoc-typehints",
+      "base_commit": "0f4270539333b18b3747a0dfc44e37dcfaba772b",
+      "cohort": "retained"
+    },
+    {
+      "id": "ntnu-ihb__pythonfmu-40",
+      "repo": "NTNU-IHB/PythonFMU",
+      "base_commit": "893ec30ca017a19382f332b36cf36f497032ba14",
+      "cohort": "retained"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-3536",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "7af0701f89885a29c7550b570470e6f0772faefd",
+      "cohort": "retained"
+    },
+    {
+      "id": "d0c-s4vage__pfp-128",
+      "repo": "d0c-s4vage/pfp",
+      "base_commit": "ef63e743d09cdad66f99637cfc982dd9b3dc68e5",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "enthought__traits-1670",
+      "repo": "enthought/traits",
+      "base_commit": "0227fdabc5fec87b71cd211dbbeffc9ebd6afaab",
+      "cohort": "retained"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2372",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "7ae5a8ceb68096d12ea5f91fe01db0d0fe1b8f2a",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "s-knibbs__dataclasses-jsonschema-191",
+      "repo": "s-knibbs/dataclasses-jsonschema",
+      "base_commit": "a89bb20f4994d1d0b92ff2ceb2e10298cb2e8260",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yukinarit__pyserde-389",
+      "repo": "yukinarit/pyserde",
+      "base_commit": "120385f5795257f729c1bc31ccf440451766744c",
+      "cohort": "retained"
+    },
+    {
+      "id": "martinthoma__flake8-simplify-110",
+      "repo": "MartinThoma/flake8-simplify",
+      "base_commit": "1cae5b54448e1c33c4a661d8f011aa957fb8eeaf",
+      "cohort": "retained"
+    },
+    {
+      "id": "tox-dev__sphinx-autodoc-typehints-199",
+      "repo": "tox-dev/sphinx-autodoc-typehints",
+      "base_commit": "aa97f01590f24c9f704b8decaeee215c13af1898",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "materials-consortia__optimade-python-tools-903",
+      "repo": "Materials-Consortia/optimade-python-tools",
+      "base_commit": "1d8fc8e29a21e78ecb933e97315fbe72b653bdec",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-2970",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "37532c8fe168a6b4a4f287000b822887cdc02073",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "enthought__traits-1393",
+      "repo": "enthought/traits",
+      "base_commit": "834132cadb03a2474442f11140da535bdf6348c4",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2156",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "3103b20afc1a523137f74003478c77a9debc2781",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "d0c-s4vage__pfp-121",
+      "repo": "d0c-s4vage/pfp",
+      "base_commit": "7aa2577fcc30de18ab8fc5a3707bd35f73decc53",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "s-knibbs__dataclasses-jsonschema-88",
+      "repo": "s-knibbs/dataclasses-jsonschema",
+      "base_commit": "c003e36d709c0e5c759b59ff2887d6d8de027280",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yukinarit__pyserde-618",
+      "repo": "yukinarit/pyserde",
+      "base_commit": "2ae010d56d88c9232ef2817b7c8dca985077cdcf",
+      "cohort": "retained"
+    },
+    {
+      "id": "hypothesisworks__hypothesis-3386",
+      "repo": "HypothesisWorks/hypothesis",
+      "base_commit": "fe7bde749d1491fc7bd45e60b4725068d684a7c7",
+      "cohort": "retained"
+    },
+    {
+      "id": "enthought__traits-1564",
+      "repo": "enthought/traits",
+      "base_commit": "2dcf65198ca9c3cd4a2f3e00523ab0e20efe076e",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2176",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "bc93ca0e92430d0f3c05292e2e7a0c52fa935734",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "s-knibbs__dataclasses-jsonschema-101",
+      "repo": "s-knibbs/dataclasses-jsonschema",
+      "base_commit": "2fd41a0b35591cf02016ba32787bd3dcf837c0d1",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "yukinarit__pyserde-430",
+      "repo": "yukinarit/pyserde",
+      "base_commit": "2855b6b9041263c9d01f944216954347d00085a1",
+      "cohort": "retained"
+    }
+  ]
+}

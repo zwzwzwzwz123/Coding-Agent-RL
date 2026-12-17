@@ -1,0 +1,10 @@
+{
+  "pytest": [
+    "-p",
+    "pytest_recording.plugin",
+    "-p",
+    "requests_mock.contrib._pytest_plugin",
+    "-p",
+    "pytest_benchmark.plugin"
+  ]
+}

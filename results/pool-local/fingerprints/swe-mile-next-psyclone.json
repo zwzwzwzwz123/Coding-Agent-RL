@@ -1,0 +1,15 @@
+{
+  "packages": "results/pool-local/env/swe-mile-next-psyclone.json",
+  "packages_sha256": "bd2edfd1359944631a9dcc8bf4fdd3e52bffc413ba26e96a3cb7327879ec57c1",
+  "wheel_locks": {
+    "results/pool-local/env/swe-mile-next-psyclone-wheels.json": "14d3d3722562e2713ca56d6c1ff0efd202556bf2d8fa27b867feebbd6be489a1"
+  },
+  "python": "3.10.12",
+  "machine": "x86_64",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "deps": {
+    "files": 21495,
+    "sha256": "c5285e987f6a5c8bac2dd9c22d28f6043bef28200589a0f0b097629ab113c368"
+  }
+}

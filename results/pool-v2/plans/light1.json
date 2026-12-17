@@ -1,0 +1,56 @@
+{
+  "label": "light1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next",
+  "rows": [
+    {
+      "id": "narwhals-dev__narwhals-2747",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "eb81991eadff57ebeaa7df712ddbbc2236427a16",
+      "cohort": "retained"
+    },
+    {
+      "id": "narwhals-dev__narwhals-2106",
+      "repo": "narwhals-dev/narwhals",
+      "base_commit": "dc9fcaa99f179f26b98e81134dd4aab54d1bd462",
+      "cohort": "retained"
+    },
+    {
+      "id": "sebrut__pygrocy-96",
+      "repo": "SebRut/pygrocy",
+      "base_commit": "580955d432b54bb372d610012b4ff1467426ab9a",
+      "cohort": "retained"
+    },
+    {
+      "id": "reata__sqllineage-617",
+      "repo": "reata/sqllineage",
+      "base_commit": "4c309554bd1c97d52ed74206d6604d3d72dabf7e",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "reata__sqllineage-582",
+      "repo": "reata/sqllineage",
+      "base_commit": "c303ee29b5f39420947d6748baccf2999a529309",
+      "cohort": "retry-setup"
+    },
+    {
+      "id": "neogeny__tatsu-339",
+      "repo": "neogeny/TatSu",
+      "base_commit": "1cbbda12ac2ebd3a811049f8312c3a25dba4ad30",
+      "cohort": "retained"
+    },
+    {
+      "id": "azure__walinuxagent-988",
+      "repo": "Azure/WALinuxAgent",
+      "base_commit": "30e638ddab04bd4ec473fe8369a86f64e717776e",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "azure__walinuxagent-552",
+      "repo": "Azure/WALinuxAgent",
+      "base_commit": "78348197e7e1b93a4cfa2f213ea41dfbde9b41ac",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

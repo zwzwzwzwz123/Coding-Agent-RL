@@ -1,0 +1,62 @@
+{
+  "label": "pyana5",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-pyana4",
+  "rows": [
+    {
+      "id": "quora__pyanalyze-344",
+      "repo": "quora/pyanalyze",
+      "base_commit": "75bc07ac6376ae0ffe152583a4134075578c48aa",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-441",
+      "repo": "quora/pyanalyze",
+      "base_commit": "e207d0a8873ec8a3f8574de1005b5e6d79119e4a",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-564",
+      "repo": "quora/pyanalyze",
+      "base_commit": "a35629a8d821c5d1ce43efc26105c16b265efa99",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-653",
+      "repo": "quora/pyanalyze",
+      "base_commit": "fe09da76adfd4c277d6522de42463229586aee9a",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-688",
+      "repo": "quora/pyanalyze",
+      "base_commit": "d5545a35c82d25e86f62d3956571b9903f7f4a34",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-746",
+      "repo": "quora/pyanalyze",
+      "base_commit": "972a5d9943042485ea7daaa78bfbcc3fa932298d",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-747",
+      "repo": "quora/pyanalyze",
+      "base_commit": "a0a9b70dc24693df2ab10cd0e8b19274d9c12cd2",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "quora__pyanalyze-749",
+      "repo": "quora/pyanalyze",
+      "base_commit": "0977bb7f0f6b7929608403f5cb3fbce17b7d2e4d",
+      "cohort": "retained"
+    },
+    {
+      "id": "quora__pyanalyze-752",
+      "repo": "quora/pyanalyze",
+      "base_commit": "4dd5205f13715f87d3a9a10d6355a53d194ecefb",
+      "cohort": "retained"
+    }
+  ]
+}

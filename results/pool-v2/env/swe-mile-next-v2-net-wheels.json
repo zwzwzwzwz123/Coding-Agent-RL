@@ -1,0 +1,9 @@
+{
+  "parent": "swe-mile-next-v2-xknx2",
+  "parent_sha256": "3e5b2e66d53ea9cd9302a481fcf2e1e33351c16d617c55fc9369d8df9975b6e7",
+  "wheels": {},
+  "pins": [],
+  "deb": {
+    "python3-netifaces_0.11.0-1build2_amd64.deb": "16b1b3c4bd161843fe4c823a4f3064f5e8b11d58227f2a033790bccdb5752335"
+  }
+}

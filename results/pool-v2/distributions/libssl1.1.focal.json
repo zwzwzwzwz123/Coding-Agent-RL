@@ -1,0 +1,7 @@
+{
+  "Package": "libssl1.1",
+  "Version": "1.1.1f-1ubuntu2",
+  "Depends": "libc6 (>= 2.25), debconf (>= 0.5) | debconf-2.0",
+  "Filename": "pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb",
+  "SHA256": "09ee28588a1fb5613ddc6c26a992d5a76931b3cf22c022930da413a5e580599e"
+}

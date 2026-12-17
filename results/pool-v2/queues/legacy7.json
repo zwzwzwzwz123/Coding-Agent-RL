@@ -1,0 +1,27 @@
+[
+  [
+    "mix39",
+    "sci39",
+    [
+      "conda__conda-8184",
+      "hoburg__gpkit-791",
+      "kennethreitz__pipenv-976",
+      "kubernetes-client__python-2050",
+      "mila-udem__fuel-192",
+      "nengo__nengo-1550",
+      "nipy__nibabel-750",
+      "quantum-tii__qibo-410",
+      "rigetticomputing__pyquil-115",
+      "yelp__bravado-core-240"
+    ],
+    2
+  ],
+  [
+    "scratch2",
+    "scratch",
+    [
+      "spikeinterface__spikeinterface-2757"
+    ],
+    1
+  ]
+]

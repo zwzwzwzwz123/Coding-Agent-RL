@@ -1,0 +1,50 @@
+{
+  "label": "django1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-django",
+  "rows": [
+    {
+      "id": "joshuadavidthomas__django-bird-219",
+      "repo": "joshuadavidthomas/django-bird",
+      "base_commit": "6641de58a71e94689fb96c09a3aca25aab8efc25",
+      "cohort": "retained"
+    },
+    {
+      "id": "sissbruecker__linkding-984",
+      "repo": "sissbruecker/linkding",
+      "base_commit": "c5a300a4357d40d202f92dd08894ea520f2ade3f",
+      "cohort": "retained"
+    },
+    {
+      "id": "jazzband__django-axes-1033",
+      "repo": "jazzband/django-axes",
+      "base_commit": "d3fc47b05b8d9cd552a744f051537e3fe68eb3f4",
+      "cohort": "retained"
+    },
+    {
+      "id": "vitalik__django-ninja-1185",
+      "repo": "vitalik/django-ninja",
+      "base_commit": "c6d44b62a180fcf8ddfd73d67e0274a77b9d30ae",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "3yourmind__django-migration-linter-186",
+      "repo": "3YOURMIND/django-migration-linter",
+      "base_commit": "aef3db3e4198d06c38bc4b0874e72ed657891eea",
+      "cohort": "retained"
+    },
+    {
+      "id": "encode__django-rest-framework-8979",
+      "repo": "encode/django-rest-framework",
+      "base_commit": "d252d22343b9c9688db77b59aa72dabd540bd252",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "django__channels-1651",
+      "repo": "django/channels",
+      "base_commit": "cfa8fba6915c53ab251362d885963be3c238795c",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "swe-mile-next-v2-pyt4",
+  "parent_sha256": "e4bdc9c1077201a0917be6ef9f056c9864589c381e0ecd6da96cffdf29c98771",
+  "pins": [
+    "pybaum==0.1.1"
+  ],
+  "wheels": {
+    "pybaum-0.1.1-py3-none-any.whl": "1d9fbc10f39259112d17fb814459a33468e654079e326c20f63f28dc7996ecc2"
+  }
+}

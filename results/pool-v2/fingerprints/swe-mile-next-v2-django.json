@@ -1,0 +1,28 @@
+{
+  "name": "swe-mile-next-v2-django",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-v2/env/swe-mile-next-v2-django.json": "51ed45fea53c35aa3879199de35add37ddfb82698b39768d840c6fd2cab8b01f",
+    "results/pool-v2/env/swe-mile-next-v2-django-wheels.json": "a866841589992cbbd4dfe947858fe22f47f623f09ebe7f3f76e15e6152da436f",
+    "artifacts/pool-local/wheels/asgiref-3.7.2-py3-none-any.whl": "89b2ef2247e3b562a16eef663bc0e2e703ec6468e2fa8a5cd61cd449786d4f6e",
+    "artifacts/pool-local/wheels/Django-3.2.25-py3-none-any.whl": "a52ea7fcf280b16f7b739cec38fa6d3f8953a5456986944c3ca97e79882b4e38",
+    "artifacts/pool-local/wheels/pytest_django-4.8.0-py3-none-any.whl": "ca1ddd1e0e4c227cf9e3e40a6afc6d106b3e70868fd2ac5798a22501271cd0c7",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-v2/profiles/swe-mile-next-v2-django.json": "625a8a395d14acb767e14c0cbe1e55d4bc3d1f0190029b60658e9f7f2a5ffb7e"
+  },
+  "deps": {
+    "files": 24920,
+    "sha256": "56f86616f4b2748151e70ddbc2d73d923a9f65f40982f99740229e9935e2f116"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {
+    "pytest": [
+      "-p",
+      "pytest_django.plugin"
+    ]
+  }
+}

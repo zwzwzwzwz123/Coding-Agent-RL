@@ -1,0 +1,32 @@
+{
+  "label": "bio1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-bio",
+  "rows": [
+    {
+      "id": "neurodatawithoutborders__pynwb-1410",
+      "repo": "NeurodataWithoutBorders/pynwb",
+      "base_commit": "9f58cb457639fa87a150c78c97ed2d2520bf2492",
+      "cohort": "retained"
+    },
+    {
+      "id": "neurodatawithoutborders__pynwb-987",
+      "repo": "NeurodataWithoutBorders/pynwb",
+      "base_commit": "d3894af8b74daf8f7c0d9c3d208ab386ee9a2419",
+      "cohort": "retained"
+    },
+    {
+      "id": "neurodatawithoutborders__pynwb-1598",
+      "repo": "NeurodataWithoutBorders/pynwb",
+      "base_commit": "cf6759aba31e8f8e41404294382f36291a88126a",
+      "cohort": "prior-easy"
+    },
+    {
+      "id": "neurodatawithoutborders__pynwb-937",
+      "repo": "NeurodataWithoutBorders/pynwb",
+      "base_commit": "56dd0d726a4016de8c53dc2846aae1490b403c82",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

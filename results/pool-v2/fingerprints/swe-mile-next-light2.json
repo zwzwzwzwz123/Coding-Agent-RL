@@ -1,0 +1,36 @@
+{
+  "name": "swe-mile-next-light2",
+  "host_python": "3.10.12",
+  "python": "3.10.12",
+  "interpreter": "badbe6a9bedb0a7c3ac0effa50119a7b55c20437fb921c67f871052f5d6467b9",
+  "machine": "x86_64",
+  "runtime": null,
+  "files": {
+    "results/pool-local/env/swe-mile-next-light2.json": "396a18dcbb918a6b3b37fc7d8fab3b9e37d9077f4d9d5370e5af923434f726a6",
+    "results/pool-local/env/swe-mile-next-light2-wheels.json": "4e7c6cc0d88d56b2200009789aef03ce97c5ea54549dd4c99c2e0911741bd236",
+    "artifacts/pool-local/wheels/cfgv-3.4.0-py2.py3-none-any.whl": "b7265b1f29fd3316bfcd2b330d63d024f2bfd8bcb8b0272f8e19a504856c48f9",
+    "artifacts/pool-local/wheels/cfn_flip-1.3.0-py3-none-any.whl": "faca8e77f0d32fb84cce1db1ef4c18b14a325d31125dae73c13bcc01947d2722",
+    "artifacts/pool-local/wheels/docutils-0.20.1-py3-none-any.whl": "96f387a2c5562db4476f09f13bbab2192e764cac08ebbf3a34a95d9b1e4a59d6",
+    "artifacts/pool-local/wheels/identify-2.5.35-py2.py3-none-any.whl": "c4de0081837b211594f8e877a6b4fad7ca32bbfc1a9307fdd61c28bfe923f13e",
+    "artifacts/pool-local/wheels/nodeenv-1.8.0-py2.py3-none-any.whl": "df865724bb3c3adc86b3876fa209771517b0cfe596beff01a92700e0e8be4cec",
+    "artifacts/pool-local/wheels/parameterized-0.9.0-py2.py3-none-any.whl": "4e0758e3d41bea3bbd05ec14fc2c24736723f243b28d702081aef438c9372b1b",
+    "artifacts/pool-local/wheels/pyvcd-0.4.0-py2.py3-none-any.whl": "a21b10e5018b7940c8f2c20ef83d97496e86f15e215afed134ee115166035e17",
+    "artifacts/pool-local/wheels/tzlocal-5.2-py3-none-any.whl": "49816ef2fe65ea8ac19d19aa7a1ae0551c834303d5014c6d5a62e4cbda8047b8",
+    "results/pool-local/env/swe-mile-next-util1.json": "44e8c58a85c7c7847e411e35be6d79d8dc6d7f0719512e0d02e107008d73c8db",
+    "results/pool-local/env/swe-mile-next-util1-wheels.json": "9a196f66e58a59c274ef22d2970082318ae7825d7da0d467c3f1b92a8f812344",
+    "artifacts/pool-local/wheels/asttokens-2.4.1-py2.py3-none-any.whl": "051ed49c3dcae8913ea7cd08e46a606dba30b79993209636c4875bc1d637bc24",
+    "artifacts/pool-local/wheels/importlib_metadata-6.11.0-py3-none-any.whl": "f0afba6205ad8f8947c7d338b5342d5db2afbfd82f9cbef7879a9539cc12eb9b",
+    "artifacts/pool-local/wheels/iso8601-2.1.0-py3-none-any.whl": "aac4145c4dcb66ad8b648a02830f5e2ff6c24af20f4f482689be402db2429242",
+    "artifacts/pool-local/wheels/simplejson-3.19.3-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "f8efb03ca77bd7725dfacc9254df00d73e6f43013cf39bd37ef1a8ed0ebb5165",
+    "artifacts/pool-local/wheels/userpath-1.9.2-py3-none-any.whl": "2cbf01a23d655a1ff8fc166dfb78da1b641d1ceabf0fe5f970767d380b14e89d",
+    "artifacts/pool-local/wheels/zipp-3.19.1-py3-none-any.whl": "2828e64edb5386ea6a52e7ba7cdb17bb30a73a858f5eb6eb93d8d36f5ea26091",
+    "results/next-pool/b-dependencies.json": "6226a30fd6717ee2976e5ddd07126ce3d2e1d69c4725b89aac25bd43037e6049",
+    "results/pool-local/fingerprints/swe-mile-next-light2.json": "59b8bbcb88cecd692eac4df4ee29951bedc81931afe29aa7f04c405d68d0c0a7"
+  },
+  "deps": {
+    "files": 21807,
+    "sha256": "f37a56f70a0e2a1f49f0b4981806db54cf1d31f1ddf46d21b5d3d57c1a30923c"
+  },
+  "bwrap": "bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c",
+  "flags": {}
+}

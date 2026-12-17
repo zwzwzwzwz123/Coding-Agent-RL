@@ -1,0 +1,26 @@
+{
+  "label": "poly1",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-pyd2",
+  "rows": [
+    {
+      "id": "litestar-org__polyfactory-405",
+      "repo": "litestar-org/polyfactory",
+      "base_commit": "63aa2729df553f49ed137e8e33c6a1a80387ca2b",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "litestar-org__polyfactory-728",
+      "repo": "litestar-org/polyfactory",
+      "base_commit": "f270b0fb46f36b32db0a1c9f9d2cea25c59b8f22",
+      "cohort": "retained"
+    },
+    {
+      "id": "litestar-org__polyfactory-492",
+      "repo": "litestar-org/polyfactory",
+      "base_commit": "b44c68b0c1d8c253f828edbbfc88c3f39ec2fdca",
+      "cohort": "retained"
+    }
+  ]
+}

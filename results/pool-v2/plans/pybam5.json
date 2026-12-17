@@ -1,0 +1,50 @@
+{
+  "label": "pybam5",
+  "source": "7416e352008b35480c82610cf4f5edf160dd269ed6bf382a22bd4c17daed24b9",
+  "upstream": "346d85233c698227d320e3d14e9fe9df65e223ee",
+  "environment": "swe-mile-next-v2-pybam",
+  "rows": [
+    {
+      "id": "pybamm-team__pybamm-500",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "3da929593835debf3bb6147d5b68b05a7b13c602",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pybamm-team__pybamm-669",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "1028e78493669935c0d100d74a08eaad1a41a239",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pybamm-team__pybamm-925",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "13a0ca0f666549f8561fd5a87a2487e628b4c3a2",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pybamm-team__pybamm-587",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "4202941d09ee285ad4806b81690ee72733a1653d",
+      "cohort": "retained"
+    },
+    {
+      "id": "pybamm-team__pybamm-645",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "8afc8f94f75b6f0b51928f43819f9894d2b91020",
+      "cohort": "retained"
+    },
+    {
+      "id": "pybamm-team__pybamm-661",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "004b1f7c4db54381b6eb6a9de039f63880a2d8f7",
+      "cohort": "prior-hard-or-conflict"
+    },
+    {
+      "id": "pybamm-team__pybamm-819",
+      "repo": "pybamm-team/PyBaMM",
+      "base_commit": "ad890a73b9325e83150fc5fa03b66db6c330faba",
+      "cohort": "prior-hard-or-conflict"
+    }
+  ]
+}

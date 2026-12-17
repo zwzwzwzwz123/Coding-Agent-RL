@@ -1,0 +1,12 @@
+{
+  "parent": "swe-mile-next-v2-django",
+  "parent_sha256": "51ed45fea53c35aa3879199de35add37ddfb82698b39768d840c6fd2cab8b01f",
+  "pins": [
+    "cachetools==5.5.0"
+  ],
+  "wheels": {
+    "cachetools-5.5.0-py3-none-any.whl": "02134e8439cdc2ffb62023ce1debca2944c3f289d66bb17ead3ab3dede74b292"
+  },
+  "remove": [],
+  "omitted": []
+}

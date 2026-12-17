@@ -1,0 +1,20 @@
+{
+  "parent": "swe-mile-next-v2-quant",
+  "parent_sha256": "c689a53d1bef730789b013245aebd7af68abb8633baa0559dec9784d1b447224",
+  "pins": [
+    "ddt==1.6.0",
+    "dill==0.3.7",
+    "pbr==6.0.0",
+    "retworkx==0.15.1",
+    "stevedore==5.1.0",
+    "symengine==0.11.0"
+  ],
+  "wheels": {
+    "ddt-1.6.0-py2.py3-none-any.whl": "e3c93b961a108b4f4d5a6c7f2263513d928baf3bb5b32af8e1c804bfb041141d",
+    "dill-0.3.7-py3-none-any.whl": "76b122c08ef4ce2eedcd4d1abd8e641114bfc6c2867f49f3c41facf65bf19f5e",
+    "pbr-6.0.0-py2.py3-none-any.whl": "4a7317d5e3b17a3dccb6a8cfe67dab65b20551404c52c8ed41279fa4f0cb4cda",
+    "retworkx-0.15.1-py3-none-any.whl": "1e9f106b915215d57eb209076df3a07a6e34a258c98efe48bdae69bbd0e07282",
+    "stevedore-5.1.0-py3-none-any.whl": "8cc040628f3cea5d7128f2e76cf486b2251a4e543c7b938f58d9a377f6694a2d",
+    "symengine-0.11.0-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl": "94c3e143bad732f858f5a8740bda640e24b491aa8cea30b2a68517a552060c84"
+  }
+}

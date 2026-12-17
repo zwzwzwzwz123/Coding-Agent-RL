@@ -1,0 +1,16 @@
+{
+  "parent": "swe-mile-next-v2-pyt",
+  "parent_sha256": "822f71670add82afb671555f01519d1f6570bf02f334d59067b98e53883ffdf8",
+  "pins": [
+    "fixtures==4.1.0",
+    "pbr==6.0.0",
+    "stevedore==5.1.0",
+    "testtools==2.7.2"
+  ],
+  "wheels": {
+    "fixtures-4.1.0-py3-none-any.whl": "a43a55da406c37651aa86dd1ba6c3983a09d36d60fe5f72242872c8a4eeeb710",
+    "pbr-6.0.0-py2.py3-none-any.whl": "4a7317d5e3b17a3dccb6a8cfe67dab65b20551404c52c8ed41279fa4f0cb4cda",
+    "stevedore-5.1.0-py3-none-any.whl": "8cc040628f3cea5d7128f2e76cf486b2251a4e543c7b938f58d9a377f6694a2d",
+    "testtools-2.7.2-py3-none-any.whl": "11712e29cebbe92187c3ad47ace5c32f91e1bb7a9f1ac5e8684c2b01eaa6fd2d"
+  }
+}
